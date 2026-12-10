@@ -1,0 +1,673 @@
+{
+  "id": 25,
+  "slug": "11th",
+  "title": "11th",
+  "subtitle": "III° Medio",
+  "cefr": "B1",
+  "html": "",
+  "resources": [],
+  "units": [
+    {
+      "id": 80,
+      "slug": "11th-unit-0",
+      "title": "11th – Unit 0",
+      "status": "publish",
+      "hasContent": true,
+      "html": "<h2 class=\"wp-block-heading\">Content</h2>\n\n\n\n\n<p><a href=\"https://test-english.com/grammar-points/a2/present-simple-continuous/\" target=\"_blank\" rel=\"noopener noreferrer\">Present simple vs present continuous – Test-English</a></p>\n\n\n\n\n<h2 class=\"wp-block-heading\">Activities</h2>\n\n\n\n\n<h3 class=\"wp-block-heading\">Simple present vs Present continuous</h3>\n\n\n\n\n<ol>\n<li><a href=\"https://eslbluesapps.com/m/mc/stativefm.html\" target=\"_blank\" rel=\"noopener noreferrer\">His favourite sport</a></li>\n\n\n\n<li><a href=\"https://eslbluesapps.com/m/mc/dodoingm.html\" target=\"_blank\" rel=\"noopener noreferrer\">Sit / am sitting - exercises</a></li>\n\n\n\n<li><a href=\"https://eslbluesapps.com/m/mc/pcvspsqkm.html\" target=\"_blank\" rel=\"noopener noreferrer\">Rain / is raining - exercises</a></li>\n\n\n\n<li><a href=\"https://eslbluesapps.com/m/mc/tamtamm.html\" target=\"_blank\" rel=\"noopener noreferrer\">Go / am going - exercises</a></li>\n\n\n\n<li><a href=\"https://www.englishexercises.org/makeagame/viewgame.asp?id=1098\" target=\"_blank\" rel=\"noopener noreferrer\">Present simple or continuous ?</a></li>\n\n\n\n<li><a href=\"http://www.xtec.cat/~eromo2/englishgate/elementary/presents1.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Present simple and pr. continuous</a></li>\n\n\n\n<li><a href=\"https://www.internationalschooltutors.de/English/activities/grammar/multi1/1.html\" target=\"_blank\" rel=\"noopener noreferrer\">Present Simple / Continuous 1</a></li>\n\n\n\n<li><a href=\"https://www.internationalschooltutors.de/English/activities/grammar/multi1/2.html\" target=\"_blank\" rel=\"noopener noreferrer\">Present Simple / Continuous 2</a></li>\n\n\n\n<li><a href=\"https://www.internationalschooltutors.de/English/activities/grammar/write2/1.html\" target=\"_blank\" rel=\"noopener noreferrer\">Present Simple / Continuous 3</a></li>\n\n\n\n<li><a href=\"https://www.focus.olsztyn.pl/en-present-continuous-tense-exercises.html\" target=\"_blank\" rel=\"noopener noreferrer\">Present simple / continuous</a></li>\n\n\n\n<li><a href=\"https://www.perfect-english-grammar.com/present-simple-present-continuous-1.html\" target=\"_blank\" rel=\"noopener noreferrer\">Present continuous or simple</a></li>\n\n\n\n<li><a href=\"https://www.perfect-english-grammar.com/present-simple-present-continuous-2.html\" target=\"_blank\" rel=\"noopener noreferrer\">Present continuous - present simple</a></li>\n\n\n\n<li><a href=\"https://www.perfect-english-grammar.com/present-simple-present-continuous-3.html\" target=\"_blank\" rel=\"noopener noreferrer\">Present continuous - present simple</a></li>\n\n\n\n<li><a href=\"https://www.montsemorales.com/gramatica/PresSimpCont2.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Simple or Continuous?</a></li>\n\n\n\n<li><a href=\"https://www.focus.olsztyn.pl/en-present-simple-and-present-continuous-exercise.html\" target=\"_blank\" rel=\"noopener noreferrer\">Present continuous - present simple</a></li>\n</ol>\n\n\n\n\n<figure class=\"wp-block-image size-large\"><img src=\"https://englishcse.wordpress.com/wp-content/uploads/2023/03/083.png?w=797\" alt=\"\" class=\"wp-image-135\" loading=\"lazy\"></figure>\n\n\n\n\n<blockquote class=\"wp-block-quote\">\n<cite><strong>Use <em>the</em> with</strong>: united countries, large regions, deserts, peninsulas, oceans, seas, gulfs, canals, rivers, mountain ranges, groups of islands<br><em>the Gobi Desert<br>the United Arab Emirates<br>the Sacramento River<br>the Aleutians</em><br>◊ <strong>Do not use <em>the</em> with</strong>: streets, parks, cities, states, counties, most countries, continents, bays, single lakes, single mountains, islands<br><em>Japan<br>Chico<br>Mt. Everest<br>San Francisco Bay</em></cite></blockquote>",
+      "resources": [
+        {
+          "title": "Present simple vs present continuous – Test-English",
+          "url": "https://test-english.com/grammar-points/a2/present-simple-continuous/",
+          "topic": "Content",
+          "type": "exercise"
+        },
+        {
+          "title": "His favourite sport",
+          "url": "https://eslbluesapps.com/m/mc/stativefm.html",
+          "topic": "Simple present vs Present continuous",
+          "type": "link"
+        },
+        {
+          "title": "Sit / am sitting - exercises",
+          "url": "https://eslbluesapps.com/m/mc/dodoingm.html",
+          "topic": "Simple present vs Present continuous",
+          "type": "link"
+        },
+        {
+          "title": "Rain / is raining - exercises",
+          "url": "https://eslbluesapps.com/m/mc/pcvspsqkm.html",
+          "topic": "Simple present vs Present continuous",
+          "type": "link"
+        },
+        {
+          "title": "Go / am going - exercises",
+          "url": "https://eslbluesapps.com/m/mc/tamtamm.html",
+          "topic": "Simple present vs Present continuous",
+          "type": "link"
+        },
+        {
+          "title": "Present simple or continuous ?",
+          "url": "https://www.englishexercises.org/makeagame/viewgame.asp?id=1098",
+          "topic": "Simple present vs Present continuous",
+          "type": "link"
+        },
+        {
+          "title": "Present simple and pr. continuous",
+          "url": "http://www.xtec.cat/~eromo2/englishgate/elementary/presents1.htm",
+          "topic": "Simple present vs Present continuous",
+          "type": "link"
+        },
+        {
+          "title": "Present Simple / Continuous 1",
+          "url": "https://www.internationalschooltutors.de/English/activities/grammar/multi1/1.html",
+          "topic": "Simple present vs Present continuous",
+          "type": "link"
+        },
+        {
+          "title": "Present Simple / Continuous 2",
+          "url": "https://www.internationalschooltutors.de/English/activities/grammar/multi1/2.html",
+          "topic": "Simple present vs Present continuous",
+          "type": "link"
+        },
+        {
+          "title": "Present Simple / Continuous 3",
+          "url": "https://www.internationalschooltutors.de/English/activities/grammar/write2/1.html",
+          "topic": "Simple present vs Present continuous",
+          "type": "link"
+        },
+        {
+          "title": "Present simple / continuous",
+          "url": "https://www.focus.olsztyn.pl/en-present-continuous-tense-exercises.html",
+          "topic": "Simple present vs Present continuous",
+          "type": "link"
+        },
+        {
+          "title": "Present continuous or simple",
+          "url": "https://www.perfect-english-grammar.com/present-simple-present-continuous-1.html",
+          "topic": "Simple present vs Present continuous",
+          "type": "exercise"
+        },
+        {
+          "title": "Present continuous - present simple",
+          "url": "https://www.perfect-english-grammar.com/present-simple-present-continuous-2.html",
+          "topic": "Simple present vs Present continuous",
+          "type": "exercise"
+        },
+        {
+          "title": "Present continuous - present simple",
+          "url": "https://www.perfect-english-grammar.com/present-simple-present-continuous-3.html",
+          "topic": "Simple present vs Present continuous",
+          "type": "exercise"
+        },
+        {
+          "title": "Simple or Continuous?",
+          "url": "https://www.montsemorales.com/gramatica/PresSimpCont2.htm",
+          "topic": "Simple present vs Present continuous",
+          "type": "link"
+        },
+        {
+          "title": "Present continuous - present simple",
+          "url": "https://www.focus.olsztyn.pl/en-present-simple-and-present-continuous-exercise.html",
+          "topic": "Simple present vs Present continuous",
+          "type": "link"
+        }
+      ],
+      "shortTitle": "Unit 0"
+    },
+    {
+      "id": 195,
+      "slug": "11th-unit-1",
+      "title": "11th – Unit 1",
+      "status": "publish",
+      "hasContent": false,
+      "html": "",
+      "resources": [],
+      "shortTitle": "Unit 1"
+    },
+    {
+      "id": 197,
+      "slug": "11th-unit-2",
+      "title": "11th – Unit 2",
+      "status": "publish",
+      "hasContent": true,
+      "html": "<h2 class=\"wp-block-heading\">Present perfect and simple past</h2>\n\n\n\n\n<ul class=\"wp-block-list\">\n<li><a href=\"https://agendaweb.org/exercises/verbs/present-perfect-past-simple/time-expressions.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Simple past and present perfect</a></li>\n\n\n\n<li><a href=\"https://agendaweb.org/exercises/verbs/present-perfect-past-simple/exercise-1.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Present perfect or past simple? - 1</a></li>\n\n\n\n<li><a href=\"https://agendaweb.org/exercises/verbs/present-perfect-past-simple/exercise-2.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Present perfect or past simple? - 2</a></li>\n\n\n\n<li><a href=\"https://agendaweb.org/exercises/verbs/present-perfect-past-simple/write.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Present perfect vs past simple - write</a></li>\n\n\n\n<li><a href=\"https://agendaweb.org/exercises/verbs/present-perfect-past-simple/test-1.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Present perfect or past simple? - test 1</a></li>\n\n\n\n<li><a href=\"https://agendaweb.org/exercises/verbs/present-perfect-past-simple/test-2.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Present perfect or past simple? - test 2</a></li>\n\n\n\n<li><a href=\"https://agendaweb.org/exercises/verbs/present-perfect-past-simple/test-3.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Present perfect or past simple? - test 3</a></li>\n\n\n\n<li><a href=\"https://www.perfect-english-grammar.com/past-simple-present-perfect-4.html\" target=\"_blank\" rel=\"noopener noreferrer\">Past Simple or Present Perfect Exercise 3</a></li>\n\n\n\n<li><a href=\"https://www.focus.olsztyn.pl/en/past-tense-and-present-perfect.html\" target=\"_blank\" rel=\"noopener noreferrer\">Past tense and Present Perfect</a></li>\n\n\n\n<li><a href=\"https://www.englisch-hilfen.de/en/exercises/tenses/simple_past_present_perfect.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Simple Past or Present Perfect - Exercise</a></li>\n\n\n\n<li><a href=\"https://www.focus.olsztyn.pl/en/exercises-on-present-perfect-tense.html\" target=\"_blank\" rel=\"noopener noreferrer\">Exercises on Present Perfect Tense</a></li>\n\n\n\n<li><a href=\"https://test-english.com/grammar-points/a2/present-perfect-or-past-simple/\" target=\"_blank\" rel=\"noopener noreferrer\">Present perfect or past simple? - Test-English</a></li>\n\n\n\n<li><a href=\"https://www.usingenglish.com/quizzes/228.html\" target=\"_blank\" rel=\"noopener noreferrer\">Past Simple &amp; Present Perfect Quiz - 52 Online Quiz Questions - UsingEnglish.com</a></li>\n\n\n\n<li><a href=\"https://www.eltbase.com/quiz/215_08.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Present perfect and past simple quiz | ELTbase</a></li>\n\n\n\n<li><a href=\"https://www.montsemorales.com/gramatica/PresPerfPastSim.htm\" target=\"_blank\" rel=\"noopener noreferrer\">PAST SIMPLE OR PRESENT PERFECT?</a></li>\n\n\n\n<li><a href=\"https://www.englisch-hilfen.de/en/exercises/tenses/simple_past_present_perfect2.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Simple Past or Present Perfect - Fill-in Exercise</a></li>\n\n\n\n<li><a href=\"https://www.internationalschooltutors.de/English/activities/grammar/multi1/3.html\" target=\"_blank\" rel=\"noopener noreferrer\">Past simple or present perfect : Quiz 1</a></li>\n\n\n\n<li><a href=\"https://www.internationalschooltutors.de/English/activities/grammar/multi1/4.html\" target=\"_blank\" rel=\"noopener noreferrer\">Past simple or present perfect : Quiz 2</a></li>\n\n\n\n<li><a href=\"http://www.xtec.cat/~eromo2/englishgate/elementary/pasts1.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Past Simple and Present Perfect</a></li>\n\n\n\n<li><a href=\"https://continuingstudies.uvic.ca/elc/studyzone/410/grammar/ppvpast1\" target=\"_blank\" rel=\"noopener noreferrer\">Present Perfect and Simple Past 1 | Continuing Studies at UVic</a></li>\n\n\n\n<li><a href=\"https://www.perfect-english-grammar.com/past-simple-present-perfect-1.html\" target=\"_blank\" rel=\"noopener noreferrer\">Past Simple or Present Perfect 1</a></li>\n\n\n\n<li><a href=\"https://www.perfect-english-grammar.com/past-simple-present-perfect-2.html\" target=\"_blank\" rel=\"noopener noreferrer\">Past Simple or Present Perfect 2</a></li>\n\n\n\n<li><a href=\"https://www.perfect-english-grammar.com/past-simple-present-perfect-3.html\" target=\"_blank\" rel=\"noopener noreferrer\">Past Simple or Present Perfect 3</a></li>\n</ul>\n\n\n\n\n<div class=\"file-resource-card\"><div class=\"file-resource-info\"><span class=\"file-badge file-badge-ppt\">PPT</span><span class=\"file-name\">past-simple-vs-present-perfect</span></div><div class=\"file-actions\"><a href=\"https://englishcse.wordpress.com/wp-content/uploads/2024/04/past-simple-vs-present-perfect.ppt\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn-download\">Descargar / Ver</a></div></div>\n<h2 class=\"wp-block-heading\">Present perfect simple vs present perfect continuous</h2>\n\n\n\n\n<ul class=\"wp-block-list\">\n<li><a href=\"https://view.genially.com/606610d6da2fe30ce2f4543e/presentation-present-perfect-simple-and-continuous\" target=\"_blank\" rel=\"noopener noreferrer\">https://view.genially.com/606610d6da2fe30ce2f4543e/presentation-present-perfect-simple-and-continuous</a></li>\n\n\n\n<li><a href=\"https://agendaweb.org/exercises/verbs/present-perfect-continuous/write-1.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Present perfect continuous - write 1</a><br><a href=\"https://agendaweb.org/exercises/verbs/present-perfect-continuous/write-2.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Present perfect continuous - write 2</a><br><a href=\"https://www.eltbase.com/quiz/151_01.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Present perfect simple and continuous quiz | ELTbase</a><br><a href=\"https://www.eltbase.com/quiz/151_03.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Present perfect simple and continuous quiz 2 | ELTbase</a><br><a href=\"https://www.eltbase.com/quiz/151_02.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Present perfect simple and continuous quiz 3 | ELTbase</a><br><a href=\"https://www.englisch-hilfen.de/en/exercises/tenses/present_perfect_progressive_mix.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Sentences and Questions in Present Perfect Progressive/Continuous</a><br><a href=\"https://www.englisch-hilfen.de/en/exercises/tenses/present_perfect_progressive_mix2.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Sentences, Questions in the Present Perfect Progressive/Continuous</a><br><a href=\"https://www.internationalschooltutors.de/English/activities/grammar/multi2/ppsppc.html\" target=\"_blank\" rel=\"noopener noreferrer\">Present perfect: simple or continuous</a><br><a href=\"https://test-english.com/grammar-points/b1/present-perfect-simple-present-perfect-continuous/\" target=\"_blank\" rel=\"noopener noreferrer\">Present perfect simple and present perfect continuous - Test-English</a><br><a href=\"https://test-english.com/grammar-points/b1-b2/present-perfect-simple-continuous/\" target=\"_blank\" rel=\"noopener noreferrer\">Present perfect simple or continuous - Test-English</a><br><a href=\"https://www.perfect-english-grammar.com/present-perfect-continuous-exercise-2.html\" target=\"_blank\" rel=\"noopener noreferrer\">Present Perfect Continuous Exercise 2</a><br><a href=\"https://www.perfect-english-grammar.com/present-perfect-continuous-exercise-1.html\" target=\"_blank\" rel=\"noopener noreferrer\">Present Perfect Continuous Exercise 1</a><br><a href=\"https://www.englisch-hilfen.de/en/exercises/tenses/present_perfect_or_progressive.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Present Perfect or Present Perfect Progressive - Exercise</a><br><a href=\"https://www.focus.olsztyn.pl/en/present-perfect-continuous-exercise.html\" target=\"_blank\" rel=\"noopener noreferrer\">Present Perfect Continuous exercise</a><br><a href=\"https://www.englisch-hilfen.de/en/exercises/tenses/present_perfect_progressive_negation.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Negations in Present Perfect Progressive/Continuous, English</a><br><a href=\"https://www.usingenglish.com/quizzes/154.html\" target=\"_blank\" rel=\"noopener noreferrer\">Present Perfect Simple &amp; Progressive Quiz - 21 Online Quiz Questions - UsingEnglish.com</a><br><a href=\"https://www.perfect-english-grammar.com/present-perfect-present-perfect-continuous-1.html\" target=\"_blank\" rel=\"noopener noreferrer\">Present Perfect Simple or Continuous 1</a><br><a href=\"https://www.perfect-english-grammar.com/present-perfect-present-perfect-continuous-2.html\" target=\"_blank\" rel=\"noopener noreferrer\">Present Perfect Simple or Continuous 2</a><br><a href=\"https://www.perfect-english-grammar.com/present-perfect-present-perfect-continuous-3.html\" target=\"_blank\" rel=\"noopener noreferrer\">Present Perfect Simple or Continuous 2</a><br><a href=\"https://www.ego4u.com/en/cram-up/grammar/prepersim-preperpro/exercises\" target=\"_blank\" rel=\"noopener noreferrer\">Present Perfect Simple - Present Perfect Progressive</a><br><a href=\"https://www.ego4u.com/en/cram-up/grammar/present-perfect-progressive/exercises?07\" target=\"_blank\" rel=\"noopener noreferrer\">Exercise on Present Perfect Progressive - 07 - English Grammar</a><br><a href=\"https://www.ego4u.com/en/cram-up/grammar/present-perfect-progressive/exercises\" target=\"_blank\" rel=\"noopener noreferrer\">Exercise on Present Perfect Progressive - English Grammar</a><br><a href=\"https://www.ego4u.com/en/cram-up/grammar/present-perfect-progressive/exercises?06\" target=\"_blank\" rel=\"noopener noreferrer\">Exercise on Present Perfect Progressive - 06 - English Grammar</a><br><a href=\"https://www.ego4u.com/en/cram-up/tests/present-perfect-progressive-2\" target=\"_blank\" rel=\"noopener noreferrer\">English Test on Present Perfect Progressive 2</a><br><a href=\"https://www.ego4u.com/en/cram-up/tests/present-perfect-progressive-3\" target=\"_blank\" rel=\"noopener noreferrer\">English Test on Present Perfect Progressive 3</a><br><a href=\"https://www.ego4u.com/en/cram-up/tests/present-perfect-progressive-3\" target=\"_blank\" rel=\"noopener noreferrer\">English Test on Present Perfect Progressive 3</a></li>\n</ul>",
+      "resources": [
+        {
+          "title": "Simple past and present perfect",
+          "url": "https://agendaweb.org/exercises/verbs/present-perfect-past-simple/time-expressions.htm",
+          "topic": "Present perfect and simple past",
+          "type": "exercise"
+        },
+        {
+          "title": "Present perfect or past simple? - 1",
+          "url": "https://agendaweb.org/exercises/verbs/present-perfect-past-simple/exercise-1.htm",
+          "topic": "Present perfect and simple past",
+          "type": "exercise"
+        },
+        {
+          "title": "Present perfect or past simple? - 2",
+          "url": "https://agendaweb.org/exercises/verbs/present-perfect-past-simple/exercise-2.htm",
+          "topic": "Present perfect and simple past",
+          "type": "exercise"
+        },
+        {
+          "title": "Present perfect vs past simple - write",
+          "url": "https://agendaweb.org/exercises/verbs/present-perfect-past-simple/write.htm",
+          "topic": "Present perfect and simple past",
+          "type": "exercise"
+        },
+        {
+          "title": "Present perfect or past simple? - test 1",
+          "url": "https://agendaweb.org/exercises/verbs/present-perfect-past-simple/test-1.htm",
+          "topic": "Present perfect and simple past",
+          "type": "exercise"
+        },
+        {
+          "title": "Present perfect or past simple? - test 2",
+          "url": "https://agendaweb.org/exercises/verbs/present-perfect-past-simple/test-2.htm",
+          "topic": "Present perfect and simple past",
+          "type": "exercise"
+        },
+        {
+          "title": "Present perfect or past simple? - test 3",
+          "url": "https://agendaweb.org/exercises/verbs/present-perfect-past-simple/test-3.htm",
+          "topic": "Present perfect and simple past",
+          "type": "exercise"
+        },
+        {
+          "title": "Past Simple or Present Perfect Exercise 3",
+          "url": "https://www.perfect-english-grammar.com/past-simple-present-perfect-4.html",
+          "topic": "Present perfect and simple past",
+          "type": "exercise"
+        },
+        {
+          "title": "Past tense and Present Perfect",
+          "url": "https://www.focus.olsztyn.pl/en/past-tense-and-present-perfect.html",
+          "topic": "Present perfect and simple past",
+          "type": "link"
+        },
+        {
+          "title": "Simple Past or Present Perfect - Exercise",
+          "url": "https://www.englisch-hilfen.de/en/exercises/tenses/simple_past_present_perfect.htm",
+          "topic": "Present perfect and simple past",
+          "type": "link"
+        },
+        {
+          "title": "Exercises on Present Perfect Tense",
+          "url": "https://www.focus.olsztyn.pl/en/exercises-on-present-perfect-tense.html",
+          "topic": "Present perfect and simple past",
+          "type": "link"
+        },
+        {
+          "title": "Present perfect or past simple? - Test-English",
+          "url": "https://test-english.com/grammar-points/a2/present-perfect-or-past-simple/",
+          "topic": "Present perfect and simple past",
+          "type": "exercise"
+        },
+        {
+          "title": "Past Simple & Present Perfect Quiz - 52 Online Quiz Questions - UsingEnglish.com",
+          "url": "https://www.usingenglish.com/quizzes/228.html",
+          "topic": "Present perfect and simple past",
+          "type": "link"
+        },
+        {
+          "title": "Present perfect and past simple quiz | ELTbase",
+          "url": "https://www.eltbase.com/quiz/215_08.htm",
+          "topic": "Present perfect and simple past",
+          "type": "link"
+        },
+        {
+          "title": "PAST SIMPLE OR PRESENT PERFECT?",
+          "url": "https://www.montsemorales.com/gramatica/PresPerfPastSim.htm",
+          "topic": "Present perfect and simple past",
+          "type": "link"
+        },
+        {
+          "title": "Simple Past or Present Perfect - Fill-in Exercise",
+          "url": "https://www.englisch-hilfen.de/en/exercises/tenses/simple_past_present_perfect2.htm",
+          "topic": "Present perfect and simple past",
+          "type": "link"
+        },
+        {
+          "title": "Past simple or present perfect : Quiz 1",
+          "url": "https://www.internationalschooltutors.de/English/activities/grammar/multi1/3.html",
+          "topic": "Present perfect and simple past",
+          "type": "link"
+        },
+        {
+          "title": "Past simple or present perfect : Quiz 2",
+          "url": "https://www.internationalschooltutors.de/English/activities/grammar/multi1/4.html",
+          "topic": "Present perfect and simple past",
+          "type": "link"
+        },
+        {
+          "title": "Past Simple and Present Perfect",
+          "url": "http://www.xtec.cat/~eromo2/englishgate/elementary/pasts1.htm",
+          "topic": "Present perfect and simple past",
+          "type": "link"
+        },
+        {
+          "title": "Present Perfect and Simple Past 1 | Continuing Studies at UVic",
+          "url": "https://continuingstudies.uvic.ca/elc/studyzone/410/grammar/ppvpast1",
+          "topic": "Present perfect and simple past",
+          "type": "link"
+        },
+        {
+          "title": "Past Simple or Present Perfect 1",
+          "url": "https://www.perfect-english-grammar.com/past-simple-present-perfect-1.html",
+          "topic": "Present perfect and simple past",
+          "type": "exercise"
+        },
+        {
+          "title": "Past Simple or Present Perfect 2",
+          "url": "https://www.perfect-english-grammar.com/past-simple-present-perfect-2.html",
+          "topic": "Present perfect and simple past",
+          "type": "exercise"
+        },
+        {
+          "title": "Past Simple or Present Perfect 3",
+          "url": "https://www.perfect-english-grammar.com/past-simple-present-perfect-3.html",
+          "topic": "Present perfect and simple past",
+          "type": "exercise"
+        },
+        {
+          "title": "past-simple-vs-present-perfect.ppt",
+          "url": "https://englishcse.wordpress.com/wp-content/uploads/2024/04/past-simple-vs-present-perfect.ppt",
+          "topic": "Present perfect and simple past",
+          "type": "file"
+        },
+        {
+          "title": "https://view.genially.com/606610d6da2fe30ce2f4543e/presentation-present-perfect-simple-and-continuous",
+          "url": "https://view.genially.com/606610d6da2fe30ce2f4543e/presentation-present-perfect-simple-and-continuous",
+          "topic": "Present perfect simple vs present perfect continuous",
+          "type": "link"
+        },
+        {
+          "title": "Present perfect continuous - write 1",
+          "url": "https://agendaweb.org/exercises/verbs/present-perfect-continuous/write-1.htm",
+          "topic": "Present perfect simple vs present perfect continuous",
+          "type": "exercise"
+        },
+        {
+          "title": "Present perfect continuous - write 2",
+          "url": "https://agendaweb.org/exercises/verbs/present-perfect-continuous/write-2.htm",
+          "topic": "Present perfect simple vs present perfect continuous",
+          "type": "exercise"
+        },
+        {
+          "title": "Present perfect simple and continuous quiz | ELTbase",
+          "url": "https://www.eltbase.com/quiz/151_01.htm",
+          "topic": "Present perfect simple vs present perfect continuous",
+          "type": "link"
+        },
+        {
+          "title": "Present perfect simple and continuous quiz 2 | ELTbase",
+          "url": "https://www.eltbase.com/quiz/151_03.htm",
+          "topic": "Present perfect simple vs present perfect continuous",
+          "type": "link"
+        },
+        {
+          "title": "Present perfect simple and continuous quiz 3 | ELTbase",
+          "url": "https://www.eltbase.com/quiz/151_02.htm",
+          "topic": "Present perfect simple vs present perfect continuous",
+          "type": "link"
+        },
+        {
+          "title": "Sentences and Questions in Present Perfect Progressive/Continuous",
+          "url": "https://www.englisch-hilfen.de/en/exercises/tenses/present_perfect_progressive_mix.htm",
+          "topic": "Present perfect simple vs present perfect continuous",
+          "type": "link"
+        },
+        {
+          "title": "Sentences, Questions in the Present Perfect Progressive/Continuous",
+          "url": "https://www.englisch-hilfen.de/en/exercises/tenses/present_perfect_progressive_mix2.htm",
+          "topic": "Present perfect simple vs present perfect continuous",
+          "type": "link"
+        },
+        {
+          "title": "Present perfect: simple or continuous",
+          "url": "https://www.internationalschooltutors.de/English/activities/grammar/multi2/ppsppc.html",
+          "topic": "Present perfect simple vs present perfect continuous",
+          "type": "link"
+        },
+        {
+          "title": "Present perfect simple and present perfect continuous - Test-English",
+          "url": "https://test-english.com/grammar-points/b1/present-perfect-simple-present-perfect-continuous/",
+          "topic": "Present perfect simple vs present perfect continuous",
+          "type": "exercise"
+        },
+        {
+          "title": "Present perfect simple or continuous - Test-English",
+          "url": "https://test-english.com/grammar-points/b1-b2/present-perfect-simple-continuous/",
+          "topic": "Present perfect simple vs present perfect continuous",
+          "type": "exercise"
+        },
+        {
+          "title": "Present Perfect Continuous Exercise 2",
+          "url": "https://www.perfect-english-grammar.com/present-perfect-continuous-exercise-2.html",
+          "topic": "Present perfect simple vs present perfect continuous",
+          "type": "exercise"
+        },
+        {
+          "title": "Present Perfect Continuous Exercise 1",
+          "url": "https://www.perfect-english-grammar.com/present-perfect-continuous-exercise-1.html",
+          "topic": "Present perfect simple vs present perfect continuous",
+          "type": "exercise"
+        },
+        {
+          "title": "Present Perfect or Present Perfect Progressive - Exercise",
+          "url": "https://www.englisch-hilfen.de/en/exercises/tenses/present_perfect_or_progressive.htm",
+          "topic": "Present perfect simple vs present perfect continuous",
+          "type": "link"
+        },
+        {
+          "title": "Present Perfect Continuous exercise",
+          "url": "https://www.focus.olsztyn.pl/en/present-perfect-continuous-exercise.html",
+          "topic": "Present perfect simple vs present perfect continuous",
+          "type": "link"
+        },
+        {
+          "title": "Negations in Present Perfect Progressive/Continuous, English",
+          "url": "https://www.englisch-hilfen.de/en/exercises/tenses/present_perfect_progressive_negation.htm",
+          "topic": "Present perfect simple vs present perfect continuous",
+          "type": "link"
+        },
+        {
+          "title": "Present Perfect Simple & Progressive Quiz - 21 Online Quiz Questions - UsingEnglish.com",
+          "url": "https://www.usingenglish.com/quizzes/154.html",
+          "topic": "Present perfect simple vs present perfect continuous",
+          "type": "link"
+        },
+        {
+          "title": "Present Perfect Simple or Continuous 1",
+          "url": "https://www.perfect-english-grammar.com/present-perfect-present-perfect-continuous-1.html",
+          "topic": "Present perfect simple vs present perfect continuous",
+          "type": "exercise"
+        },
+        {
+          "title": "Present Perfect Simple or Continuous 2",
+          "url": "https://www.perfect-english-grammar.com/present-perfect-present-perfect-continuous-2.html",
+          "topic": "Present perfect simple vs present perfect continuous",
+          "type": "exercise"
+        },
+        {
+          "title": "Present Perfect Simple or Continuous 2",
+          "url": "https://www.perfect-english-grammar.com/present-perfect-present-perfect-continuous-3.html",
+          "topic": "Present perfect simple vs present perfect continuous",
+          "type": "exercise"
+        },
+        {
+          "title": "Present Perfect Simple - Present Perfect Progressive",
+          "url": "https://www.ego4u.com/en/cram-up/grammar/prepersim-preperpro/exercises",
+          "topic": "Present perfect simple vs present perfect continuous",
+          "type": "link"
+        },
+        {
+          "title": "Exercise on Present Perfect Progressive - 07 - English Grammar",
+          "url": "https://www.ego4u.com/en/cram-up/grammar/present-perfect-progressive/exercises?07",
+          "topic": "Present perfect simple vs present perfect continuous",
+          "type": "link"
+        },
+        {
+          "title": "Exercise on Present Perfect Progressive - English Grammar",
+          "url": "https://www.ego4u.com/en/cram-up/grammar/present-perfect-progressive/exercises",
+          "topic": "Present perfect simple vs present perfect continuous",
+          "type": "link"
+        },
+        {
+          "title": "Exercise on Present Perfect Progressive - 06 - English Grammar",
+          "url": "https://www.ego4u.com/en/cram-up/grammar/present-perfect-progressive/exercises?06",
+          "topic": "Present perfect simple vs present perfect continuous",
+          "type": "link"
+        },
+        {
+          "title": "English Test on Present Perfect Progressive 2",
+          "url": "https://www.ego4u.com/en/cram-up/tests/present-perfect-progressive-2",
+          "topic": "Present perfect simple vs present perfect continuous",
+          "type": "link"
+        },
+        {
+          "title": "English Test on Present Perfect Progressive 3",
+          "url": "https://www.ego4u.com/en/cram-up/tests/present-perfect-progressive-3",
+          "topic": "Present perfect simple vs present perfect continuous",
+          "type": "link"
+        },
+        {
+          "title": "English Test on Present Perfect Progressive 3",
+          "url": "https://www.ego4u.com/en/cram-up/tests/present-perfect-progressive-3",
+          "topic": "Present perfect simple vs present perfect continuous",
+          "type": "link"
+        }
+      ],
+      "shortTitle": "Unit 2"
+    },
+    {
+      "id": 199,
+      "slug": "11th-unit-3",
+      "title": "11th – Unit 3",
+      "status": "publish",
+      "hasContent": true,
+      "html": "<h2 class=\"wp-block-heading\">Comparatives and superlatives</h2>\n\n\n\n\n<figure class=\"wp-block-image size-large\"><img src=\"https://englishcse.wordpress.com/wp-content/uploads/2024/08/comparatives-superlatives.gif?w=720\" alt=\"\" class=\"wp-image-568\" loading=\"lazy\"></figure>\n\n\n\n\n<h2 class=\"wp-block-heading\">Comparatives activities</h2>\n\n\n\n\n<ol class=\"wp-block-list\">\n<li><a href=\"https://www.grammar.cl/Games/Comparatives_Superlatives.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Comparatives Superlatives, Free English Grammar Game - Juego de Comparativos Superlativos en inglés</a></li>\n\n\n\n<li><a href=\"https://agendaweb.org/exercises/grammar/comparison/comparatives-quiz.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Comparison - exercises</a></li>\n\n\n\n<li><a href=\"https://agendaweb.org/exercises/grammar/comparison/comparative-forms.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Comparative adjectives</a></li>\n\n\n\n<li><a href=\"https://agendaweb.org/exercises/grammar/comparison/comparison-multiple-1.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Comparison - exercises - comparatives 1</a></li>\n\n\n\n<li><a href=\"https://agendaweb.org/exercises/grammar/comparison/comparatives-1.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Comparison - exercises - comparatives</a></li>\n\n\n\n<li><a href=\"https://agendaweb.org/exercises/grammar/comparison/comparison-match.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Comparison - exercises - comparatives</a></li>\n\n\n\n<li><a href=\"https://agendaweb.org/exercises/grammar/comparison/comparison-write-2.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Comparison - exercises - type the comparative form 2</a></li>\n\n\n\n<li><a href=\"https://agendaweb.org/exercises/grammar/comparison/comparison-write-3.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Comparison - exercises - type the comparative form 3</a></li>\n\n\n\n<li><a href=\"https://agendaweb.org/exercises/grammar/comparison/comparatives-write.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Comparative sentences - write</a></li>\n\n\n\n<li><a href=\"https://agendaweb.org/exercises/grammar/comparison/comparatives-write-2.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Comparatives - exercises</a></li>\n\n\n\n<li><a href=\"https://www.englisch-hilfen.de/en/exercises/adjectives_adverbs/comparison_sentences_3.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Adjectives used in comparisons - Sentences - Exercise</a></li>\n\n\n\n<li><a href=\"https://www.montsemorales.com/gramatica/Comparative.htm\" target=\"_blank\" rel=\"noopener noreferrer\">THE COMPARATIVE</a></li>\n\n\n\n<li><a href=\"https://test-english.com/grammar-points/a1/comparative-adjectives/\" target=\"_blank\" rel=\"noopener noreferrer\">Comparative adjectives – older than, more important than, etc. - Test-English</a></li>\n\n\n\n<li><a href=\"https://agendaweb.org/exercises/grammar/comparison/positive-comparative-superlative.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Comparative adjectives</a></li>\n\n\n\n<li><a href=\"https://agendaweb.org/exercises/grammar/comparison/superlative-forms.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Comparison: superlative forms - exercises</a></li>\n\n\n\n<li><a href=\"https://agendaweb.org/exercises/grammar/comparison/superlatives-1.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Comparison - exercises - superlatives</a></li>\n\n\n\n<li><a href=\"https://agendaweb.org/exercises/grammar/comparison/comparative-superlative.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Comparative and superlative- exercises</a></li>\n\n\n\n<li><a href=\"https://agendaweb.org/exercises/grammar/comparison/comparative-superlative-test.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Comparative and superlative</a></li>\n\n\n\n<li><a href=\"https://agendaweb.org/exercises/grammar/comparison/comparative-superlative-2.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Comparison: comparative and superlative forms - exercises</a></li>\n\n\n\n<li><a href=\"https://agendaweb.org/exercises/grammar/comparison/comparative-superlative-3.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Comparison: positive, comparative and superlative degrees- exercises</a></li>\n\n\n\n<li><a href=\"https://agendaweb.org/exercises/grammar/comparison/comparative-superlative-exercises.htm\" target=\"_blank\" rel=\"noopener noreferrer\">As big as, bigger, the biggest</a></li>\n\n\n\n<li><a href=\"https://agendaweb.org/exercises/grammar/comparison/comparative-superlative-4.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Comparison: comparative and superlative forms - free exercises online</a></li>\n\n\n\n<li><a href=\"https://www.focus.olsztyn.pl/en/comparative-adjective.html\" target=\"_blank\" rel=\"noopener noreferrer\">Comparative adjective</a></li>\n\n\n\n<li><a href=\"https://www.usingenglish.com/quizzes/45.html\" target=\"_blank\" rel=\"noopener noreferrer\">Comparatives and Superlatives Quiz - 16 Online Quiz Questions - UsingEnglish.com</a></li>\n\n\n\n<li><a href=\"https://agendaweb.org/exercises/grammar/comparison/comparatives-as-as.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Comparison as…as - exercises</a></li>\n\n\n\n<li><a href=\"https://agendaweb.org/exercises/grammar/comparison/as-as.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Comparison as…as - quiz</a></li>\n\n\n\n<li><a href=\"https://agendaweb.org/exercises/grammar/comparison/as-as-write.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Comparison: as…as</a></li>\n\n\n\n<li><a href=\"https://agendaweb.org/exercises/grammar/comparison/comparatives-as-as-write.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Comparison as…as - write</a></li>\n\n\n\n<li><a href=\"https://agendaweb.org/exercises/grammar/comparison/comparison-test-1.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Comparatives and superlatives - test 1</a></li>\n\n\n\n<li><a href=\"https://agendaweb.org/exercises/grammar/comparison/comparison-test-2.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Comparatives and superlatives - test 2</a></li>\n\n\n\n<li><a href=\"https://agendaweb.org/exercises/grammar/comparison/comparatives-write-3.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Comparison - exercises</a></li>\n\n\n\n<li><a href=\"https://www.englisch-hilfen.de/en/exercises/adjectives_adverbs/adjectives_comparison_as_as.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Comparison of adjectives with as … as</a></li>\n\n\n\n<li><a href=\"https://www.liveworksheets.com/w/en/english-second-language-esl/108554\" target=\"_blank\" rel=\"noopener noreferrer\">Comparative of Equality worksheet | Live Worksheets</a></li>\n\n\n\n<li><a href=\"https://www.practisingenglish.com/english-grammar-exercises/comparatives_4.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Comparisons of equality exercise 4</a></li>\n</ol>",
+      "resources": [
+        {
+          "title": "Comparatives Superlatives, Free English Grammar Game - Juego de Comparativos Superlativos en inglés",
+          "url": "https://www.grammar.cl/Games/Comparatives_Superlatives.htm",
+          "topic": "Comparatives activities",
+          "type": "link"
+        },
+        {
+          "title": "Comparison - exercises",
+          "url": "https://agendaweb.org/exercises/grammar/comparison/comparatives-quiz.htm",
+          "topic": "Comparatives activities",
+          "type": "exercise"
+        },
+        {
+          "title": "Comparative adjectives",
+          "url": "https://agendaweb.org/exercises/grammar/comparison/comparative-forms.htm",
+          "topic": "Comparatives activities",
+          "type": "exercise"
+        },
+        {
+          "title": "Comparison - exercises - comparatives 1",
+          "url": "https://agendaweb.org/exercises/grammar/comparison/comparison-multiple-1.htm",
+          "topic": "Comparatives activities",
+          "type": "exercise"
+        },
+        {
+          "title": "Comparison - exercises - comparatives",
+          "url": "https://agendaweb.org/exercises/grammar/comparison/comparatives-1.htm",
+          "topic": "Comparatives activities",
+          "type": "exercise"
+        },
+        {
+          "title": "Comparison - exercises - comparatives",
+          "url": "https://agendaweb.org/exercises/grammar/comparison/comparison-match.htm",
+          "topic": "Comparatives activities",
+          "type": "exercise"
+        },
+        {
+          "title": "Comparison - exercises - type the comparative form 2",
+          "url": "https://agendaweb.org/exercises/grammar/comparison/comparison-write-2.htm",
+          "topic": "Comparatives activities",
+          "type": "exercise"
+        },
+        {
+          "title": "Comparison - exercises - type the comparative form 3",
+          "url": "https://agendaweb.org/exercises/grammar/comparison/comparison-write-3.htm",
+          "topic": "Comparatives activities",
+          "type": "exercise"
+        },
+        {
+          "title": "Comparative sentences - write",
+          "url": "https://agendaweb.org/exercises/grammar/comparison/comparatives-write.htm",
+          "topic": "Comparatives activities",
+          "type": "exercise"
+        },
+        {
+          "title": "Comparatives - exercises",
+          "url": "https://agendaweb.org/exercises/grammar/comparison/comparatives-write-2.htm",
+          "topic": "Comparatives activities",
+          "type": "exercise"
+        },
+        {
+          "title": "Adjectives used in comparisons - Sentences - Exercise",
+          "url": "https://www.englisch-hilfen.de/en/exercises/adjectives_adverbs/comparison_sentences_3.htm",
+          "topic": "Comparatives activities",
+          "type": "link"
+        },
+        {
+          "title": "THE COMPARATIVE",
+          "url": "https://www.montsemorales.com/gramatica/Comparative.htm",
+          "topic": "Comparatives activities",
+          "type": "link"
+        },
+        {
+          "title": "Comparative adjectives – older than, more important than, etc. - Test-English",
+          "url": "https://test-english.com/grammar-points/a1/comparative-adjectives/",
+          "topic": "Comparatives activities",
+          "type": "exercise"
+        },
+        {
+          "title": "Comparative adjectives",
+          "url": "https://agendaweb.org/exercises/grammar/comparison/positive-comparative-superlative.htm",
+          "topic": "Comparatives activities",
+          "type": "exercise"
+        },
+        {
+          "title": "Comparison: superlative forms - exercises",
+          "url": "https://agendaweb.org/exercises/grammar/comparison/superlative-forms.htm",
+          "topic": "Comparatives activities",
+          "type": "exercise"
+        },
+        {
+          "title": "Comparison - exercises - superlatives",
+          "url": "https://agendaweb.org/exercises/grammar/comparison/superlatives-1.htm",
+          "topic": "Comparatives activities",
+          "type": "exercise"
+        },
+        {
+          "title": "Comparative and superlative- exercises",
+          "url": "https://agendaweb.org/exercises/grammar/comparison/comparative-superlative.htm",
+          "topic": "Comparatives activities",
+          "type": "exercise"
+        },
+        {
+          "title": "Comparative and superlative",
+          "url": "https://agendaweb.org/exercises/grammar/comparison/comparative-superlative-test.htm",
+          "topic": "Comparatives activities",
+          "type": "exercise"
+        },
+        {
+          "title": "Comparison: comparative and superlative forms - exercises",
+          "url": "https://agendaweb.org/exercises/grammar/comparison/comparative-superlative-2.htm",
+          "topic": "Comparatives activities",
+          "type": "exercise"
+        },
+        {
+          "title": "Comparison: positive, comparative and superlative degrees- exercises",
+          "url": "https://agendaweb.org/exercises/grammar/comparison/comparative-superlative-3.htm",
+          "topic": "Comparatives activities",
+          "type": "exercise"
+        },
+        {
+          "title": "As big as, bigger, the biggest",
+          "url": "https://agendaweb.org/exercises/grammar/comparison/comparative-superlative-exercises.htm",
+          "topic": "Comparatives activities",
+          "type": "exercise"
+        },
+        {
+          "title": "Comparison: comparative and superlative forms - free exercises online",
+          "url": "https://agendaweb.org/exercises/grammar/comparison/comparative-superlative-4.htm",
+          "topic": "Comparatives activities",
+          "type": "exercise"
+        },
+        {
+          "title": "Comparative adjective",
+          "url": "https://www.focus.olsztyn.pl/en/comparative-adjective.html",
+          "topic": "Comparatives activities",
+          "type": "link"
+        },
+        {
+          "title": "Comparatives and Superlatives Quiz - 16 Online Quiz Questions - UsingEnglish.com",
+          "url": "https://www.usingenglish.com/quizzes/45.html",
+          "topic": "Comparatives activities",
+          "type": "link"
+        },
+        {
+          "title": "Comparison as…as - exercises",
+          "url": "https://agendaweb.org/exercises/grammar/comparison/comparatives-as-as.htm",
+          "topic": "Comparatives activities",
+          "type": "exercise"
+        },
+        {
+          "title": "Comparison as…as - quiz",
+          "url": "https://agendaweb.org/exercises/grammar/comparison/as-as.htm",
+          "topic": "Comparatives activities",
+          "type": "exercise"
+        },
+        {
+          "title": "Comparison: as…as",
+          "url": "https://agendaweb.org/exercises/grammar/comparison/as-as-write.htm",
+          "topic": "Comparatives activities",
+          "type": "exercise"
+        },
+        {
+          "title": "Comparison as…as - write",
+          "url": "https://agendaweb.org/exercises/grammar/comparison/comparatives-as-as-write.htm",
+          "topic": "Comparatives activities",
+          "type": "exercise"
+        },
+        {
+          "title": "Comparatives and superlatives - test 1",
+          "url": "https://agendaweb.org/exercises/grammar/comparison/comparison-test-1.htm",
+          "topic": "Comparatives activities",
+          "type": "exercise"
+        },
+        {
+          "title": "Comparatives and superlatives - test 2",
+          "url": "https://agendaweb.org/exercises/grammar/comparison/comparison-test-2.htm",
+          "topic": "Comparatives activities",
+          "type": "exercise"
+        },
+        {
+          "title": "Comparison - exercises",
+          "url": "https://agendaweb.org/exercises/grammar/comparison/comparatives-write-3.htm",
+          "topic": "Comparatives activities",
+          "type": "exercise"
+        },
+        {
+          "title": "Comparison of adjectives with as … as",
+          "url": "https://www.englisch-hilfen.de/en/exercises/adjectives_adverbs/adjectives_comparison_as_as.htm",
+          "topic": "Comparatives activities",
+          "type": "link"
+        },
+        {
+          "title": "Comparative of Equality worksheet | Live Worksheets",
+          "url": "https://www.liveworksheets.com/w/en/english-second-language-esl/108554",
+          "topic": "Comparatives activities",
+          "type": "game"
+        },
+        {
+          "title": "Comparisons of equality exercise 4",
+          "url": "https://www.practisingenglish.com/english-grammar-exercises/comparatives_4.htm",
+          "topic": "Comparatives activities",
+          "type": "link"
+        }
+      ],
+      "shortTitle": "Unit 3"
+    },
+    {
+      "id": 201,
+      "slug": "11th-unit-4",
+      "title": "11th – Unit 4",
+      "status": "publish",
+      "hasContent": false,
+      "html": "",
+      "resources": [],
+      "shortTitle": "Unit 4"
+    }
+  ],
+  "label": "III° Medio",
+  "shortLabel": "III° Medio",
+  "levelGroup": "Enseñanza Media"
+}

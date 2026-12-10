@@ -1,0 +1,475 @@
+{
+  "id": 24,
+  "slug": "10th",
+  "title": "10th",
+  "subtitle": "II° Medio",
+  "cefr": "A2 / B1",
+  "html": "",
+  "resources": [],
+  "units": [
+    {
+      "id": 78,
+      "slug": "10th-unit-0",
+      "title": "10th – Unit 0",
+      "status": "publish",
+      "hasContent": true,
+      "html": "<h2 class=\"wp-block-heading\">Content</h2>\n\n\n\n\n<ul>\n<li>https://test-english.com/grammar-points/a2/past-continuous-past-simple/</li>\n</ul>\n\n\n\n\n<h3 class=\"wp-block-heading\">Activities</h3>\n\n\n\n\n<h2 class=\"wp-block-heading\">Simple past - Negatives</h2>\n\n\n\n\n<ol>\n<li><a href=\"https://agendaweb.org/exercises/verbs/past-simple/negative-regular-irregular\" target=\"_blank\" rel=\"noopener noreferrer\">Negative: regular and irregular</a></li>\n\n\n\n<li><a href=\"https://agendaweb.org/exercises/verbs/past-simple/negative-irregular-forms\" target=\"_blank\" rel=\"noopener noreferrer\">Negative forms - irregular verbs</a></li>\n\n\n\n<li><a href=\"https://agendaweb.org/exercises/verbs/past-simple/negative-forms\" target=\"_blank\" rel=\"noopener noreferrer\">Past simple - negative forms</a></li>\n\n\n\n<li><a href=\"https://agendaweb.org/exercises/verbs/past-simple/negative-write-1\" target=\"_blank\" rel=\"noopener noreferrer\">Past simple: negative - write</a></li>\n\n\n\n<li><a href=\"https://agendaweb.org/exercises/verbs/past-simple/irregular-negative-write\" target=\"_blank\" rel=\"noopener noreferrer\">Affirmative / negative 1 - write</a></li>\n\n\n\n<li><a href=\"https://agendaweb.org/exercises/verbs/past-simple/irregular-negative-write-2\" target=\"_blank\" rel=\"noopener noreferrer\">Affirmative / negative 2 - write</a></li>\n\n\n\n<li><a href=\"https://www.englisch-hilfen.de/en/exercises/tenses/simple_past_negation_sentences.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Negation of sentences </a>1</li>\n\n\n\n<li><a href=\"https://www.englisch-hilfen.de/en/exercises/tenses/simple_past_negation_sentences2.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Negation of sentences 2</a></li>\n\n\n\n<li><a href=\"http://www.adelescorner.org/grammar/past_tense/past_tense_negative.html\" target=\"_blank\" rel=\"noopener noreferrer\">Negative - past simple tense</a></li>\n\n\n\n<li><a href=\"https://www.englisch-hilfen.de/en/exercises/tenses/simple_past_negation_sentences3.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Negations of English sentences</a></li>\n\n\n\n<li><a href=\"https://www.perfect-english-grammar.com/past-simple-exercise-4.html\" target=\"_blank\" rel=\"noopener noreferrer\">Past simple - negative form</a></li>\n\n\n\n<li><a href=\"https://www.liveworksheets.com/worksheets/en/English_as_a_Second_Language_(ESL)/Grammar/Past_Simple_negative_lx1373935sd\" target=\"_blank\" rel=\"noopener noreferrer\">Regular and irregular verbs</a></li>\n\n\n\n<li><a href=\"https://www.montsemorales.com/gramatica/PastSimplNeg2-Sw2-5.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Past simple negative 1</a></li>\n\n\n\n<li><a href=\"https://www.montsemorales.com/gramatica/PastSimpleneg2.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Past simple negative 2</a></li>\n\n\n\n<li><a href=\"https://www.montsemorales.com/gramatica/PastSimplNeg3.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Past simple negative 3</a></li>\n</ol>\n\n\n\n\n<h1 class=\"wp-block-heading\"> </h1>\n\n\n\n\n<h2 class=\"wp-block-heading\">Simple Present vs Present Continuous</h2>\n\n\n\n\n<ul>\n<li><a href=\"https://eslbluesapps.com/m/mc/dodoingm.html\" target=\"_blank\" rel=\"noopener noreferrer\">ESL Blues Questions Present Tense Verbs: DO I, AM I DOING, AM I?</a></li>\n\n\n\n<li><a href=\"https://eslbluesapps.com/m/mc/pcvspsqkm.html\" target=\"_blank\" rel=\"noopener noreferrer\">ESL Blues Quiz I AM DOING and I DO</a></li>\n\n\n\n<li><a href=\"https://eslbluesapps.com/m/mc/tamtamm.html\" target=\"_blank\" rel=\"noopener noreferrer\">ESL Blues Quiz I PLAY Vs. I AM PLAYING</a></li>\n\n\n\n<li><a href=\"https://www.englishexercises.org/makeagame/viewgame.asp?id=1098\" target=\"_blank\" rel=\"noopener noreferrer\">English Exercises: Present Simple or Present Continuous?</a></li>\n\n\n\n<li><a href=\"http://www.xtec.cat/~eromo2/englishgate/elementary/presents1.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Present Simple and Present Continuous</a></li>\n\n\n\n<li><a href=\"https://www.internationalschooltutors.de/English/activities/grammar/multi1/1.html\" target=\"_blank\" rel=\"noopener noreferrer\">Present simple or continuous : Quiz 1</a></li>\n\n\n\n<li><a href=\"https://www.internationalschooltutors.de/English/activities/grammar/multi1/2.html\" target=\"_blank\" rel=\"noopener noreferrer\">Present simple or continuous : Quiz 2</a></li>\n\n\n\n<li><a href=\"https://www.montsemorales.com/gramatica/PresSimpCont2.htm\" target=\"_blank\" rel=\"noopener noreferrer\">PRESENT SIMPLE OR PRESENT CONTINUOUS?</a></li>\n</ul>",
+      "resources": [
+        {
+          "title": "Negative: regular and irregular",
+          "url": "https://agendaweb.org/exercises/verbs/past-simple/negative-regular-irregular",
+          "topic": "Simple past - Negatives",
+          "type": "exercise"
+        },
+        {
+          "title": "Negative forms - irregular verbs",
+          "url": "https://agendaweb.org/exercises/verbs/past-simple/negative-irregular-forms",
+          "topic": "Simple past - Negatives",
+          "type": "exercise"
+        },
+        {
+          "title": "Past simple - negative forms",
+          "url": "https://agendaweb.org/exercises/verbs/past-simple/negative-forms",
+          "topic": "Simple past - Negatives",
+          "type": "exercise"
+        },
+        {
+          "title": "Past simple: negative - write",
+          "url": "https://agendaweb.org/exercises/verbs/past-simple/negative-write-1",
+          "topic": "Simple past - Negatives",
+          "type": "exercise"
+        },
+        {
+          "title": "Affirmative / negative 1 - write",
+          "url": "https://agendaweb.org/exercises/verbs/past-simple/irregular-negative-write",
+          "topic": "Simple past - Negatives",
+          "type": "exercise"
+        },
+        {
+          "title": "Affirmative / negative 2 - write",
+          "url": "https://agendaweb.org/exercises/verbs/past-simple/irregular-negative-write-2",
+          "topic": "Simple past - Negatives",
+          "type": "exercise"
+        },
+        {
+          "title": "Negation of sentences",
+          "url": "https://www.englisch-hilfen.de/en/exercises/tenses/simple_past_negation_sentences.htm",
+          "topic": "Simple past - Negatives",
+          "type": "link"
+        },
+        {
+          "title": "Negation of sentences 2",
+          "url": "https://www.englisch-hilfen.de/en/exercises/tenses/simple_past_negation_sentences2.htm",
+          "topic": "Simple past - Negatives",
+          "type": "link"
+        },
+        {
+          "title": "Negative - past simple tense",
+          "url": "http://www.adelescorner.org/grammar/past_tense/past_tense_negative.html",
+          "topic": "Simple past - Negatives",
+          "type": "link"
+        },
+        {
+          "title": "Negations of English sentences",
+          "url": "https://www.englisch-hilfen.de/en/exercises/tenses/simple_past_negation_sentences3.htm",
+          "topic": "Simple past - Negatives",
+          "type": "link"
+        },
+        {
+          "title": "Past simple - negative form",
+          "url": "https://www.perfect-english-grammar.com/past-simple-exercise-4.html",
+          "topic": "Simple past - Negatives",
+          "type": "exercise"
+        },
+        {
+          "title": "Regular and irregular verbs",
+          "url": "https://www.liveworksheets.com/worksheets/en/English_as_a_Second_Language_(ESL)/Grammar/Past_Simple_negative_lx1373935sd",
+          "topic": "Simple past - Negatives",
+          "type": "game"
+        },
+        {
+          "title": "Past simple negative 1",
+          "url": "https://www.montsemorales.com/gramatica/PastSimplNeg2-Sw2-5.htm",
+          "topic": "Simple past - Negatives",
+          "type": "link"
+        },
+        {
+          "title": "Past simple negative 2",
+          "url": "https://www.montsemorales.com/gramatica/PastSimpleneg2.htm",
+          "topic": "Simple past - Negatives",
+          "type": "link"
+        },
+        {
+          "title": "Past simple negative 3",
+          "url": "https://www.montsemorales.com/gramatica/PastSimplNeg3.htm",
+          "topic": "Simple past - Negatives",
+          "type": "link"
+        },
+        {
+          "title": "ESL Blues Questions Present Tense Verbs: DO I, AM I DOING, AM I?",
+          "url": "https://eslbluesapps.com/m/mc/dodoingm.html",
+          "topic": "Simple Present vs Present Continuous",
+          "type": "link"
+        },
+        {
+          "title": "ESL Blues Quiz I AM DOING and I DO",
+          "url": "https://eslbluesapps.com/m/mc/pcvspsqkm.html",
+          "topic": "Simple Present vs Present Continuous",
+          "type": "link"
+        },
+        {
+          "title": "ESL Blues Quiz I PLAY Vs. I AM PLAYING",
+          "url": "https://eslbluesapps.com/m/mc/tamtamm.html",
+          "topic": "Simple Present vs Present Continuous",
+          "type": "link"
+        },
+        {
+          "title": "English Exercises: Present Simple or Present Continuous?",
+          "url": "https://www.englishexercises.org/makeagame/viewgame.asp?id=1098",
+          "topic": "Simple Present vs Present Continuous",
+          "type": "link"
+        },
+        {
+          "title": "Present Simple and Present Continuous",
+          "url": "http://www.xtec.cat/~eromo2/englishgate/elementary/presents1.htm",
+          "topic": "Simple Present vs Present Continuous",
+          "type": "link"
+        },
+        {
+          "title": "Present simple or continuous : Quiz 1",
+          "url": "https://www.internationalschooltutors.de/English/activities/grammar/multi1/1.html",
+          "topic": "Simple Present vs Present Continuous",
+          "type": "link"
+        },
+        {
+          "title": "Present simple or continuous : Quiz 2",
+          "url": "https://www.internationalschooltutors.de/English/activities/grammar/multi1/2.html",
+          "topic": "Simple Present vs Present Continuous",
+          "type": "link"
+        },
+        {
+          "title": "PRESENT SIMPLE OR PRESENT CONTINUOUS?",
+          "url": "https://www.montsemorales.com/gramatica/PresSimpCont2.htm",
+          "topic": "Simple Present vs Present Continuous",
+          "type": "link"
+        }
+      ],
+      "shortTitle": "Unit 0"
+    },
+    {
+      "id": 187,
+      "slug": "10th-unit-5",
+      "title": "10th – Unit 5",
+      "status": "publish",
+      "hasContent": false,
+      "html": "",
+      "resources": [],
+      "shortTitle": "Unit 5"
+    },
+    {
+      "id": 189,
+      "slug": "10th-unit-6",
+      "title": "10th – Unit 6",
+      "status": "publish",
+      "hasContent": true,
+      "html": "<h1 class=\"wp-block-heading\">Participles</h1>\n\n\n\n\n<p><a href=\"https://agendaweb.org/verbs/past-participle.html\" target=\"_blank\" rel=\"noopener noreferrer\">https://agendaweb.org/verbs/past-participle.html</a></p>\n\n\n\n\n<h2 class=\"wp-block-heading\">Present perfect</h2>\n\n\n\n\n<ul class=\"wp-block-list\">\n<li><a href=\"https://agendaweb.org/exercises/verbs/present-perfect/exercise-1.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Present perfect simple- exercises</a></li>\n\n\n\n<li><a href=\"https://agendaweb.org/exercises/verbs/present-perfect-simple.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Present perfect simple - exercises</a></li>\n\n\n\n<li><a href=\"https://agendaweb.org/exercises/verbs/present-perfect-2.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Present perfect - exercises - esl</a></li>\n\n\n\n<li><a href=\"https://agendaweb.org/exercises/verbs/present-perfect-multiple.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Present perfect exercises 2- esl</a></li>\n\n\n\n<li><a href=\"https://agendaweb.org/exercises/verbs/present-perfect-sentences.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Present perfect exercises - write</a></li>\n\n\n\n<li><a href=\"https://agendaweb.org/exercises/verbs/present-perfect-mixed.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Present perfect exercises: negative - questions</a></li>\n\n\n\n<li><a href=\"https://agendaweb.org/exercises/verbs/present-perfect-questions.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Present perfect exercises: questions</a></li>\n\n\n\n<li><a href=\"https://www.englisch-hilfen.de/en/exercises/questions/present_perfect.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Questions in the Present Perfect</a></li>\n\n\n\n<li><a href=\"https://test-english.com/grammar-points/a2/present-perfect/\" target=\"_blank\" rel=\"noopener noreferrer\">Present perfect – form and use - Test-English</a></li>\n\n\n\n<li><a href=\"https://www.gamestolearnenglish.com/perfect-tense-game/\" target=\"_blank\" rel=\"noopener noreferrer\">Perfect Tense</a></li>\n\n\n\n<li><a href=\"https://www.montsemorales.com/gramatica/PresPerf3pdc.htm\" target=\"_blank\" rel=\"noopener noreferrer\">THE PRESENT PERFECT (3)</a></li>\n\n\n\n<li><a href=\"https://www.montsemorales.com/gramatica/PresPerf4E4u-8.htm\" target=\"_blank\" rel=\"noopener noreferrer\">THE PRESENT PERFECT (4)</a></li>\n\n\n\n<li><a href=\"https://www.grammarism.com/present-perfect-exercises/\" target=\"_blank\" rel=\"noopener noreferrer\">2040 Present Perfect Exercises [101 Online Tests] - Grammarism</a></li>\n\n\n\n<li><a href=\"https://www.internationalschooltutors.de/English/activities/grammar/poly/224.html\" target=\"_blank\" rel=\"noopener noreferrer\">Present perfect : Quiz 1</a></li>\n\n\n\n<li><a href=\"https://www.englisch-hilfen.de/en/exercises/tenses/present_perfect_negation2.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Present Perfect - Negations, English Grammar Exercise Online</a></li>\n\n\n\n<li><a href=\"https://www.perfect-english-grammar.com/present-perfect-exercise-3.html\" target=\"_blank\" rel=\"noopener noreferrer\">Present Perfect Exercise 3</a></li>\n\n\n\n<li><a href=\"https://www.perfect-english-grammar.com/present-perfect-exercise-3.html\" target=\"_blank\" rel=\"noopener noreferrer\">Present Perfect Exercise 3</a></li>\n\n\n\n<li><a href=\"https://www.englisch-hilfen.de/en/exercises/tenses/present_perfect_mix2.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Questions and Sentences in Simple Present Perfect - Grammar Exercise Online</a></li>\n\n\n\n<li><a href=\"https://www.englisch-hilfen.de/en/exercises/tenses/present_perfect_mix.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Sentences and Questions in Present Perfect</a></li>\n\n\n\n<li><a href=\"https://www.perfect-english-grammar.com/present-perfect-exercise-2.html\" target=\"_blank\" rel=\"noopener noreferrer\">Present Perfect Exercise 2</a></li>\n\n\n\n<li><a href=\"https://www.perfect-english-grammar.com/present-perfect-exercise-4.html\" target=\"_blank\" rel=\"noopener noreferrer\">Present Perfect Exercise 4</a></li>\n</ul>\n\n\n\n\n<figure class=\"wp-block-gallery has-nested-images columns-default is-cropped\">\n<figure class=\"wp-block-image size-large\"><img src=\"https://englishcse.wordpress.com/wp-content/uploads/2024/04/present-perfect-tense-english-contractions.jpg?w=720\" alt=\"\" class=\"wp-image-278\" loading=\"lazy\"></figure>\n\n\n\n<figure class=\"wp-block-image size-large\"><img src=\"https://englishcse.wordpress.com/wp-content/uploads/2024/04/present-perfect-tense-in-english.jpg?w=720\" alt=\"\" class=\"wp-image-279\" loading=\"lazy\"></figure>\n\n\n\n<figure class=\"wp-block-image size-large\"><img src=\"https://englishcse.wordpress.com/wp-content/uploads/2024/04/present-perfect-tense-negative-sentences.jpg?w=720\" alt=\"\" class=\"wp-image-277\" loading=\"lazy\"></figure>\n\n\n\n<figure class=\"wp-block-image size-large\"><img src=\"https://englishcse.wordpress.com/wp-content/uploads/2024/04/present-perfect-tense-questions.jpg?w=720\" alt=\"\" class=\"wp-image-280\" loading=\"lazy\"></figure>\n</figure>\n\n\n\n\n<h1 class=\"wp-block-heading\">Simple past vs Present perfect</h1>\n\n\n\n\n<p><a href=\"https://agendaweb.org/exercises/verbs/present-perfect-past-simple/time-expressions.htm\" target=\"_blank\" rel=\"noopener noreferrer\">https://agendaweb.org/exercises/verbs/present-perfect-past-simple/time-expressions.htm</a><br><a href=\"https://agendaweb.org/exercises/verbs/present-perfect-past-simple/exercise-1.htm\" target=\"_blank\" rel=\"noopener noreferrer\">https://agendaweb.org/exercises/verbs/present-perfect-past-simple/exercise-1.htm</a><br><a href=\"https://agendaweb.org/exercises/verbs/present-perfect-past-simple/exercise-2.htm\" target=\"_blank\" rel=\"noopener noreferrer\">https://agendaweb.org/exercises/verbs/present-perfect-past-simple/exercise-2.htm</a><br><a href=\"https://agendaweb.org/exercises/verbs/present-perfect-past-simple/quiz-1.html\" target=\"_blank\" rel=\"noopener noreferrer\">https://agendaweb.org/exercises/verbs/present-perfect-past-simple/quiz-1.html</a><br><a href=\"https://agendaweb.org/exercises/verbs/present-perfect-past-simple/quiz-2.html\" target=\"_blank\" rel=\"noopener noreferrer\">https://agendaweb.org/exercises/verbs/present-perfect-past-simple/quiz-2.html</a><br><a href=\"https://agendaweb.org/exercises/verbs/present-perfect-past-simple/write.htm\" target=\"_blank\" rel=\"noopener noreferrer\">https://agendaweb.org/exercises/verbs/present-perfect-past-simple/write.htm</a><br><a href=\"https://agendaweb.org/exercises/verbs/present-perfect-past-simple/test-1.htm\" target=\"_blank\" rel=\"noopener noreferrer\">https://agendaweb.org/exercises/verbs/present-perfect-past-simple/test-1.htm</a><br><a href=\"https://agendaweb.org/exercises/verbs/present-perfect-past-simple/test-2.htm\" target=\"_blank\" rel=\"noopener noreferrer\">https://agendaweb.org/exercises/verbs/present-perfect-past-simple/test-2.htm</a><br><a href=\"https://agendaweb.org/exercises/verbs/present-perfect-past-simple/test-3.htm\" target=\"_blank\" rel=\"noopener noreferrer\">https://agendaweb.org/exercises/verbs/present-perfect-past-simple/test-3.htm</a><br><a href=\"https://test-english.com/grammar-points/b1/past-simple-present-perfect/\" target=\"_blank\" rel=\"noopener noreferrer\">https://test-english.com/grammar-points/b1/past-simple-present-perfect/</a><br><a href=\"https://www.perfect-english-grammar.com/past-simple-present-perfect-4.html\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.perfect-english-grammar.com/past-simple-present-perfect-4.html</a></p>",
+      "resources": [
+        {
+          "title": "https://agendaweb.org/verbs/past-participle.html",
+          "url": "https://agendaweb.org/verbs/past-participle.html",
+          "topic": "Participles",
+          "type": "exercise"
+        },
+        {
+          "title": "Present perfect simple- exercises",
+          "url": "https://agendaweb.org/exercises/verbs/present-perfect/exercise-1.htm",
+          "topic": "Present perfect",
+          "type": "exercise"
+        },
+        {
+          "title": "Present perfect simple - exercises",
+          "url": "https://agendaweb.org/exercises/verbs/present-perfect-simple.htm",
+          "topic": "Present perfect",
+          "type": "exercise"
+        },
+        {
+          "title": "Present perfect - exercises - esl",
+          "url": "https://agendaweb.org/exercises/verbs/present-perfect-2.htm",
+          "topic": "Present perfect",
+          "type": "exercise"
+        },
+        {
+          "title": "Present perfect exercises 2- esl",
+          "url": "https://agendaweb.org/exercises/verbs/present-perfect-multiple.htm",
+          "topic": "Present perfect",
+          "type": "exercise"
+        },
+        {
+          "title": "Present perfect exercises - write",
+          "url": "https://agendaweb.org/exercises/verbs/present-perfect-sentences.htm",
+          "topic": "Present perfect",
+          "type": "exercise"
+        },
+        {
+          "title": "Present perfect exercises: negative - questions",
+          "url": "https://agendaweb.org/exercises/verbs/present-perfect-mixed.htm",
+          "topic": "Present perfect",
+          "type": "exercise"
+        },
+        {
+          "title": "Present perfect exercises: questions",
+          "url": "https://agendaweb.org/exercises/verbs/present-perfect-questions.htm",
+          "topic": "Present perfect",
+          "type": "exercise"
+        },
+        {
+          "title": "Questions in the Present Perfect",
+          "url": "https://www.englisch-hilfen.de/en/exercises/questions/present_perfect.htm",
+          "topic": "Present perfect",
+          "type": "link"
+        },
+        {
+          "title": "Present perfect – form and use - Test-English",
+          "url": "https://test-english.com/grammar-points/a2/present-perfect/",
+          "topic": "Present perfect",
+          "type": "exercise"
+        },
+        {
+          "title": "Perfect Tense",
+          "url": "https://www.gamestolearnenglish.com/perfect-tense-game/",
+          "topic": "Present perfect",
+          "type": "link"
+        },
+        {
+          "title": "THE PRESENT PERFECT (3)",
+          "url": "https://www.montsemorales.com/gramatica/PresPerf3pdc.htm",
+          "topic": "Present perfect",
+          "type": "link"
+        },
+        {
+          "title": "THE PRESENT PERFECT (4)",
+          "url": "https://www.montsemorales.com/gramatica/PresPerf4E4u-8.htm",
+          "topic": "Present perfect",
+          "type": "link"
+        },
+        {
+          "title": "2040 Present Perfect Exercises [101 Online Tests] - Grammarism",
+          "url": "https://www.grammarism.com/present-perfect-exercises/",
+          "topic": "Present perfect",
+          "type": "link"
+        },
+        {
+          "title": "Present perfect : Quiz 1",
+          "url": "https://www.internationalschooltutors.de/English/activities/grammar/poly/224.html",
+          "topic": "Present perfect",
+          "type": "link"
+        },
+        {
+          "title": "Present Perfect - Negations, English Grammar Exercise Online",
+          "url": "https://www.englisch-hilfen.de/en/exercises/tenses/present_perfect_negation2.htm",
+          "topic": "Present perfect",
+          "type": "link"
+        },
+        {
+          "title": "Present Perfect Exercise 3",
+          "url": "https://www.perfect-english-grammar.com/present-perfect-exercise-3.html",
+          "topic": "Present perfect",
+          "type": "exercise"
+        },
+        {
+          "title": "Present Perfect Exercise 3",
+          "url": "https://www.perfect-english-grammar.com/present-perfect-exercise-3.html",
+          "topic": "Present perfect",
+          "type": "exercise"
+        },
+        {
+          "title": "Questions and Sentences in Simple Present Perfect - Grammar Exercise Online",
+          "url": "https://www.englisch-hilfen.de/en/exercises/tenses/present_perfect_mix2.htm",
+          "topic": "Present perfect",
+          "type": "link"
+        },
+        {
+          "title": "Sentences and Questions in Present Perfect",
+          "url": "https://www.englisch-hilfen.de/en/exercises/tenses/present_perfect_mix.htm",
+          "topic": "Present perfect",
+          "type": "link"
+        },
+        {
+          "title": "Present Perfect Exercise 2",
+          "url": "https://www.perfect-english-grammar.com/present-perfect-exercise-2.html",
+          "topic": "Present perfect",
+          "type": "exercise"
+        },
+        {
+          "title": "Present Perfect Exercise 4",
+          "url": "https://www.perfect-english-grammar.com/present-perfect-exercise-4.html",
+          "topic": "Present perfect",
+          "type": "exercise"
+        },
+        {
+          "title": "https://agendaweb.org/exercises/verbs/present-perfect-past-simple/time-expressions.htm",
+          "url": "https://agendaweb.org/exercises/verbs/present-perfect-past-simple/time-expressions.htm",
+          "topic": "Simple past vs Present perfect",
+          "type": "exercise"
+        },
+        {
+          "title": "https://agendaweb.org/exercises/verbs/present-perfect-past-simple/exercise-1.htm",
+          "url": "https://agendaweb.org/exercises/verbs/present-perfect-past-simple/exercise-1.htm",
+          "topic": "Simple past vs Present perfect",
+          "type": "exercise"
+        },
+        {
+          "title": "https://agendaweb.org/exercises/verbs/present-perfect-past-simple/exercise-2.htm",
+          "url": "https://agendaweb.org/exercises/verbs/present-perfect-past-simple/exercise-2.htm",
+          "topic": "Simple past vs Present perfect",
+          "type": "exercise"
+        },
+        {
+          "title": "https://agendaweb.org/exercises/verbs/present-perfect-past-simple/quiz-1.html",
+          "url": "https://agendaweb.org/exercises/verbs/present-perfect-past-simple/quiz-1.html",
+          "topic": "Simple past vs Present perfect",
+          "type": "exercise"
+        },
+        {
+          "title": "https://agendaweb.org/exercises/verbs/present-perfect-past-simple/quiz-2.html",
+          "url": "https://agendaweb.org/exercises/verbs/present-perfect-past-simple/quiz-2.html",
+          "topic": "Simple past vs Present perfect",
+          "type": "exercise"
+        },
+        {
+          "title": "https://agendaweb.org/exercises/verbs/present-perfect-past-simple/write.htm",
+          "url": "https://agendaweb.org/exercises/verbs/present-perfect-past-simple/write.htm",
+          "topic": "Simple past vs Present perfect",
+          "type": "exercise"
+        },
+        {
+          "title": "https://agendaweb.org/exercises/verbs/present-perfect-past-simple/test-1.htm",
+          "url": "https://agendaweb.org/exercises/verbs/present-perfect-past-simple/test-1.htm",
+          "topic": "Simple past vs Present perfect",
+          "type": "exercise"
+        },
+        {
+          "title": "https://agendaweb.org/exercises/verbs/present-perfect-past-simple/test-2.htm",
+          "url": "https://agendaweb.org/exercises/verbs/present-perfect-past-simple/test-2.htm",
+          "topic": "Simple past vs Present perfect",
+          "type": "exercise"
+        },
+        {
+          "title": "https://agendaweb.org/exercises/verbs/present-perfect-past-simple/test-3.htm",
+          "url": "https://agendaweb.org/exercises/verbs/present-perfect-past-simple/test-3.htm",
+          "topic": "Simple past vs Present perfect",
+          "type": "exercise"
+        },
+        {
+          "title": "https://test-english.com/grammar-points/b1/past-simple-present-perfect/",
+          "url": "https://test-english.com/grammar-points/b1/past-simple-present-perfect/",
+          "topic": "Simple past vs Present perfect",
+          "type": "exercise"
+        },
+        {
+          "title": "https://www.perfect-english-grammar.com/past-simple-present-perfect-4.html",
+          "url": "https://www.perfect-english-grammar.com/past-simple-present-perfect-4.html",
+          "topic": "Simple past vs Present perfect",
+          "type": "exercise"
+        }
+      ],
+      "shortTitle": "Unit 6"
+    },
+    {
+      "id": 191,
+      "slug": "10th-unit-7",
+      "title": "10th – Unit 7",
+      "status": "publish",
+      "hasContent": true,
+      "html": "<h2 class=\"wp-block-heading\">Passive voice</h2>\n\n\n\n\n<ol class=\"wp-block-list\">\n<li><a href=\"https://agendaweb.org/exercises/verbs/passive-voice/active-passive-1.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Active or passive - exercise 1</a></li>\n\n\n\n<li><a href=\"https://agendaweb.org/exercises/verbs/passive-voice/active-passive-2.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Active and passive sentences</a></li>\n\n\n\n<li><a href=\"https://agendaweb.org/exercises/verbs/passive-write-1.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Exercises on passive voice - present</a></li>\n\n\n\n<li><a href=\"https://agendaweb.org/exercises/verbs/passive-voice/passive-1.htm\" target=\"_blank\" rel=\"noopener noreferrer\">From active to passive - 1</a></li>\n\n\n\n<li><a href=\"https://agendaweb.org/exercises/verbs/passive-voice/present-past-write.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Passive voice - write</a></li>\n\n\n\n<li><a href=\"https://agendaweb.org/exercises/verbs/passive-voice/passive-2.htm\" target=\"_blank\" rel=\"noopener noreferrer\">From active to passive</a></li>\n\n\n\n<li><a href=\"https://agendaweb.org/exercises/verbs/passive-1.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Passive voice - exercises</a></li>\n\n\n\n<li><a href=\"https://agendaweb.org/exercises/verbs/passive-write-2.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Exercises on passive voice - present and past</a></li>\n\n\n\n<li><a href=\"https://www.eltbase.com/quiz/018_01.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Passive voice quiz | ELTbase</a></li>\n\n\n\n<li><a href=\"https://www.eslgamesplus.com/passive-voice-past-passive-esl-grammar-sentence-activity-fun-game-online/\" target=\"_blank\" rel=\"noopener noreferrer\">Passive Voice, Past Passive, ESL Grammar Sentence Activity Fun Game Online</a></li>\n\n\n\n<li><a href=\"https://www.perfect-english-grammar.com/passive-exercise-2.html\" target=\"_blank\" rel=\"noopener noreferrer\">Passive Verbs Exercise 2</a></li>\n\n\n\n<li><a href=\"https://www.montsemorales.com/gramatica/Passivpast1.htm\" target=\"_blank\" rel=\"noopener noreferrer\">BY WHOM?</a></li>\n</ol>",
+      "resources": [
+        {
+          "title": "Active or passive - exercise 1",
+          "url": "https://agendaweb.org/exercises/verbs/passive-voice/active-passive-1.htm",
+          "topic": "Passive voice",
+          "type": "exercise"
+        },
+        {
+          "title": "Active and passive sentences",
+          "url": "https://agendaweb.org/exercises/verbs/passive-voice/active-passive-2.htm",
+          "topic": "Passive voice",
+          "type": "exercise"
+        },
+        {
+          "title": "Exercises on passive voice - present",
+          "url": "https://agendaweb.org/exercises/verbs/passive-write-1.htm",
+          "topic": "Passive voice",
+          "type": "exercise"
+        },
+        {
+          "title": "From active to passive - 1",
+          "url": "https://agendaweb.org/exercises/verbs/passive-voice/passive-1.htm",
+          "topic": "Passive voice",
+          "type": "exercise"
+        },
+        {
+          "title": "Passive voice - write",
+          "url": "https://agendaweb.org/exercises/verbs/passive-voice/present-past-write.htm",
+          "topic": "Passive voice",
+          "type": "exercise"
+        },
+        {
+          "title": "From active to passive",
+          "url": "https://agendaweb.org/exercises/verbs/passive-voice/passive-2.htm",
+          "topic": "Passive voice",
+          "type": "exercise"
+        },
+        {
+          "title": "Passive voice - exercises",
+          "url": "https://agendaweb.org/exercises/verbs/passive-1.htm",
+          "topic": "Passive voice",
+          "type": "exercise"
+        },
+        {
+          "title": "Exercises on passive voice - present and past",
+          "url": "https://agendaweb.org/exercises/verbs/passive-write-2.htm",
+          "topic": "Passive voice",
+          "type": "exercise"
+        },
+        {
+          "title": "Passive voice quiz | ELTbase",
+          "url": "https://www.eltbase.com/quiz/018_01.htm",
+          "topic": "Passive voice",
+          "type": "link"
+        },
+        {
+          "title": "Passive Voice, Past Passive, ESL Grammar Sentence Activity Fun Game Online",
+          "url": "https://www.eslgamesplus.com/passive-voice-past-passive-esl-grammar-sentence-activity-fun-game-online/",
+          "topic": "Passive voice",
+          "type": "link"
+        },
+        {
+          "title": "Passive Verbs Exercise 2",
+          "url": "https://www.perfect-english-grammar.com/passive-exercise-2.html",
+          "topic": "Passive voice",
+          "type": "exercise"
+        },
+        {
+          "title": "BY WHOM?",
+          "url": "https://www.montsemorales.com/gramatica/Passivpast1.htm",
+          "topic": "Passive voice",
+          "type": "link"
+        }
+      ],
+      "shortTitle": "Unit 7"
+    },
+    {
+      "id": 193,
+      "slug": "10th-unit-8",
+      "title": "10th – Unit 8",
+      "status": "publish",
+      "hasContent": false,
+      "html": "",
+      "resources": [],
+      "shortTitle": "Unit 8"
+    }
+  ],
+  "label": "II° Medio",
+  "shortLabel": "II° Medio",
+  "levelGroup": "Enseñanza Media"
+}

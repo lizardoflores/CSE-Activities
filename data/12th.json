@@ -1,0 +1,459 @@
+{
+  "id": 26,
+  "slug": "12th",
+  "title": "12th",
+  "subtitle": "IV° Medio",
+  "cefr": "B1",
+  "html": "",
+  "resources": [],
+  "units": [
+    {
+      "id": 82,
+      "slug": "12th-unit-0",
+      "title": "12th – Unit 0",
+      "status": "publish",
+      "hasContent": true,
+      "html": "<h1 style=\"text-align: center\"></h1>\n\n<h3 style=\"text-align: left\"><b>CONTENT</b></h3>\n\n<div><a href=\"https://test-english.com/explanation/a1/present-simple-habits-permanent-situations/\" target=\"_blank\" rel=\"noopener noreferrer\">Present simple – affirmative, negative, questions – Test-English</a></div>\n\n<div><a href=\"https://test-english.com/explanation/a1/present-continuous/\" target=\"_blank\" rel=\"noopener noreferrer\">Present continuous – I'm doing, I'm not doing, Are you doing? – Test-English</a></div>\n\n<div><a href=\"https://test-english.com/explanation/a1/past-simple-regular-irregular/\" target=\"_blank\" rel=\"noopener noreferrer\">Past simple – regular/irregular verbs – Test-English</a></div>\n\n<div><a href=\"https://test-english.com/explanation/a1/past-simple-negatives-questions/\" target=\"_blank\" rel=\"noopener noreferrer\">Past simple – negatives and questions – Test-English</a></div>\n\n<div><a href=\"https://test-english.com/grammar-points/a2/present-perfect/\" target=\"_blank\" rel=\"noopener noreferrer\">Present perfect – form and use – Test-English</a></div>\n\n<div></div>\n\n<div></div>\n\n<div></div>\n\n<h3 style=\"text-align: left\">ACTIVITIES</h3>\n\n<div>Simple past <a href=\"https://wordwall.net/es/resource/2824338/simple-past-irregular-verbs\" target=\"_blank\" rel=\"noopener noreferrer\">Simple Past Irregular verbs - Busca la coincidencia (wordwall.net)</a></div>\n\n<div></div>\n\n<h3 style=\"text-align: left\">Present perfect</h3>\n\n<ol>\n \t<li><a href=\"https://agendaweb.org/exercises/verbs/present-perfect/exercise-1\" target=\"_blank\" rel=\"noopener noreferrer\">Present perfect simple - exercises</a></li>\n \t<li><a href=\"https://agendaweb.org/exercises/verbs/present-perfect-simple\" target=\"_blank\" rel=\"noopener noreferrer\">Present perfect exercises</a></li>\n \t<li><a href=\"https://agendaweb.org/exercises/verbs/present-perfect-2\" target=\"_blank\" rel=\"noopener noreferrer\">Present perfect: have / has</a></li>\n \t<li><a href=\"https://agendaweb.org/exercises/verbs/present-perfect-multiple\" target=\"_blank\" rel=\"noopener noreferrer\">Present perfect - multiple choice</a></li>\n \t<li><a href=\"https://agendaweb.org/exercises/verbs/present-perfect-sentences\" target=\"_blank\" rel=\"noopener noreferrer\">Present perfect - </a>write</li>\n \t<li><a href=\"https://agendaweb.org/exercises/verbs/present-perfect-mixed\" target=\"_blank\" rel=\"noopener noreferrer\">Negative / questions</a> - write</li>\n \t<li><a href=\"https://agendaweb.org/exercises/verbs/present-perfect-questions\" target=\"_blank\" rel=\"noopener noreferrer\">Present perfect - exercises</a></li>\n \t<li><a href=\"https://www.englishexercises.org/makeagame/viewgame.asp?id=2998\" target=\"_blank\" rel=\"noopener noreferrer\">The present perfect tense</a></li>\n \t<li><a href=\"https://www.englisch-hilfen.de/en/exercises/questions/present_perfect.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Questions - present perfect</a></li>\n \t<li><a href=\"https://www.gamestolearnenglish.com/perfect-tense-game/\" target=\"_blank\" rel=\"noopener noreferrer\">Present perfect - game</a></li>\n</ol>",
+      "resources": [
+        {
+          "title": "Present simple – affirmative, negative, questions – Test-English",
+          "url": "https://test-english.com/explanation/a1/present-simple-habits-permanent-situations/",
+          "topic": "CONTENT",
+          "type": "exercise"
+        },
+        {
+          "title": "Present continuous – I'm doing, I'm not doing, Are you doing? – Test-English",
+          "url": "https://test-english.com/explanation/a1/present-continuous/",
+          "topic": "CONTENT",
+          "type": "exercise"
+        },
+        {
+          "title": "Past simple – regular/irregular verbs – Test-English",
+          "url": "https://test-english.com/explanation/a1/past-simple-regular-irregular/",
+          "topic": "CONTENT",
+          "type": "exercise"
+        },
+        {
+          "title": "Past simple – negatives and questions – Test-English",
+          "url": "https://test-english.com/explanation/a1/past-simple-negatives-questions/",
+          "topic": "CONTENT",
+          "type": "exercise"
+        },
+        {
+          "title": "Present perfect – form and use – Test-English",
+          "url": "https://test-english.com/grammar-points/a2/present-perfect/",
+          "topic": "CONTENT",
+          "type": "exercise"
+        },
+        {
+          "title": "Simple Past Irregular verbs - Busca la coincidencia (wordwall.net)",
+          "url": "https://wordwall.net/es/resource/2824338/simple-past-irregular-verbs",
+          "topic": "ACTIVITIES",
+          "type": "game"
+        },
+        {
+          "title": "Present perfect simple - exercises",
+          "url": "https://agendaweb.org/exercises/verbs/present-perfect/exercise-1",
+          "topic": "Present perfect",
+          "type": "exercise"
+        },
+        {
+          "title": "Present perfect exercises",
+          "url": "https://agendaweb.org/exercises/verbs/present-perfect-simple",
+          "topic": "Present perfect",
+          "type": "exercise"
+        },
+        {
+          "title": "Present perfect: have / has",
+          "url": "https://agendaweb.org/exercises/verbs/present-perfect-2",
+          "topic": "Present perfect",
+          "type": "exercise"
+        },
+        {
+          "title": "Present perfect - multiple choice",
+          "url": "https://agendaweb.org/exercises/verbs/present-perfect-multiple",
+          "topic": "Present perfect",
+          "type": "exercise"
+        },
+        {
+          "title": "Present perfect -",
+          "url": "https://agendaweb.org/exercises/verbs/present-perfect-sentences",
+          "topic": "Present perfect",
+          "type": "exercise"
+        },
+        {
+          "title": "Negative / questions",
+          "url": "https://agendaweb.org/exercises/verbs/present-perfect-mixed",
+          "topic": "Present perfect",
+          "type": "exercise"
+        },
+        {
+          "title": "Present perfect - exercises",
+          "url": "https://agendaweb.org/exercises/verbs/present-perfect-questions",
+          "topic": "Present perfect",
+          "type": "exercise"
+        },
+        {
+          "title": "The present perfect tense",
+          "url": "https://www.englishexercises.org/makeagame/viewgame.asp?id=2998",
+          "topic": "Present perfect",
+          "type": "link"
+        },
+        {
+          "title": "Questions - present perfect",
+          "url": "https://www.englisch-hilfen.de/en/exercises/questions/present_perfect.htm",
+          "topic": "Present perfect",
+          "type": "link"
+        },
+        {
+          "title": "Present perfect - game",
+          "url": "https://www.gamestolearnenglish.com/perfect-tense-game/",
+          "topic": "Present perfect",
+          "type": "link"
+        }
+      ],
+      "shortTitle": "Unit 0"
+    },
+    {
+      "id": 203,
+      "slug": "12th-unit-5",
+      "title": "12th – Unit 5",
+      "status": "publish",
+      "hasContent": true,
+      "html": "<h2 class=\"wp-block-heading\">Passive voice</h2>\n\n\n\n\n<ul>\n<li><a href=\"https://agendaweb.org/exercises/verbs/passive-voice/active-passive-1.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Active or passive - exercise 1</a></li>\n\n\n\n<li><a href=\"https://agendaweb.org/exercises/verbs/passive-voice/active-passive-2.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Active and passive sentences</a></li>\n\n\n\n<li><a href=\"https://agendaweb.org/exercises/verbs/passive-write-1.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Exercises on passive voice - present</a></li>\n\n\n\n<li><a href=\"https://agendaweb.org/exercises/verbs/passive-voice/passive-1.htm\" target=\"_blank\" rel=\"noopener noreferrer\">From active to passive - 1</a></li>\n\n\n\n<li><a href=\"https://agendaweb.org/exercises/verbs/passive-voice/present-past-write.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Passive voice - write</a></li>\n\n\n\n<li><a href=\"https://agendaweb.org/exercises/verbs/passive-voice/passive-2.htm\" target=\"_blank\" rel=\"noopener noreferrer\">From active to passive</a></li>\n\n\n\n<li><a href=\"https://agendaweb.org/exercises/verbs/passive-1.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Passive voice - exercises</a></li>\n\n\n\n<li><a href=\"https://agendaweb.org/exercises/verbs/passive-write-2.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Exercises on passive voice - present and past</a></li>\n\n\n\n<li><a href=\"https://agendaweb.org/exercises/verbs/passive-voice/exercise-1.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Active to passive - exercise 1</a></li>\n\n\n\n<li><a href=\"https://agendaweb.org/exercises/verbs/passive-voice/passive-write.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Passive voice - write</a></li>\n\n\n\n<li><a href=\"https://agendaweb.org/exercises/verbs/passive-voice/verb-tenses-write.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Passive voice - verb tenses</a></li>\n\n\n\n<li><a href=\"https://www.eltbase.com/quiz/018_01.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Passive voice quiz | ELTbase</a></li>\n\n\n\n<li><a href=\"https://test-english.com/grammar-points/b1/passive-verb-forms/\" target=\"_blank\" rel=\"noopener noreferrer\">Passive verb forms - Test-English</a></li>\n\n\n\n<li><a href=\"https://test-english.com/grammar-points/b1/active-passive-voice/\" target=\"_blank\" rel=\"noopener noreferrer\">Active and passive voice - Test-English</a></li>\n\n\n\n<li><a href=\"https://www.eslgamesplus.com/passive-voice-past-passive-esl-grammar-sentence-activity-fun-game-online/\" target=\"_blank\" rel=\"noopener noreferrer\">Passive Voice, Past Passive, ESL Grammar Sentence Activity Fun Game Online</a></li>\n</ul>\n\n\n\n\n<figure class=\"wp-block-gallery has-nested-images columns-default is-cropped\">\n<figure class=\"wp-block-image\"><img alt=\"\" loading=\"lazy\"></figure>\n\n\n\n<figure class=\"wp-block-image size-large\"><img src=\"https://englishcse.wordpress.com/wp-content/uploads/2024/04/t-e-1629446181-ks2-what-is-passive-voice-display-poster_ver_1_page-0001-2.jpg?w=1024\" alt=\"\" class=\"wp-image-273\" loading=\"lazy\"></figure>\n</figure>\n\n\n\n\n<figure class=\"wp-block-image size-large\"><img src=\"https://englishcse.wordpress.com/wp-content/uploads/2024/04/passive-voice-poster_page-0001-2.jpg?w=1024\" alt=\"\" class=\"wp-image-274\" loading=\"lazy\"></figure>\n\n\n\n\n<div class=\"file-resource-card\"><div class=\"file-resource-info\"><span class=\"file-badge file-badge-pptx\">PPTX</span><span class=\"file-name\">passive-voice-2</span></div><div class=\"file-actions\"><a href=\"https://englishcse.wordpress.com/wp-content/uploads/2024/04/passive-voice-2.pptx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn-download\">Descargar / Ver</a></div></div>\n<div class=\"wp-block-jetpack-contact-form\">\n\n</div>\n\n\n\n\n<div class=\"file-resource-card\"><div class=\"file-resource-info\"><span class=\"file-badge file-badge-pdf\">PDF</span><span class=\"file-name\">t2-e-5382-verb-tenses-timeline-display-posters-_ver_1</span></div><div class=\"file-actions\"><a href=\"https://englishcse.wordpress.com/wp-content/uploads/2024/05/t2-e-5382-verb-tenses-timeline-display-posters-_ver_1.pdf\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn-download\">Descargar / Ver</a></div></div>\n<div class=\"file-resource-card\"><div class=\"file-resource-info\"><span class=\"file-badge file-badge-pdf\">PDF</span><span class=\"file-name\">t-eal-52-verb-tenses-poster_ver_1</span></div><div class=\"file-actions\"><a href=\"https://englishcse.wordpress.com/wp-content/uploads/2024/05/t-eal-52-verb-tenses-poster_ver_1.pdf\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn-download\">Descargar / Ver</a></div></div>",
+      "resources": [
+        {
+          "title": "Active or passive - exercise 1",
+          "url": "https://agendaweb.org/exercises/verbs/passive-voice/active-passive-1.htm",
+          "topic": "Passive voice",
+          "type": "exercise"
+        },
+        {
+          "title": "Active and passive sentences",
+          "url": "https://agendaweb.org/exercises/verbs/passive-voice/active-passive-2.htm",
+          "topic": "Passive voice",
+          "type": "exercise"
+        },
+        {
+          "title": "Exercises on passive voice - present",
+          "url": "https://agendaweb.org/exercises/verbs/passive-write-1.htm",
+          "topic": "Passive voice",
+          "type": "exercise"
+        },
+        {
+          "title": "From active to passive - 1",
+          "url": "https://agendaweb.org/exercises/verbs/passive-voice/passive-1.htm",
+          "topic": "Passive voice",
+          "type": "exercise"
+        },
+        {
+          "title": "Passive voice - write",
+          "url": "https://agendaweb.org/exercises/verbs/passive-voice/present-past-write.htm",
+          "topic": "Passive voice",
+          "type": "exercise"
+        },
+        {
+          "title": "From active to passive",
+          "url": "https://agendaweb.org/exercises/verbs/passive-voice/passive-2.htm",
+          "topic": "Passive voice",
+          "type": "exercise"
+        },
+        {
+          "title": "Passive voice - exercises",
+          "url": "https://agendaweb.org/exercises/verbs/passive-1.htm",
+          "topic": "Passive voice",
+          "type": "exercise"
+        },
+        {
+          "title": "Exercises on passive voice - present and past",
+          "url": "https://agendaweb.org/exercises/verbs/passive-write-2.htm",
+          "topic": "Passive voice",
+          "type": "exercise"
+        },
+        {
+          "title": "Active to passive - exercise 1",
+          "url": "https://agendaweb.org/exercises/verbs/passive-voice/exercise-1.htm",
+          "topic": "Passive voice",
+          "type": "exercise"
+        },
+        {
+          "title": "Passive voice - write",
+          "url": "https://agendaweb.org/exercises/verbs/passive-voice/passive-write.htm",
+          "topic": "Passive voice",
+          "type": "exercise"
+        },
+        {
+          "title": "Passive voice - verb tenses",
+          "url": "https://agendaweb.org/exercises/verbs/passive-voice/verb-tenses-write.htm",
+          "topic": "Passive voice",
+          "type": "exercise"
+        },
+        {
+          "title": "Passive voice quiz | ELTbase",
+          "url": "https://www.eltbase.com/quiz/018_01.htm",
+          "topic": "Passive voice",
+          "type": "link"
+        },
+        {
+          "title": "Passive verb forms - Test-English",
+          "url": "https://test-english.com/grammar-points/b1/passive-verb-forms/",
+          "topic": "Passive voice",
+          "type": "exercise"
+        },
+        {
+          "title": "Active and passive voice - Test-English",
+          "url": "https://test-english.com/grammar-points/b1/active-passive-voice/",
+          "topic": "Passive voice",
+          "type": "exercise"
+        },
+        {
+          "title": "Passive Voice, Past Passive, ESL Grammar Sentence Activity Fun Game Online",
+          "url": "https://www.eslgamesplus.com/passive-voice-past-passive-esl-grammar-sentence-activity-fun-game-online/",
+          "topic": "Passive voice",
+          "type": "link"
+        },
+        {
+          "title": "passive-voice-2.pptx",
+          "url": "https://englishcse.wordpress.com/wp-content/uploads/2024/04/passive-voice-2.pptx",
+          "topic": "Passive voice",
+          "type": "file"
+        },
+        {
+          "title": "t2-e-5382-verb-tenses-timeline-display-posters-_ver_1.pdf",
+          "url": "https://englishcse.wordpress.com/wp-content/uploads/2024/05/t2-e-5382-verb-tenses-timeline-display-posters-_ver_1.pdf",
+          "topic": "Passive voice",
+          "type": "file"
+        },
+        {
+          "title": "t-eal-52-verb-tenses-poster_ver_1.pdf",
+          "url": "https://englishcse.wordpress.com/wp-content/uploads/2024/05/t-eal-52-verb-tenses-poster_ver_1.pdf",
+          "topic": "Passive voice",
+          "type": "file"
+        }
+      ],
+      "shortTitle": "Unit 5"
+    },
+    {
+      "id": 205,
+      "slug": "12th-unit-6",
+      "title": "12th – Unit 6",
+      "status": "publish",
+      "hasContent": true,
+      "html": "<h2 class=\"wp-block-heading\">Defining relatives clauses</h2>\n\n\n\n\n<ul>\n<li><a href=\"https://dictionary.cambridge.org/grammar/british-grammar/relative-clauses-defining-and-non-defining\" target=\"_blank\" rel=\"noopener noreferrer\">https://dictionary.cambridge.org/grammar/british-grammar/relative-clauses-defining-and-non-defining</a></li>\n</ul>",
+      "resources": [
+        {
+          "title": "https://dictionary.cambridge.org/grammar/british-grammar/relative-clauses-defining-and-non-defining",
+          "url": "https://dictionary.cambridge.org/grammar/british-grammar/relative-clauses-defining-and-non-defining",
+          "topic": "Defining relatives clauses",
+          "type": "link"
+        }
+      ],
+      "shortTitle": "Unit 6"
+    },
+    {
+      "id": 207,
+      "slug": "12th-unit-7",
+      "title": "12th – Unit 7",
+      "status": "publish",
+      "hasContent": true,
+      "html": "<h2 class=\"wp-block-heading\">Reported speech </h2>\n\n\n\n\n<ul class=\"wp-block-list\">\n<li><a href=\"https://www.englisch-hilfen.de/en/grammar_list/reported.htm\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.englisch-hilfen.de/en/grammar_list/reported.htm</a> </li>\n\n\n\n<li><a href=\"https://agendaweb.org/exercises/verbs/reported-speech/present.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Reported speech - present</a></li>\n\n\n\n<li><a href=\"https://agendaweb.org/exercises/verbs/reported-speech/past.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Reported speech - past</a></li>\n\n\n\n<li><a href=\"https://agendaweb.org/exercises/verbs/reported-speech/tenses-1.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Indirect speech - tenses 1</a></li>\n\n\n\n<li><a href=\"https://agendaweb.org/exercises/verbs/reported-speech/write-1.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Indirect speech - exercise 1</a></li>\n\n\n\n<li><a href=\"https://www.englisch-hilfen.de/en/exercises/reported_speech/backshift.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Backshift of Tenses in Reported speech - Online Exercise</a></li>\n\n\n\n<li><a href=\"https://test-english.com/grammar-points/b1/reported-speech-indirect-speech/\" target=\"_blank\" rel=\"noopener noreferrer\">Indirect speech – reported speech - Test-English</a></li>\n\n\n\n<li><a href=\"https://test-english.com/grammar-points/a2/reported-speech-indirect-speech/\" target=\"_blank\" rel=\"noopener noreferrer\">Reported speech – indirect speech - Test-English</a></li>\n\n\n\n<li><a href=\"https://www.perfect-english-grammar.com/reported-speech-exercise-10.html\" target=\"_blank\" rel=\"noopener noreferrer\">Reported Speech Exercise 10</a></li>\n\n\n\n<li><a href=\"https://www.perfect-english-grammar.com/reported-speech-exercise-1.html\" target=\"_blank\" rel=\"noopener noreferrer\">Reported Speech Exercise 1</a></li>\n\n\n\n<li><a href=\"https://www.eltbase.com/quiz/057_01.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Reported speech - transformation exercise 1 | ELTbase</a></li>\n\n\n\n<li><a href=\"https://www.perfect-english-grammar.com/reported-speech-exercise-11.html\" target=\"_blank\" rel=\"noopener noreferrer\">Reported Speech Exercise 11</a></li>\n\n\n\n<li><a href=\"https://www.english-4u.de/en/grammar-exercises/reported-speech.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Reported Speech Exercise - Statements | English4u</a></li>\n\n\n\n<li><a href=\"https://www.english-4u.de/en/grammar-exercises/reported-speech2.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Reported Speech - Grammar Exercise | English4u</a></li>\n\n\n\n<li><a href=\"https://www.english-4u.de/en/grammar-exercises/reported-speech3.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Reported Speech - English Exercise | English4u</a></li>\n\n\n\n<li><a href=\"https://www.english-4u.de/en/grammar-exercises/reported-speech4.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Reported Speech Exercise - Mixed Tenses | English4u</a></li>\n</ul>\n\n\n\n\n<figure class=\"wp-block-image size-large\"><img src=\"https://englishcse.wordpress.com/wp-content/uploads/2024/07/pronouns-1.png?w=875\" alt=\"\" class=\"wp-image-498\" loading=\"lazy\"></figure>\n\n\n\n\n<div class=\"file-resource-card\"><div class=\"file-resource-info\"><span class=\"file-badge file-badge-pptx\">PPTX</span><span class=\"file-name\">Revision de todos los tiempos verbales basicos</span></div><div class=\"file-actions\"><a href=\"https://englishcse.wordpress.com/wp-content/uploads/2024/07/revision-de-todos-los-tiempos-verbales-basicos.pptx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn-download\">Descargar / Ver</a></div></div>\n<div class=\"file-resource-card\"><div class=\"file-resource-info\"><span class=\"file-badge file-badge-pptx\">PPTX</span><span class=\"file-name\">Reported Speech 2020</span></div><div class=\"file-actions\"><a href=\"https://englishcse.wordpress.com/wp-content/uploads/2024/07/reported-speech-2020.pptx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn-download\">Descargar / Ver</a></div></div>\n<div class=\"file-resource-card\"><div class=\"file-resource-info\"><span class=\"file-badge file-badge-docx\">DOCX</span><span class=\"file-name\">Reported-Speech</span></div><div class=\"file-actions\"><a href=\"https://englishcse.wordpress.com/wp-content/uploads/2024/07/reported-speech.docx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn-download\">Descargar / Ver</a></div></div>\n<h2 class=\"wp-block-heading\">Reported questions:</h2>\n\n\n\n<div class=\"video-card\">\n                    <div class=\"video-wrapper\">\n                        <iframe src=\"https://www.youtube.com/embed/JZ_QmGj1s2w\" title=\"Video educativo de YouTube\" loading=\"lazy\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen></iframe>\n                    </div>\n                    <div class=\"video-footer\">\n                        <span class=\"video-badge\">Video</span>\n                        <a href=\"https://www.youtube.com/watch?v=JZ_QmGj1s2w&amp;t=364s\" target=\"_blank\" rel=\"noopener noreferrer\">Abrir en YouTube ↗</a>\n                    </div>\n                </div>\n\n\n\n<ul class=\"wp-block-list\"></ul>\n\n\n\n\n<h2 class=\"wp-block-heading\">Summary:</h2>\n\n\n\n\n<ul class=\"wp-block-list\">\n<li><a href=\"https://www.englisch-hilfen.de/en/grammar/reported_frage.htm\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.englisch-hilfen.de/en/grammar/reported_frage.htm</a></li>\n\n\n\n<li><a href=\"https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/reported-speech-questions\" target=\"_blank\" rel=\"noopener noreferrer\">https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/reported-speech-questions</a></li>\n</ul>\n\n\n\n\n<h2 class=\"wp-block-heading\">Exercises:</h2>\n\n\n\n\n<ul class=\"wp-block-list\">\n<li><a href=\"https://www.englisch-hilfen.de/en/exercises/reported_speech/questions.htm\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.englisch-hilfen.de/en/exercises/reported_speech/questions.htm</a></li>\n\n\n\n<li><a href=\"https://www.englisch-hilfen.de/en/exercises/reported_speech/questions2.htm\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.englisch-hilfen.de/en/exercises/reported_speech/questions2.htm</a></li>\n\n\n\n<li><a href=\"https://www.perfect-english-grammar.com/reported-speech-exercise-2.html\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.perfect-english-grammar.com/reported-speech-exercise-2.html</a></li>\n\n\n\n<li><a href=\"https://www.ego4u.com/en/cram-up/grammar/reported-speech/exercises?05\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.ego4u.com/en/cram-up/grammar/reported-speech/exercises?05</a></li>\n\n\n\n<li><a href=\"https://elt.oup.com/student/solutions/int/grammar/grammar_06_022e?srsltid=AfmBOopWgrY1NQcR47LczGBOkK0EsEqWx_KtEVseSm2Bpv7Ru9jFjrx8&amp;cc=cl&amp;selLanguage=es\" target=\"_blank\" rel=\"noopener noreferrer\">https://elt.oup.com/student/solutions/int/grammar/grammar_06_022e?srsltid=AfmBOopWgrY1NQcR47LczGBOkK0EsEqWx_KtEVseSm2Bpv7Ru9jFjrx8&amp;cc=cl&amp;selLanguage=es</a></li>\n\n\n\n<li><a href=\"https://www.myenglishpages.com/grammar-exercise-reported-speech-questions/\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.myenglishpages.com/grammar-exercise-reported-speech-questions/</a></li>\n</ul>",
+      "resources": [
+        {
+          "title": "https://www.englisch-hilfen.de/en/grammar_list/reported.htm",
+          "url": "https://www.englisch-hilfen.de/en/grammar_list/reported.htm",
+          "topic": "Reported speech",
+          "type": "link"
+        },
+        {
+          "title": "Reported speech - present",
+          "url": "https://agendaweb.org/exercises/verbs/reported-speech/present.htm",
+          "topic": "Reported speech",
+          "type": "exercise"
+        },
+        {
+          "title": "Reported speech - past",
+          "url": "https://agendaweb.org/exercises/verbs/reported-speech/past.htm",
+          "topic": "Reported speech",
+          "type": "exercise"
+        },
+        {
+          "title": "Indirect speech - tenses 1",
+          "url": "https://agendaweb.org/exercises/verbs/reported-speech/tenses-1.htm",
+          "topic": "Reported speech",
+          "type": "exercise"
+        },
+        {
+          "title": "Indirect speech - exercise 1",
+          "url": "https://agendaweb.org/exercises/verbs/reported-speech/write-1.htm",
+          "topic": "Reported speech",
+          "type": "exercise"
+        },
+        {
+          "title": "Backshift of Tenses in Reported speech - Online Exercise",
+          "url": "https://www.englisch-hilfen.de/en/exercises/reported_speech/backshift.htm",
+          "topic": "Reported speech",
+          "type": "link"
+        },
+        {
+          "title": "Indirect speech – reported speech - Test-English",
+          "url": "https://test-english.com/grammar-points/b1/reported-speech-indirect-speech/",
+          "topic": "Reported speech",
+          "type": "exercise"
+        },
+        {
+          "title": "Reported speech – indirect speech - Test-English",
+          "url": "https://test-english.com/grammar-points/a2/reported-speech-indirect-speech/",
+          "topic": "Reported speech",
+          "type": "exercise"
+        },
+        {
+          "title": "Reported Speech Exercise 10",
+          "url": "https://www.perfect-english-grammar.com/reported-speech-exercise-10.html",
+          "topic": "Reported speech",
+          "type": "exercise"
+        },
+        {
+          "title": "Reported Speech Exercise 1",
+          "url": "https://www.perfect-english-grammar.com/reported-speech-exercise-1.html",
+          "topic": "Reported speech",
+          "type": "exercise"
+        },
+        {
+          "title": "Reported speech - transformation exercise 1 | ELTbase",
+          "url": "https://www.eltbase.com/quiz/057_01.htm",
+          "topic": "Reported speech",
+          "type": "link"
+        },
+        {
+          "title": "Reported Speech Exercise 11",
+          "url": "https://www.perfect-english-grammar.com/reported-speech-exercise-11.html",
+          "topic": "Reported speech",
+          "type": "exercise"
+        },
+        {
+          "title": "Reported Speech Exercise - Statements | English4u",
+          "url": "https://www.english-4u.de/en/grammar-exercises/reported-speech.htm",
+          "topic": "Reported speech",
+          "type": "link"
+        },
+        {
+          "title": "Reported Speech - Grammar Exercise | English4u",
+          "url": "https://www.english-4u.de/en/grammar-exercises/reported-speech2.htm",
+          "topic": "Reported speech",
+          "type": "link"
+        },
+        {
+          "title": "Reported Speech - English Exercise | English4u",
+          "url": "https://www.english-4u.de/en/grammar-exercises/reported-speech3.htm",
+          "topic": "Reported speech",
+          "type": "link"
+        },
+        {
+          "title": "Reported Speech Exercise - Mixed Tenses | English4u",
+          "url": "https://www.english-4u.de/en/grammar-exercises/reported-speech4.htm",
+          "topic": "Reported speech",
+          "type": "link"
+        },
+        {
+          "title": "revision-de-todos-los-tiempos-verbales-basicos.pptx",
+          "url": "https://englishcse.wordpress.com/wp-content/uploads/2024/07/revision-de-todos-los-tiempos-verbales-basicos.pptx",
+          "topic": "Reported speech",
+          "type": "file"
+        },
+        {
+          "title": "reported-speech-2020.pptx",
+          "url": "https://englishcse.wordpress.com/wp-content/uploads/2024/07/reported-speech-2020.pptx",
+          "topic": "Reported speech",
+          "type": "file"
+        },
+        {
+          "title": "reported-speech.docx",
+          "url": "https://englishcse.wordpress.com/wp-content/uploads/2024/07/reported-speech.docx",
+          "topic": "Reported speech",
+          "type": "file"
+        },
+        {
+          "title": "watch?v=JZ_QmGj1s2w&t=364s",
+          "url": "https://www.youtube.com/watch?v=JZ_QmGj1s2w&t=364s",
+          "topic": "Reported questions",
+          "type": "video"
+        },
+        {
+          "title": "https://www.englisch-hilfen.de/en/grammar/reported_frage.htm",
+          "url": "https://www.englisch-hilfen.de/en/grammar/reported_frage.htm",
+          "topic": "Summary",
+          "type": "link"
+        },
+        {
+          "title": "https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/reported-speech-questions",
+          "url": "https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/reported-speech-questions",
+          "topic": "Summary",
+          "type": "exercise"
+        },
+        {
+          "title": "https://www.englisch-hilfen.de/en/exercises/reported_speech/questions.htm",
+          "url": "https://www.englisch-hilfen.de/en/exercises/reported_speech/questions.htm",
+          "topic": "Exercises",
+          "type": "link"
+        },
+        {
+          "title": "https://www.englisch-hilfen.de/en/exercises/reported_speech/questions2.htm",
+          "url": "https://www.englisch-hilfen.de/en/exercises/reported_speech/questions2.htm",
+          "topic": "Exercises",
+          "type": "link"
+        },
+        {
+          "title": "https://www.perfect-english-grammar.com/reported-speech-exercise-2.html",
+          "url": "https://www.perfect-english-grammar.com/reported-speech-exercise-2.html",
+          "topic": "Exercises",
+          "type": "exercise"
+        },
+        {
+          "title": "https://www.ego4u.com/en/cram-up/grammar/reported-speech/exercises?05",
+          "url": "https://www.ego4u.com/en/cram-up/grammar/reported-speech/exercises?05",
+          "topic": "Exercises",
+          "type": "link"
+        },
+        {
+          "title": "https://elt.oup.com/student/solutions/int/grammar/grammar_06_022e?srsltid=AfmBOopWgrY1NQcR47LczGBOkK0EsEqWx_KtEVseSm2Bpv7Ru9jFjrx8&cc=cl&selLanguage=es",
+          "url": "https://elt.oup.com/student/solutions/int/grammar/grammar_06_022e?srsltid=AfmBOopWgrY1NQcR47LczGBOkK0EsEqWx_KtEVseSm2Bpv7Ru9jFjrx8&cc=cl&selLanguage=es",
+          "topic": "Exercises",
+          "type": "link"
+        },
+        {
+          "title": "https://www.myenglishpages.com/grammar-exercise-reported-speech-questions/",
+          "url": "https://www.myenglishpages.com/grammar-exercise-reported-speech-questions/",
+          "topic": "Exercises",
+          "type": "link"
+        }
+      ],
+      "shortTitle": "Unit 7"
+    },
+    {
+      "id": 209,
+      "slug": "12th-unit-8",
+      "title": "12th – Unit 8",
+      "status": "publish",
+      "hasContent": true,
+      "html": "<h2 class=\"wp-block-heading\">Third conditional</h2>\n\n\n\n<div class=\"video-card\">\n                    <div class=\"video-wrapper\">\n                        <iframe src=\"https://www.youtube.com/embed/ve4Tk78j6Nc\" title=\"Video educativo de YouTube\" loading=\"lazy\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen></iframe>\n                    </div>\n                    <div class=\"video-footer\">\n                        <span class=\"video-badge\">Video</span>\n                        <a href=\"https://www.youtube.com/watch?v=ve4Tk78j6Nc&amp;t=135s&amp;ab_channel=Ellii%28formerlyESLLibrary%29\" target=\"_blank\" rel=\"noopener noreferrer\">Abrir en YouTube ↗</a>\n                    </div>\n                </div>\n\n\n\n<div class=\"wp-block-jetpack-contact-form\">\n\n</div>\n\n\n\n\n<div class=\"file-resource-card\"><div class=\"file-resource-info\"><span class=\"file-badge file-badge-pptx\">PPTX</span><span class=\"file-name\">t-eal-1644868147-3rd-conditional-presentation-and-practice_ver_3</span></div><div class=\"file-actions\"><a href=\"https://englishcse.wordpress.com/wp-content/uploads/2024/07/t-eal-1644868147-3rd-conditional-presentation-and-practice_ver_3.pptx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn-download\">Descargar / Ver</a></div></div>",
+      "resources": [
+        {
+          "title": "watch?v=ve4Tk78j6Nc&t=135s&ab_channel=Ellii%28formerlyESLLibrary%29",
+          "url": "https://www.youtube.com/watch?v=ve4Tk78j6Nc&t=135s&ab_channel=Ellii%28formerlyESLLibrary%29",
+          "topic": "Third conditional",
+          "type": "video"
+        },
+        {
+          "title": "t-eal-1644868147-3rd-conditional-presentation-and-practice_ver_3.pptx",
+          "url": "https://englishcse.wordpress.com/wp-content/uploads/2024/07/t-eal-1644868147-3rd-conditional-presentation-and-practice_ver_3.pptx",
+          "topic": "Third conditional",
+          "type": "file"
+        }
+      ],
+      "shortTitle": "Unit 8"
+    }
+  ],
+  "label": "IV° Medio",
+  "shortLabel": "IV° Medio",
+  "levelGroup": "Enseñanza Media"
+}
