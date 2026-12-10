@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -15,7 +15,7 @@
     <div class="header-top">
       <a class="brand-link" onclick="navigateTo('home')">
         <div class="brand-crest">
-          <img id="site-logo-img" src="logo.png" alt="Insignia Colegio Sebastián Elcano" />
+          <img id="site-logo-img" src="logo.png" alt="Colegio Sebastián Elcano Crest" />
         </div>
         <div class="brand-titles">
           <h1 id="site-title">English Activities</h1>
@@ -24,7 +24,7 @@
       </a>
 
       <div class="search-box">
-        <input type="search" id="global-search-input" placeholder="Buscar contenido, tema o actividad..." aria-label="Buscar actividades" />
+        <input type="search" id="global-search-input" placeholder="Search content, topic, or activity..." aria-label="Search activities" />
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
           <circle cx="11" cy="11" r="8"></circle>
           <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
@@ -32,29 +32,29 @@
       </div>
     </div>
 
-    <nav class="course-nav" aria-label="Menú de cursos y secciones">
+    <nav class="course-nav" aria-label="Courses and sections menu">
       <div class="course-nav-inner" id="course-nav-inner"></div>
     </nav>
   </header>
 
   <main class="main-wrap" id="app-root">
     <div class="empty-box">
-      <p>Cargando plataforma educativa...</p>
+      <p>Loading educational platform...</p>
     </div>
   </main>
 
   <footer class="site-footer">
     <div class="footer-inner">
       <div>
-        <strong>Departamento de Inglés · Colegio Sebastián Elcano</strong> — San Bernardo, Chile
+        <strong>English Department · Colegio Sebastián Elcano</strong> — San Bernardo, Chile
       </div>
       <div>
-        Plataforma de Práctica Interactiva · Enseñanza Básica y Media
+        Interactive Practice Platform · Elementary &amp; High School
       </div>
     </div>
   </footer>
 
-  <!-- Respaldo local para apertura directa sin servidor web (file://) -->
+  <!-- Local fallback for direct preview without a web server (file://) -->
   <script src="data/offline-bundle.js"></script>
   <script src="app.js"></script>
 </body>

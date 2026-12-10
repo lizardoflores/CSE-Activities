@@ -1,14 +1,14 @@
 {
   "slug": "12th",
-  "title": "12th",
-  "label": "IV° Medio",
-  "levelGroup": "Enseñanza Media",
+  "title": "12th grade",
+  "label": "12th grade",
+  "levelGroup": "High School",
   "cefr": "B1",
   "units": [
     {
       "slug": "unit-0",
       "shortTitle": "Unit 0",
-      "title": "IV° Medio · Unit 0",
+      "title": "12th grade · Unit 0",
       "sections": [
         {
           "heading": "CONTENT",
@@ -110,7 +110,7 @@
     {
       "slug": "unit-5",
       "shortTitle": "Unit 5",
-      "title": "IV° Medio · Unit 5",
+      "title": "12th grade · Unit 5",
       "sections": [
         {
           "heading": "Passive voice",
@@ -197,7 +197,7 @@
     {
       "slug": "unit-6",
       "shortTitle": "Unit 6",
-      "title": "IV° Medio · Unit 6",
+      "title": "12th grade · Unit 6",
       "sections": [
         {
           "heading": "Defining relatives clauses",
@@ -214,7 +214,7 @@
     {
       "slug": "unit-7",
       "shortTitle": "Unit 7",
-      "title": "IV° Medio · Unit 7",
+      "title": "12th grade · Unit 7",
       "sections": [
         {
           "heading": "Reported speech",
@@ -366,7 +366,7 @@
     {
       "slug": "unit-8",
       "shortTitle": "Unit 8",
-      "title": "IV° Medio · Unit 8",
+      "title": "12th grade · Unit 8",
       "sections": [
         {
           "heading": "Third conditional",

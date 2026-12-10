@@ -1,20 +1,20 @@
 {
   "slug": "9th",
-  "title": "9th",
-  "label": "I° Medio",
-  "levelGroup": "Enseñanza Media",
+  "title": "9th grade",
+  "label": "9th grade",
+  "levelGroup": "High School",
   "cefr": "A2 / B1",
   "units": [
     {
       "slug": "unit-0",
       "shortTitle": "Unit 0",
-      "title": "I° Medio · Unit 0",
+      "title": "9th grade · Unit 0",
       "sections": []
     },
     {
       "slug": "unit-1",
       "shortTitle": "Unit 1",
-      "title": "I° Medio · Unit 1",
+      "title": "9th grade · Unit 1",
       "sections": [
         {
           "heading": "Simple past affirmative IRREGULAR VERBS",
@@ -161,7 +161,7 @@
             },
             {
               "type": "game",
-              "title": "Past Tense Short Answers English Grammar Game - Juego de Respuestas cortas en inglés",
+              "title": "Past Tense Short Answers English Grammar Game",
               "url": "https://www.grammar.cl/Games/Short_Answers_Past.htm"
             },
             {
@@ -201,7 +201,7 @@
     {
       "slug": "unit-2",
       "shortTitle": "Unit 2",
-      "title": "I° Medio · Unit 2",
+      "title": "9th grade · Unit 2",
       "sections": [
         {
           "heading": "Past continuous",
@@ -353,13 +353,13 @@
     {
       "slug": "unit-3",
       "shortTitle": "Unit 3",
-      "title": "I° Medio · Unit 3",
+      "title": "9th grade · Unit 3",
       "sections": []
     },
     {
       "slug": "unit-4",
       "shortTitle": "Unit 4",
-      "title": "I° Medio · Unit 4",
+      "title": "9th grade · Unit 4",
       "sections": [
         {
           "heading": "Comparatives",

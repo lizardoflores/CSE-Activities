@@ -1,7 +1,7 @@
 /* ==========================================================================
-   Colegio Sebastián Elcano de San Bernardo · Departamento de Inglés
-   Portal de Recursos y Actividades
-   Paleta Institucional: Azul Marino (#384955) · Verde Esmeralda (#339e5b) · Dorado (#dfc43a)
+   Colegio Sebastián Elcano de San Bernardo · English Department
+   Educational Resources & Activities Portal
+   Brand Palette: Navy (#384955) · Emerald Green (#339e5b) · Gold (#dfc43a)
    ========================================================================== */
 
 :root {
@@ -193,14 +193,14 @@ body {
 }
 
 .nav-item-btn {
-  background: transparent;
-  border: 1px solid transparent;
-  color: #e2e8f0;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  color: #f1f5f9;
   font-family: var(--font-sans);
-  font-size: 0.86rem;
-  font-weight: 500;
-  padding: 0.42rem 0.88rem;
-  border-radius: 8px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  padding: 0.46rem 0.96rem;
+  border-radius: 10px;
   cursor: pointer;
   white-space: nowrap;
   display: inline-flex;
@@ -210,20 +210,28 @@ body {
 }
 
 .nav-item-btn:hover {
-  background: rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.14);
+  border-color: rgba(255, 255, 255, 0.45);
   color: #ffffff;
 }
 
 .nav-item-btn.active {
-  background: var(--green-600);
-  color: #ffffff;
-  font-weight: 600;
+  background: var(--gold-500);
+  color: var(--navy-900);
+  border-color: var(--gold-500);
+  font-weight: 700;
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
 }
 
 .nav-item-btn.listening-pill {
-  border-color: rgba(223, 196, 58, 0.45);
+  border-color: rgba(223, 196, 58, 0.55);
   color: #fef08a;
+}
+
+.nav-item-btn.listening-pill:hover {
+  background: rgba(223, 196, 58, 0.18);
+  border-color: var(--gold-500);
+  color: #fef9c3;
 }
 
 .nav-item-btn.listening-pill.active {

@@ -1,14 +1,14 @@
 {
   "slug": "11th",
-  "title": "11th",
-  "label": "III° Medio",
-  "levelGroup": "Enseñanza Media",
+  "title": "11th grade",
+  "label": "11th grade",
+  "levelGroup": "High School",
   "cefr": "B1",
   "units": [
     {
       "slug": "unit-0",
       "shortTitle": "Unit 0",
-      "title": "III° Medio · Unit 0",
+      "title": "11th grade · Unit 0",
       "sections": [
         {
           "heading": "Content",
@@ -100,7 +100,7 @@
             },
             {
               "type": "note",
-              "title": "Nota gramatical",
+              "title": "Grammar Note",
               "lines": [
                 "Use",
                 "the",
@@ -128,13 +128,13 @@
     {
       "slug": "unit-1",
       "shortTitle": "Unit 1",
-      "title": "III° Medio · Unit 1",
+      "title": "11th grade · Unit 1",
       "sections": []
     },
     {
       "slug": "unit-2",
       "shortTitle": "Unit 2",
-      "title": "III° Medio · Unit 2",
+      "title": "11th grade · Unit 2",
       "sections": [
         {
           "heading": "Present perfect and simple past",
@@ -396,14 +396,14 @@
     {
       "slug": "unit-3",
       "shortTitle": "Unit 3",
-      "title": "III° Medio · Unit 3",
+      "title": "11th grade · Unit 3",
       "sections": [
         {
           "heading": "Comparatives activities",
           "items": [
             {
               "type": "game",
-              "title": "Comparatives Superlatives, Free English Grammar Game - Juego de Comparativos Superlativos en inglés",
+              "title": "Comparatives Superlatives, Free English Grammar Game",
               "url": "https://www.grammar.cl/Games/Comparatives_Superlatives.htm"
             },
             {
@@ -578,7 +578,7 @@
     {
       "slug": "unit-4",
       "shortTitle": "Unit 4",
-      "title": "III° Medio · Unit 4",
+      "title": "11th grade · Unit 4",
       "sections": []
     }
   ]

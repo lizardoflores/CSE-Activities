@@ -1,14 +1,14 @@
 {
   "slug": "7th",
-  "title": "7th",
-  "label": "7° Básico",
-  "levelGroup": "Enseñanza Básica",
+  "title": "7th grade",
+  "label": "7th grade",
+  "levelGroup": "Elementary School",
   "cefr": "A1 / A2",
   "units": [
     {
       "slug": "unit-0",
       "shortTitle": "Unit 0",
-      "title": "7° Básico · Unit 0",
+      "title": "7th grade · Unit 0",
       "sections": [
         {
           "heading": "have got",
@@ -110,7 +110,7 @@
     {
       "slug": "unit-1",
       "shortTitle": "Unit 1",
-      "title": "7° Básico · Unit 1",
+      "title": "7th grade · Unit 1",
       "sections": [
         {
           "heading": "Present simple negative",
@@ -147,7 +147,7 @@
             },
             {
               "type": "game",
-              "title": "Don't vs. Doesn't English Grammar Game Negative Sentences - Juego de Do not y Does not en inglés",
+              "title": "Don't vs. Doesn't English Grammar Game Negative Sentences",
               "url": "https://www.grammar.cl/Games/Dont_Doesnt.htm"
             },
             {
@@ -222,7 +222,7 @@
             },
             {
               "type": "game",
-              "title": "Present Tense Short Answers English Grammar Game - Juego de Respuestas cortas en inglés",
+              "title": "Present Tense Short Answers English Grammar Game",
               "url": "https://www.grammar.cl/Games/Short_Answers_Present.htm"
             },
             {
@@ -252,7 +252,7 @@
     {
       "slug": "unit-2",
       "shortTitle": "Unit 2",
-      "title": "7° Básico · Unit 2",
+      "title": "7th grade · Unit 2",
       "sections": [
         {
           "heading": "Quantifiers",
@@ -334,7 +334,7 @@
             },
             {
               "type": "game",
-              "title": "Adverbs of Frequency Game - Juego de Adverbios de Frecuencia en inglés",
+              "title": "Adverbs of Frequency Game",
               "url": "https://www.grammar.cl/Games/Adverbs_of_Frequency.htm"
             },
             {
@@ -354,7 +354,7 @@
     {
       "slug": "unit-3",
       "shortTitle": "Unit 3",
-      "title": "7° Básico · Unit 3",
+      "title": "7th grade · Unit 3",
       "sections": [
         {
           "heading": "Present continuous",
@@ -456,7 +456,7 @@
             },
             {
               "type": "exercise",
-              "title": "Present Continuous: Ejercicio de inglés.",
+              "title": "Present Continuous Exercise",
               "url": "https://www.curso-ingles.com/practicar/ejercicios/present-continuous"
             },
             {
@@ -616,7 +616,7 @@
     {
       "slug": "unit-4",
       "shortTitle": "Unit 4",
-      "title": "7° Básico · Unit 4",
+      "title": "7th grade · Unit 4",
       "sections": [
         {
           "heading": "Comparatives",

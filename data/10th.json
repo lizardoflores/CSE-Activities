@@ -1,14 +1,14 @@
 {
   "slug": "10th",
-  "title": "10th",
-  "label": "II° Medio",
-  "levelGroup": "Enseñanza Media",
+  "title": "10th grade",
+  "label": "10th grade",
+  "levelGroup": "High School",
   "cefr": "A2 / B1",
   "units": [
     {
       "slug": "unit-0",
       "shortTitle": "Unit 0",
-      "title": "II° Medio · Unit 0",
+      "title": "10th grade · Unit 0",
       "sections": [
         {
           "heading": "Content",
@@ -150,13 +150,13 @@
     {
       "slug": "unit-5",
       "shortTitle": "Unit 5",
-      "title": "II° Medio · Unit 5",
+      "title": "10th grade · Unit 5",
       "sections": []
     },
     {
       "slug": "unit-6",
       "shortTitle": "Unit 6",
-      "title": "II° Medio · Unit 6",
+      "title": "10th grade · Unit 6",
       "sections": [
         {
           "heading": "Participles",
@@ -338,7 +338,7 @@
     {
       "slug": "unit-7",
       "shortTitle": "Unit 7",
-      "title": "II° Medio · Unit 7",
+      "title": "10th grade · Unit 7",
       "sections": [
         {
           "heading": "Passive voice",
@@ -410,7 +410,7 @@
     {
       "slug": "unit-8",
       "shortTitle": "Unit 8",
-      "title": "II° Medio · Unit 8",
+      "title": "10th grade · Unit 8",
       "sections": []
     }
   ]

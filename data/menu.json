@@ -3,7 +3,7 @@
     "title": "English Activities",
     "subtitle": "Colegio Sebastián Elcano · San Bernardo",
     "institution": "Colegio Sebastián Elcano de San Bernardo",
-    "department": "Departamento de Inglés",
+    "department": "English Department",
     "logo": "logo.png"
   },
   "home": {
@@ -19,10 +19,19 @@
   },
   "menu": [
     {
+      "slug": "6th",
+      "label": "6th grade",
+      "title": "6th grade",
+      "levelGroup": "Elementary School",
+      "cefr": "A1",
+      "file": "data/6th.json",
+      "highlighted": false
+    },
+    {
       "slug": "7th",
       "label": "7th grade",
       "title": "7th grade",
-      "levelGroup": "Primary School",
+      "levelGroup": "Elementary School",
       "cefr": "A1 / A2",
       "file": "data/7th.json",
       "highlighted": false
@@ -30,8 +39,8 @@
     {
       "slug": "8th",
       "label": "8th grade",
-      "title": "8th",
-      "levelGroup": "Primary School",
+      "title": "8th grade",
+      "levelGroup": "Elementary School",
       "cefr": "A1 / A2",
       "file": "data/8th.json",
       "highlighted": false
@@ -39,8 +48,8 @@
     {
       "slug": "9th",
       "label": "9th grade",
-      "title": "9th",
-      "levelGroup": "Secondary School",
+      "title": "9th grade",
+      "levelGroup": "High School",
       "cefr": "A2 / B1",
       "file": "data/9th.json",
       "highlighted": false
@@ -48,8 +57,8 @@
     {
       "slug": "10th",
       "label": "10th grade",
-      "title": "10th",
-      "levelGroup": "Secondary School",
+      "title": "10th grade",
+      "levelGroup": "High School",
       "cefr": "A2 / B1",
       "file": "data/10th.json",
       "highlighted": false
@@ -57,8 +66,8 @@
     {
       "slug": "11th",
       "label": "11th grade",
-      "title": "11th",
-      "levelGroup": "Secondary School",
+      "title": "11th grade",
+      "levelGroup": "High School",
       "cefr": "B1",
       "file": "data/11th.json",
       "highlighted": false
@@ -66,8 +75,8 @@
     {
       "slug": "12th",
       "label": "12th grade",
-      "title": "12th",
-      "levelGroup": "Secondary School",
+      "title": "12th grade",
+      "levelGroup": "High School",
       "cefr": "B1",
       "file": "data/12th.json",
       "highlighted": false
@@ -75,8 +84,8 @@
     {
       "slug": "listening-practice",
       "label": "Listening Practice",
-      "title": "LISTENING PRACTICE",
-      "levelGroup": "Práctica Transversal",
+      "title": "Listening Practice",
+      "levelGroup": "Cross-Level Practice",
       "cefr": "A1 – B2",
       "file": "data/listening-practice.json",
       "highlighted": true

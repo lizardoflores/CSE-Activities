@@ -1,6 +1,6 @@
 /* ==========================================================================
-   Colegio Sebastián Elcano de San Bernardo · Departamento de Inglés
-   Controlador modular basado en data/menu.json + JSON individuales por curso
+   Colegio Sebastián Elcano de San Bernardo · English Department
+   Modular controller powered by data/menu.json + individual course JSON files
    ========================================================================== */
 
 let MENU_CONFIG = null;
@@ -15,12 +15,12 @@ const state = {
 };
 
 const TYPE_LABELS = {
-  all: 'Todo',
-  exercise: 'Ejercicios',
-  game: 'Juegos',
+  all: 'All',
+  exercise: 'Exercises',
+  game: 'Games',
   video: 'Videos',
-  summary: 'Guías / Resumen',
-  link: 'Recursos'
+  summary: 'Guides / Summary',
+  link: 'Resources'
 };
 
 async function fetchJsonWithFallback(path, fallbackGetter) {
@@ -75,7 +75,7 @@ async function initPortal() {
     await loadMenuConfig();
   } catch (err) {
     document.getElementById('app-root').innerHTML =
-      '<div class="empty-box"><h3>No se pudo cargar la configuración del menú</h3><p>Verifique que <code>data/menu.json</code> exista y tenga formato JSON válido.</p></div>';
+      '<div class="empty-box"><h3>Unable to load menu configuration</h3><p>Please verify that <code>data/menu.json</code> exists and contains valid JSON.</p></div>';
     return;
   }
 
@@ -99,16 +99,15 @@ async function initPortal() {
 
 function renderTopMenu() {
   const nav = document.getElementById('course-nav-inner');
-  let html = `<button class="nav-item-btn" data-slug="home" onclick="navigateTo('home')">Inicio</button>`;
+  let html = `<button class="nav-item-btn" data-slug="home" onclick="navigateTo('home')">Home</button>`;
 
   for (const item of (MENU_CONFIG.menu || [])) {
     const isHighlighted = Boolean(item.highlighted);
-    const subTag = !isHighlighted && item.title ? `<span class="nav-badge-en">(${item.title})</span>` : '';
     html += `
       <button class="nav-item-btn ${isHighlighted ? 'listening-pill' : ''}"
               data-slug="${item.slug}"
               onclick="navigateTo('${item.slug}')">
-        ${item.label} ${subTag}
+        ${escapeHtml(item.label)}
       </button>
     `;
   }
@@ -216,7 +215,7 @@ function renderView() {
 function renderHomeDashboard(root) {
   const homeCfg = MENU_CONFIG.home || {};
   const welcomeParagraphs = homeCfg.welcomeParagraphs || [
-    'Plataforma de práctica interactiva del Departamento de Inglés del Colegio Sebastián Elcano.'
+    'Interactive practice platform by the English Department at Colegio Sebastián Elcano.'
   ];
   const welcomeHtml = welcomeParagraphs.map(p => `<p>${escapeHtml(p)}</p>`).join('');
   const logoSrc = (MENU_CONFIG.site && MENU_CONFIG.site.logo) || 'logo.png';
@@ -250,15 +249,15 @@ function renderHomeDashboard(root) {
           <div class="course-card-head">
             <div>
               <div class="course-card-title">${escapeHtml(item.label)}</div>
-              <div class="course-card-en">${escapeHtml(item.title || '')} · ${escapeHtml(item.levelGroup || '')}</div>
+              <div class="course-card-en">${escapeHtml(item.levelGroup || '')}</div>
             </div>
-            ${item.cefr ? `<span class="cefr-pill">MCER ${escapeHtml(item.cefr)}</span>` : ''}
+            ${item.cefr ? `<span class="cefr-pill">CEFR ${escapeHtml(item.cefr)}</span>` : ''}
           </div>
           <div class="unit-chips-preview">${unitsPreview}</div>
         </div>
         <div class="course-card-foot">
-          <span>${totalResources} actividades y recursos</span>
-          <span class="cta-arrow">Ingresar →</span>
+          <span>${totalResources} activities &amp; resources</span>
+          <span class="cta-arrow">Explore →</span>
         </div>
       </article>
     `;
@@ -272,13 +271,13 @@ function renderHomeDashboard(root) {
         ${welcomeHtml}
       </div>
       <div class="hero-emblem">
-        <img src="${logoSrc}" alt="Insignia Colegio Sebastián Elcano" />
+        <img src="${logoSrc}" alt="Colegio Sebastián Elcano Crest" />
       </div>
     </section>
 
     <div class="section-bar">
-      <h3>Cursos y Áreas de Práctica</h3>
-      <span>Seleccione un curso en el menú superior o en las tarjetas inferiores</span>
+      <h3>Courses &amp; Practice Areas</h3>
+      <span>Select a grade level from the top menu or the cards below</span>
     </div>
 
     <section class="courses-grid">
@@ -293,7 +292,6 @@ function renderCourseWorkspace(root) {
 
   const hasUnits = Array.isArray(course.units) && course.units.length > 0;
 
-  // Vista sin unidades laterales (ej. Listening Practice)
   if (!hasUnits) {
     const flatItems = flattenSectionsItems(course.sections);
     const filterBar = renderFilterBar(flatItems);
@@ -308,8 +306,8 @@ function renderCourseWorkspace(root) {
       <section class="content-panel">
         <div class="panel-header">
           <div>
-            <h2>${escapeHtml(course.label)} (${escapeHtml(course.title)})</h2>
-            <p class="panel-meta">${escapeHtml(course.levelGroup || '')} · ${flatItems.length} actividades disponibles</p>
+            <h2>${escapeHtml(course.label)}</h2>
+            <p class="panel-meta">${escapeHtml(course.levelGroup || '')} · ${flatItems.length} activities available</p>
           </div>
           ${filterBar}
         </div>
@@ -320,7 +318,6 @@ function renderCourseWorkspace(root) {
     return;
   }
 
-  // Vista de curso con barra lateral de unidades
   const activeUnit = course.units.find(u => u.slug === state.unitSlug) || course.units[0];
   const unitItems = flattenSectionsItems(activeUnit.sections);
 
@@ -341,8 +338,8 @@ function renderCourseWorkspace(root) {
   if (!activeUnit.sections || activeUnit.sections.length === 0) {
     mainBody = `
       <div class="empty-box">
-        <h3>Unidad sin actividades publicadas</h3>
-        <p>Los recursos de <strong>${escapeHtml(course.label)} · ${escapeHtml(activeUnit.shortTitle)}</strong> aún no se encuentran cargados en <code>data/${escapeHtml(course.slug)}.json</code>.</p>
+        <h3>No activities published in this unit</h3>
+        <p>Resources for <strong>${escapeHtml(course.label)} · ${escapeHtml(activeUnit.shortTitle)}</strong> have not been added to <code>data/${escapeHtml(course.slug)}.json</code> yet.</p>
       </div>
     `;
   } else if (state.filterType === 'all') {
@@ -355,8 +352,8 @@ function renderCourseWorkspace(root) {
     <div class="course-layout">
       <aside class="units-sidebar">
         <div class="sidebar-top">
-          <h2>${escapeHtml(course.label)} (${escapeHtml(course.title)})</h2>
-          <p>${escapeHtml(course.levelGroup || '')}${course.cefr ? ` · Nivel MCER ${escapeHtml(course.cefr)}` : ''}</p>
+          <h2>${escapeHtml(course.label)}</h2>
+          <p>${escapeHtml(course.levelGroup || '')}${course.cefr ? ` · CEFR Level ${escapeHtml(course.cefr)}` : ''}</p>
         </div>
         <ul class="units-menu">${sidebarItems}</ul>
       </aside>
@@ -365,7 +362,7 @@ function renderCourseWorkspace(root) {
         <div class="panel-header">
           <div>
             <h2>${escapeHtml(course.label)} · ${escapeHtml(activeUnit.shortTitle)}</h2>
-            <p class="panel-meta">${unitItems.length} recursos disponibles en esta unidad</p>
+            <p class="panel-meta">${unitItems.length} resources available in this unit</p>
           </div>
           ${unitItems.length > 0 ? renderFilterBar(unitItems) : ''}
         </div>
@@ -406,7 +403,7 @@ function renderTopicSections(sections) {
           </div>
           <div class="video-footer">
             <span class="video-badge">Video</span>
-            <a href="${escapeHtml(v.url)}" target="_blank" rel="noopener noreferrer">Abrir en YouTube ↗</a>
+            <a href="${escapeHtml(v.url)}" target="_blank" rel="noopener noreferrer">Open on YouTube ↗</a>
           </div>
         </div>
       `;
@@ -414,7 +411,7 @@ function renderTopicSections(sections) {
 
     const notesHtml = notes.map(n => `
       <div class="note-card">
-        <div class="note-card-title">${escapeHtml(n.title || 'Nota gramatical')}</div>
+        <div class="note-card-title">${escapeHtml(n.title || 'Grammar Note')}</div>
         ${(n.lines || []).map(line => `<p>${escapeHtml(line)}</p>`).join('')}
       </div>
     `).join('');
@@ -422,7 +419,7 @@ function renderTopicSections(sections) {
     const linksHtml = links.length > 0 ? `<div class="cards-grid">` + links.map(r => `
       <article class="resource-card">
         <div class="res-card-top">
-          <span class="res-type-badge type-${escapeHtml(r.type || 'link')}">${TYPE_LABELS[r.type] || 'Recurso'}</span>
+          <span class="res-type-badge type-${escapeHtml(r.type || 'link')}">${TYPE_LABELS[r.type] || 'Resource'}</span>
           <span class="res-topic-tag" title="${escapeHtml(sec.heading || '')}">${escapeHtml(sec.heading || '')}</span>
         </div>
         <a class="res-card-link" href="${escapeHtml(r.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(r.title)} ↗</a>
@@ -464,12 +461,12 @@ function applyTypeFilter(type) {
 function renderResourceGrid(items, type) {
   const list = type === 'all' ? items : items.filter(r => r.type === type);
   if (list.length === 0) {
-    return `<div class="empty-box"><p>No existen recursos en esta categoría.</p></div>`;
+    return `<div class="empty-box"><p>No resources found in this category.</p></div>`;
   }
   return `<div class="cards-grid">` + list.map(r => `
     <article class="resource-card">
       <div class="res-card-top">
-        <span class="res-type-badge type-${escapeHtml(r.type || 'link')}">${TYPE_LABELS[r.type] || 'Recurso'}</span>
+        <span class="res-type-badge type-${escapeHtml(r.type || 'link')}">${TYPE_LABELS[r.type] || 'Resource'}</span>
         <span class="res-topic-tag" title="${escapeHtml(r.topic)}">${escapeHtml(r.topic)}</span>
       </div>
       <a class="res-card-link" href="${escapeHtml(r.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(r.title)} ↗</a>
@@ -524,13 +521,13 @@ function renderSearchResults(root) {
   const cards = hits.slice(0, 90).map(h => `
     <article class="resource-card">
       <div class="res-card-top">
-        <span class="res-type-badge type-${escapeHtml(h.type || 'link')}">${TYPE_LABELS[h.type] || 'Recurso'}</span>
+        <span class="res-type-badge type-${escapeHtml(h.type || 'link')}">${TYPE_LABELS[h.type] || 'Resource'}</span>
         <span class="res-topic-tag" title="${escapeHtml(h.place)}">${escapeHtml(h.place)}</span>
       </div>
       <a class="res-card-link" href="${escapeHtml(h.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(h.title)} ↗</a>
       <div class="res-card-foot">
-        <span>Tema: ${escapeHtml(h.topic)}</span>
-        <a href="#${escapeHtml(h.hash)}">Ir a unidad →</a>
+        <span>Topic: ${escapeHtml(h.topic)}</span>
+        <a href="#${escapeHtml(h.hash)}">Go to unit →</a>
       </div>
     </article>
   `).join('');
@@ -539,14 +536,14 @@ function renderSearchResults(root) {
     <section class="content-panel">
       <div class="panel-header">
         <div>
-          <h2>Resultados para "${escapeHtml(state.searchQuery)}"</h2>
-          <p class="panel-meta">${hits.length} recursos encontrados en toda la plataforma</p>
+          <h2>Results for "${escapeHtml(state.searchQuery)}"</h2>
+          <p class="panel-meta">${hits.length} resources found across the platform</p>
         </div>
-        <button class="filter-pill" onclick="navigateTo('home')">Cerrar búsqueda</button>
+        <button class="filter-pill" onclick="navigateTo('home')">Close search</button>
       </div>
       ${hits.length > 0
         ? `<div class="cards-grid">${cards}</div>`
-        : `<div class="empty-box"><h3>Sin coincidencias</h3><p>Pruebe con otro contenido gramatical o vocabulario (ejemplo: Present Simple, Past Continuous, Passive Voice, Listening).</p></div>`}
+        : `<div class="empty-box"><h3>No matches found</h3><p>Try another grammar topic or vocabulary keyword (e.g., Present Simple, Past Continuous, Passive Voice, Listening).</p></div>`}
     </section>
   `;
 }

@@ -1,14 +1,14 @@
 {
   "slug": "8th",
-  "title": "8th",
-  "label": "8° Básico",
-  "levelGroup": "Enseñanza Básica",
+  "title": "8th grade",
+  "label": "8th grade",
+  "levelGroup": "Elementary School",
   "cefr": "A1 / A2",
   "units": [
     {
       "slug": "unit-0",
       "shortTitle": "Unit 0",
-      "title": "8° Básico · Unit 0",
+      "title": "8th grade · Unit 0",
       "sections": [
         {
           "heading": "Present continuous",
@@ -250,7 +250,7 @@
     {
       "slug": "unit-5",
       "shortTitle": "Unit 5",
-      "title": "8° Básico · Unit 5",
+      "title": "8th grade · Unit 5",
       "sections": [
         {
           "heading": "Verb be in past",
@@ -322,7 +322,7 @@
             },
             {
               "type": "game",
-              "title": "To Be Past Tense Free English Grammar Game - Juego de Ser y Estar en inglés Tiempo Pasado",
+              "title": "To Be Past Tense Free English Grammar Game",
               "url": "https://www.grammar.cl/Games/To_Be_Past.htm"
             },
             {
@@ -397,7 +397,7 @@
     {
       "slug": "unit-6",
       "shortTitle": "Unit 6",
-      "title": "8° Básico · Unit 6",
+      "title": "8th grade · Unit 6",
       "sections": [
         {
           "heading": "Simple past irregular verb | Affirmative",
@@ -659,7 +659,7 @@
             },
             {
               "type": "game",
-              "title": "Past Tense Short Answers English Grammar Game - Juego de Respuestas cortas en inglés",
+              "title": "Past Tense Short Answers English Grammar Game",
               "url": "https://www.grammar.cl/Games/Short_Answers_Past.htm"
             },
             {
@@ -699,7 +699,7 @@
     {
       "slug": "unit-7",
       "shortTitle": "Unit 7",
-      "title": "8° Básico · Unit 7",
+      "title": "8th grade · Unit 7",
       "sections": [
         {
           "heading": "be going to",
@@ -836,7 +836,7 @@
     {
       "slug": "unit-8",
       "shortTitle": "Unit 8",
-      "title": "8° Básico · Unit 8",
+      "title": "8th grade · Unit 8",
       "sections": [
         {
           "heading": "Present perfect",
