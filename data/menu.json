@@ -20,54 +20,54 @@
   "menu": [
     {
       "slug": "7th",
-      "label": "7° Básico",
-      "title": "7th",
-      "levelGroup": "Enseñanza Básica",
+      "label": "7th grade",
+      "title": "xxx",
+      "levelGroup": "Primary School",
       "cefr": "A1 / A2",
       "file": "data/7th.json",
       "highlighted": false
     },
     {
       "slug": "8th",
-      "label": "8° Básico",
+      "label": "8th grade",
       "title": "8th",
-      "levelGroup": "Enseñanza Básica",
+      "levelGroup": "Primary School",
       "cefr": "A1 / A2",
       "file": "data/8th.json",
       "highlighted": false
     },
     {
       "slug": "9th",
-      "label": "I° Medio",
+      "label": "9th grade",
       "title": "9th",
-      "levelGroup": "Enseñanza Media",
+      "levelGroup": "Secondary School",
       "cefr": "A2 / B1",
       "file": "data/9th.json",
       "highlighted": false
     },
     {
       "slug": "10th",
-      "label": "II° Medio",
+      "label": "10th grade",
       "title": "10th",
-      "levelGroup": "Enseñanza Media",
+      "levelGroup": "Secondary School",
       "cefr": "A2 / B1",
       "file": "data/10th.json",
       "highlighted": false
     },
     {
       "slug": "11th",
-      "label": "III° Medio",
+      "label": "11th grade",
       "title": "11th",
-      "levelGroup": "Enseñanza Media",
+      "levelGroup": "Secondary School",
       "cefr": "B1",
       "file": "data/11th.json",
       "highlighted": false
     },
     {
       "slug": "12th",
-      "label": "IV° Medio",
+      "label": "12th grade",
       "title": "12th",
-      "levelGroup": "Enseñanza Media",
+      "levelGroup": "Secondary School",
       "cefr": "B1",
       "file": "data/12th.json",
       "highlighted": false
