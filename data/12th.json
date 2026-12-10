@@ -1,0 +1,384 @@
+{
+  "slug": "12th",
+  "title": "12th",
+  "label": "IV° Medio",
+  "levelGroup": "Enseñanza Media",
+  "cefr": "B1",
+  "units": [
+    {
+      "slug": "unit-0",
+      "shortTitle": "Unit 0",
+      "title": "IV° Medio · Unit 0",
+      "sections": [
+        {
+          "heading": "CONTENT",
+          "items": [
+            {
+              "type": "summary",
+              "title": "Present simple – affirmative, negative, questions – Test-English",
+              "url": "https://test-english.com/explanation/a1/present-simple-habits-permanent-situations/"
+            },
+            {
+              "type": "summary",
+              "title": "Present continuous – I'm doing, I'm not doing, Are you doing? – Test-English",
+              "url": "https://test-english.com/explanation/a1/present-continuous/"
+            },
+            {
+              "type": "summary",
+              "title": "Past simple – regular/irregular verbs – Test-English",
+              "url": "https://test-english.com/explanation/a1/past-simple-regular-irregular/"
+            },
+            {
+              "type": "summary",
+              "title": "Past simple – negatives and questions – Test-English",
+              "url": "https://test-english.com/explanation/a1/past-simple-negatives-questions/"
+            },
+            {
+              "type": "exercise",
+              "title": "Present perfect – form and use – Test-English",
+              "url": "https://test-english.com/grammar-points/a2/present-perfect/"
+            }
+          ]
+        },
+        {
+          "heading": "ACTIVITIES",
+          "items": [
+            {
+              "type": "game",
+              "title": "Simple Past Irregular verbs - Busca la coincidencia (wordwall.net)",
+              "url": "https://wordwall.net/es/resource/2824338/simple-past-irregular-verbs"
+            }
+          ]
+        },
+        {
+          "heading": "Present perfect",
+          "items": [
+            {
+              "type": "exercise",
+              "title": "Present perfect simple - exercises",
+              "url": "https://agendaweb.org/exercises/verbs/present-perfect/exercise-1"
+            },
+            {
+              "type": "exercise",
+              "title": "Present perfect exercises",
+              "url": "https://agendaweb.org/exercises/verbs/present-perfect-simple"
+            },
+            {
+              "type": "exercise",
+              "title": "Present perfect: have / has",
+              "url": "https://agendaweb.org/exercises/verbs/present-perfect-2"
+            },
+            {
+              "type": "exercise",
+              "title": "Present perfect - multiple choice",
+              "url": "https://agendaweb.org/exercises/verbs/present-perfect-multiple"
+            },
+            {
+              "type": "exercise",
+              "title": "Present perfect",
+              "url": "https://agendaweb.org/exercises/verbs/present-perfect-sentences"
+            },
+            {
+              "type": "exercise",
+              "title": "Negative / questions",
+              "url": "https://agendaweb.org/exercises/verbs/present-perfect-mixed"
+            },
+            {
+              "type": "exercise",
+              "title": "Present perfect - exercises",
+              "url": "https://agendaweb.org/exercises/verbs/present-perfect-questions"
+            },
+            {
+              "type": "exercise",
+              "title": "The present perfect tense",
+              "url": "https://www.englishexercises.org/makeagame/viewgame.asp?id=2998"
+            },
+            {
+              "type": "exercise",
+              "title": "Questions - present perfect",
+              "url": "https://www.englisch-hilfen.de/en/exercises/questions/present_perfect.htm"
+            },
+            {
+              "type": "game",
+              "title": "Present perfect - game",
+              "url": "https://www.gamestolearnenglish.com/perfect-tense-game/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "unit-5",
+      "shortTitle": "Unit 5",
+      "title": "IV° Medio · Unit 5",
+      "sections": [
+        {
+          "heading": "Passive voice",
+          "items": [
+            {
+              "type": "exercise",
+              "title": "Active or passive - exercise 1",
+              "url": "https://agendaweb.org/exercises/verbs/passive-voice/active-passive-1.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Active and passive sentences",
+              "url": "https://agendaweb.org/exercises/verbs/passive-voice/active-passive-2.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Exercises on passive voice - present",
+              "url": "https://agendaweb.org/exercises/verbs/passive-write-1.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "From active to passive - 1",
+              "url": "https://agendaweb.org/exercises/verbs/passive-voice/passive-1.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Passive voice - write",
+              "url": "https://agendaweb.org/exercises/verbs/passive-voice/present-past-write.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "From active to passive",
+              "url": "https://agendaweb.org/exercises/verbs/passive-voice/passive-2.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Passive voice - exercises",
+              "url": "https://agendaweb.org/exercises/verbs/passive-1.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Exercises on passive voice - present and past",
+              "url": "https://agendaweb.org/exercises/verbs/passive-write-2.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Active to passive - exercise 1",
+              "url": "https://agendaweb.org/exercises/verbs/passive-voice/exercise-1.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Passive voice - write",
+              "url": "https://agendaweb.org/exercises/verbs/passive-voice/passive-write.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Passive voice - verb tenses",
+              "url": "https://agendaweb.org/exercises/verbs/passive-voice/verb-tenses-write.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Passive voice quiz | ELTbase",
+              "url": "https://www.eltbase.com/quiz/018_01.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Passive verb forms - Test-English",
+              "url": "https://test-english.com/grammar-points/b1/passive-verb-forms/"
+            },
+            {
+              "type": "exercise",
+              "title": "Active and passive voice - Test-English",
+              "url": "https://test-english.com/grammar-points/b1/active-passive-voice/"
+            },
+            {
+              "type": "game",
+              "title": "Passive Voice, Past Passive, ESL Grammar Sentence Activity Fun Game Online",
+              "url": "https://www.eslgamesplus.com/passive-voice-past-passive-esl-grammar-sentence-activity-fun-game-online/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "unit-6",
+      "shortTitle": "Unit 6",
+      "title": "IV° Medio · Unit 6",
+      "sections": [
+        {
+          "heading": "Defining relatives clauses",
+          "items": [
+            {
+              "type": "summary",
+              "title": "Relative clauses defining and non defining",
+              "url": "https://dictionary.cambridge.org/grammar/british-grammar/relative-clauses-defining-and-non-defining"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "unit-7",
+      "shortTitle": "Unit 7",
+      "title": "IV° Medio · Unit 7",
+      "sections": [
+        {
+          "heading": "Reported speech",
+          "items": [
+            {
+              "type": "summary",
+              "title": "Reported",
+              "url": "https://www.englisch-hilfen.de/en/grammar_list/reported.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Reported speech - present",
+              "url": "https://agendaweb.org/exercises/verbs/reported-speech/present.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Reported speech - past",
+              "url": "https://agendaweb.org/exercises/verbs/reported-speech/past.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Indirect speech - tenses 1",
+              "url": "https://agendaweb.org/exercises/verbs/reported-speech/tenses-1.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Indirect speech - exercise 1",
+              "url": "https://agendaweb.org/exercises/verbs/reported-speech/write-1.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Backshift of Tenses in Reported speech - Online Exercise",
+              "url": "https://www.englisch-hilfen.de/en/exercises/reported_speech/backshift.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Indirect speech – reported speech - Test-English",
+              "url": "https://test-english.com/grammar-points/b1/reported-speech-indirect-speech/"
+            },
+            {
+              "type": "exercise",
+              "title": "Reported speech – indirect speech - Test-English",
+              "url": "https://test-english.com/grammar-points/a2/reported-speech-indirect-speech/"
+            },
+            {
+              "type": "exercise",
+              "title": "Reported Speech Exercise 10",
+              "url": "https://www.perfect-english-grammar.com/reported-speech-exercise-10.html"
+            },
+            {
+              "type": "exercise",
+              "title": "Reported Speech Exercise 1",
+              "url": "https://www.perfect-english-grammar.com/reported-speech-exercise-1.html"
+            },
+            {
+              "type": "exercise",
+              "title": "Reported speech - transformation exercise 1 | ELTbase",
+              "url": "https://www.eltbase.com/quiz/057_01.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Reported Speech Exercise 11",
+              "url": "https://www.perfect-english-grammar.com/reported-speech-exercise-11.html"
+            },
+            {
+              "type": "exercise",
+              "title": "Reported Speech Exercise - Statements | English4u",
+              "url": "https://www.english-4u.de/en/grammar-exercises/reported-speech.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Reported Speech - Grammar Exercise | English4u",
+              "url": "https://www.english-4u.de/en/grammar-exercises/reported-speech2.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Reported Speech - English Exercise | English4u",
+              "url": "https://www.english-4u.de/en/grammar-exercises/reported-speech3.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Reported Speech Exercise - Mixed Tenses | English4u",
+              "url": "https://www.english-4u.de/en/grammar-exercises/reported-speech4.htm"
+            }
+          ]
+        },
+        {
+          "heading": "Reported questions",
+          "items": [
+            {
+              "type": "video",
+              "title": "Reported questions · Video 1",
+              "url": "https://www.youtube.com/watch?v=JZ_QmGj1s2w"
+            }
+          ]
+        },
+        {
+          "heading": "Summary",
+          "items": [
+            {
+              "type": "summary",
+              "title": "Reported frage",
+              "url": "https://www.englisch-hilfen.de/en/grammar/reported_frage.htm"
+            },
+            {
+              "type": "summary",
+              "title": "Reported speech questions",
+              "url": "https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/reported-speech-questions"
+            }
+          ]
+        },
+        {
+          "heading": "Exercises",
+          "items": [
+            {
+              "type": "exercise",
+              "title": "Questions",
+              "url": "https://www.englisch-hilfen.de/en/exercises/reported_speech/questions.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Questions2",
+              "url": "https://www.englisch-hilfen.de/en/exercises/reported_speech/questions2.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Reported speech exercise 2",
+              "url": "https://www.perfect-english-grammar.com/reported-speech-exercise-2.html"
+            },
+            {
+              "type": "exercise",
+              "title": "Exercises",
+              "url": "https://www.ego4u.com/en/cram-up/grammar/reported-speech/exercises?05"
+            },
+            {
+              "type": "summary",
+              "title": "Grammar 06 022e",
+              "url": "https://elt.oup.com/student/solutions/int/grammar/grammar_06_022e?srsltid=AfmBOopWgrY1NQcR47LczGBOkK0EsEqWx_KtEVseSm2Bpv7Ru9jFjrx8&cc=cl&selLanguage=es"
+            },
+            {
+              "type": "exercise",
+              "title": "Grammar exercise reported speech questions",
+              "url": "https://www.myenglishpages.com/grammar-exercise-reported-speech-questions/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "unit-8",
+      "shortTitle": "Unit 8",
+      "title": "IV° Medio · Unit 8",
+      "sections": [
+        {
+          "heading": "Third conditional",
+          "items": [
+            {
+              "type": "video",
+              "title": "Third conditional · Video 1",
+              "url": "https://www.youtube.com/watch?v=ve4Tk78j6Nc"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

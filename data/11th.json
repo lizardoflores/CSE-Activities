@@ -1,0 +1,585 @@
+{
+  "slug": "11th",
+  "title": "11th",
+  "label": "III° Medio",
+  "levelGroup": "Enseñanza Media",
+  "cefr": "B1",
+  "units": [
+    {
+      "slug": "unit-0",
+      "shortTitle": "Unit 0",
+      "title": "III° Medio · Unit 0",
+      "sections": [
+        {
+          "heading": "Content",
+          "items": [
+            {
+              "type": "exercise",
+              "title": "Present simple vs present continuous – Test-English",
+              "url": "https://test-english.com/grammar-points/a2/present-simple-continuous/"
+            }
+          ]
+        },
+        {
+          "heading": "Simple present vs Present continuous",
+          "items": [
+            {
+              "type": "exercise",
+              "title": "His favourite sport",
+              "url": "https://eslbluesapps.com/m/mc/stativefm.html"
+            },
+            {
+              "type": "exercise",
+              "title": "Sit / am sitting - exercises",
+              "url": "https://eslbluesapps.com/m/mc/dodoingm.html"
+            },
+            {
+              "type": "exercise",
+              "title": "Rain / is raining - exercises",
+              "url": "https://eslbluesapps.com/m/mc/pcvspsqkm.html"
+            },
+            {
+              "type": "exercise",
+              "title": "Go / am going - exercises",
+              "url": "https://eslbluesapps.com/m/mc/tamtamm.html"
+            },
+            {
+              "type": "exercise",
+              "title": "Present simple or continuous ?",
+              "url": "https://www.englishexercises.org/makeagame/viewgame.asp?id=1098"
+            },
+            {
+              "type": "link",
+              "title": "Present simple and pr. continuous",
+              "url": "http://www.xtec.cat/~eromo2/englishgate/elementary/presents1.htm"
+            },
+            {
+              "type": "summary",
+              "title": "Present Simple / Continuous 1",
+              "url": "https://www.internationalschooltutors.de/English/activities/grammar/multi1/1.html"
+            },
+            {
+              "type": "summary",
+              "title": "Present Simple / Continuous 2",
+              "url": "https://www.internationalschooltutors.de/English/activities/grammar/multi1/2.html"
+            },
+            {
+              "type": "summary",
+              "title": "Present Simple / Continuous 3",
+              "url": "https://www.internationalschooltutors.de/English/activities/grammar/write2/1.html"
+            },
+            {
+              "type": "exercise",
+              "title": "Present simple / continuous",
+              "url": "https://www.focus.olsztyn.pl/en-present-continuous-tense-exercises.html"
+            },
+            {
+              "type": "exercise",
+              "title": "Present continuous or simple",
+              "url": "https://www.perfect-english-grammar.com/present-simple-present-continuous-1.html"
+            },
+            {
+              "type": "exercise",
+              "title": "Present continuous - present simple",
+              "url": "https://www.perfect-english-grammar.com/present-simple-present-continuous-2.html"
+            },
+            {
+              "type": "exercise",
+              "title": "Present continuous - present simple",
+              "url": "https://www.perfect-english-grammar.com/present-simple-present-continuous-3.html"
+            },
+            {
+              "type": "exercise",
+              "title": "Simple or Continuous?",
+              "url": "https://www.montsemorales.com/gramatica/PresSimpCont2.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Present continuous - present simple",
+              "url": "https://www.focus.olsztyn.pl/en-present-simple-and-present-continuous-exercise.html"
+            },
+            {
+              "type": "note",
+              "title": "Nota gramatical",
+              "lines": [
+                "Use",
+                "the",
+                "with",
+                ": united countries, large regions, deserts, peninsulas, oceans, seas, gulfs, canals, rivers, mountain ranges, groups of islands",
+                "the Gobi Desert",
+                "the United Arab Emirates",
+                "the Sacramento River",
+                "the Aleutians",
+                "◊",
+                "Do not use",
+                "the",
+                "with",
+                ": streets, parks, cities, states, counties, most countries, continents, bays, single lakes, single mountains, islands",
+                "Japan",
+                "Chico",
+                "Mt. Everest",
+                "San Francisco Bay"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "unit-1",
+      "shortTitle": "Unit 1",
+      "title": "III° Medio · Unit 1",
+      "sections": []
+    },
+    {
+      "slug": "unit-2",
+      "shortTitle": "Unit 2",
+      "title": "III° Medio · Unit 2",
+      "sections": [
+        {
+          "heading": "Present perfect and simple past",
+          "items": [
+            {
+              "type": "exercise",
+              "title": "Simple past and present perfect",
+              "url": "https://agendaweb.org/exercises/verbs/present-perfect-past-simple/time-expressions.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Present perfect or past simple? - 1",
+              "url": "https://agendaweb.org/exercises/verbs/present-perfect-past-simple/exercise-1.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Present perfect or past simple? - 2",
+              "url": "https://agendaweb.org/exercises/verbs/present-perfect-past-simple/exercise-2.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Present perfect vs past simple - write",
+              "url": "https://agendaweb.org/exercises/verbs/present-perfect-past-simple/write.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Present perfect or past simple? - test 1",
+              "url": "https://agendaweb.org/exercises/verbs/present-perfect-past-simple/test-1.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Present perfect or past simple? - test 2",
+              "url": "https://agendaweb.org/exercises/verbs/present-perfect-past-simple/test-2.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Present perfect or past simple? - test 3",
+              "url": "https://agendaweb.org/exercises/verbs/present-perfect-past-simple/test-3.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Past Simple or Present Perfect Exercise 3",
+              "url": "https://www.perfect-english-grammar.com/past-simple-present-perfect-4.html"
+            },
+            {
+              "type": "exercise",
+              "title": "Past tense and Present Perfect",
+              "url": "https://www.focus.olsztyn.pl/en/past-tense-and-present-perfect.html"
+            },
+            {
+              "type": "exercise",
+              "title": "Simple Past or Present Perfect - Exercise",
+              "url": "https://www.englisch-hilfen.de/en/exercises/tenses/simple_past_present_perfect.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Exercises on Present Perfect Tense",
+              "url": "https://www.focus.olsztyn.pl/en/exercises-on-present-perfect-tense.html"
+            },
+            {
+              "type": "exercise",
+              "title": "Present perfect or past simple? - Test-English",
+              "url": "https://test-english.com/grammar-points/a2/present-perfect-or-past-simple/"
+            },
+            {
+              "type": "exercise",
+              "title": "Past Simple & Present Perfect Quiz - 52 Online Quiz Questions - UsingEnglish.com",
+              "url": "https://www.usingenglish.com/quizzes/228.html"
+            },
+            {
+              "type": "exercise",
+              "title": "Present perfect and past simple quiz | ELTbase",
+              "url": "https://www.eltbase.com/quiz/215_08.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "PAST SIMPLE OR PRESENT PERFECT?",
+              "url": "https://www.montsemorales.com/gramatica/PresPerfPastSim.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Simple Past or Present Perfect - Fill-in Exercise",
+              "url": "https://www.englisch-hilfen.de/en/exercises/tenses/simple_past_present_perfect2.htm"
+            },
+            {
+              "type": "summary",
+              "title": "Past simple or present perfect : Quiz 1",
+              "url": "https://www.internationalschooltutors.de/English/activities/grammar/multi1/3.html"
+            },
+            {
+              "type": "summary",
+              "title": "Past simple or present perfect : Quiz 2",
+              "url": "https://www.internationalschooltutors.de/English/activities/grammar/multi1/4.html"
+            },
+            {
+              "type": "link",
+              "title": "Past Simple and Present Perfect",
+              "url": "http://www.xtec.cat/~eromo2/englishgate/elementary/pasts1.htm"
+            },
+            {
+              "type": "summary",
+              "title": "Present Perfect and Simple Past 1 | Continuing Studies at UVic",
+              "url": "https://continuingstudies.uvic.ca/elc/studyzone/410/grammar/ppvpast1"
+            },
+            {
+              "type": "exercise",
+              "title": "Past Simple or Present Perfect 1",
+              "url": "https://www.perfect-english-grammar.com/past-simple-present-perfect-1.html"
+            },
+            {
+              "type": "exercise",
+              "title": "Past Simple or Present Perfect 2",
+              "url": "https://www.perfect-english-grammar.com/past-simple-present-perfect-2.html"
+            },
+            {
+              "type": "exercise",
+              "title": "Past Simple or Present Perfect 3",
+              "url": "https://www.perfect-english-grammar.com/past-simple-present-perfect-3.html"
+            }
+          ]
+        },
+        {
+          "heading": "Present perfect simple vs present perfect continuous",
+          "items": [
+            {
+              "type": "link",
+              "title": "Presentation present perfect simple and continuous",
+              "url": "https://view.genially.com/606610d6da2fe30ce2f4543e/presentation-present-perfect-simple-and-continuous"
+            },
+            {
+              "type": "exercise",
+              "title": "Present perfect continuous - write 1",
+              "url": "https://agendaweb.org/exercises/verbs/present-perfect-continuous/write-1.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Present perfect continuous - write 2",
+              "url": "https://agendaweb.org/exercises/verbs/present-perfect-continuous/write-2.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Present perfect simple and continuous quiz | ELTbase",
+              "url": "https://www.eltbase.com/quiz/151_01.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Present perfect simple and continuous quiz 2 | ELTbase",
+              "url": "https://www.eltbase.com/quiz/151_03.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Present perfect simple and continuous quiz 3 | ELTbase",
+              "url": "https://www.eltbase.com/quiz/151_02.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Sentences and Questions in Present Perfect Progressive/Continuous",
+              "url": "https://www.englisch-hilfen.de/en/exercises/tenses/present_perfect_progressive_mix.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Sentences, Questions in the Present Perfect Progressive/Continuous",
+              "url": "https://www.englisch-hilfen.de/en/exercises/tenses/present_perfect_progressive_mix2.htm"
+            },
+            {
+              "type": "summary",
+              "title": "Present perfect: simple or continuous",
+              "url": "https://www.internationalschooltutors.de/English/activities/grammar/multi2/ppsppc.html"
+            },
+            {
+              "type": "exercise",
+              "title": "Present perfect simple and present perfect continuous - Test-English",
+              "url": "https://test-english.com/grammar-points/b1/present-perfect-simple-present-perfect-continuous/"
+            },
+            {
+              "type": "exercise",
+              "title": "Present perfect simple or continuous - Test-English",
+              "url": "https://test-english.com/grammar-points/b1-b2/present-perfect-simple-continuous/"
+            },
+            {
+              "type": "exercise",
+              "title": "Present Perfect Continuous Exercise 2",
+              "url": "https://www.perfect-english-grammar.com/present-perfect-continuous-exercise-2.html"
+            },
+            {
+              "type": "exercise",
+              "title": "Present Perfect Continuous Exercise 1",
+              "url": "https://www.perfect-english-grammar.com/present-perfect-continuous-exercise-1.html"
+            },
+            {
+              "type": "exercise",
+              "title": "Present Perfect or Present Perfect Progressive - Exercise",
+              "url": "https://www.englisch-hilfen.de/en/exercises/tenses/present_perfect_or_progressive.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Present Perfect Continuous exercise",
+              "url": "https://www.focus.olsztyn.pl/en/present-perfect-continuous-exercise.html"
+            },
+            {
+              "type": "exercise",
+              "title": "Negations in Present Perfect Progressive/Continuous, English",
+              "url": "https://www.englisch-hilfen.de/en/exercises/tenses/present_perfect_progressive_negation.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Present Perfect Simple & Progressive Quiz - 21 Online Quiz Questions - UsingEnglish.com",
+              "url": "https://www.usingenglish.com/quizzes/154.html"
+            },
+            {
+              "type": "exercise",
+              "title": "Present Perfect Simple or Continuous 1",
+              "url": "https://www.perfect-english-grammar.com/present-perfect-present-perfect-continuous-1.html"
+            },
+            {
+              "type": "exercise",
+              "title": "Present Perfect Simple or Continuous 2",
+              "url": "https://www.perfect-english-grammar.com/present-perfect-present-perfect-continuous-2.html"
+            },
+            {
+              "type": "exercise",
+              "title": "Present Perfect Simple or Continuous 2",
+              "url": "https://www.perfect-english-grammar.com/present-perfect-present-perfect-continuous-3.html"
+            },
+            {
+              "type": "exercise",
+              "title": "Present Perfect Simple - Present Perfect Progressive",
+              "url": "https://www.ego4u.com/en/cram-up/grammar/prepersim-preperpro/exercises"
+            },
+            {
+              "type": "exercise",
+              "title": "Exercise on Present Perfect Progressive - 07 - English Grammar",
+              "url": "https://www.ego4u.com/en/cram-up/grammar/present-perfect-progressive/exercises?07"
+            },
+            {
+              "type": "exercise",
+              "title": "Exercise on Present Perfect Progressive - English Grammar",
+              "url": "https://www.ego4u.com/en/cram-up/grammar/present-perfect-progressive/exercises"
+            },
+            {
+              "type": "exercise",
+              "title": "Exercise on Present Perfect Progressive - 06 - English Grammar",
+              "url": "https://www.ego4u.com/en/cram-up/grammar/present-perfect-progressive/exercises?06"
+            },
+            {
+              "type": "exercise",
+              "title": "English Test on Present Perfect Progressive 2",
+              "url": "https://www.ego4u.com/en/cram-up/tests/present-perfect-progressive-2"
+            },
+            {
+              "type": "exercise",
+              "title": "English Test on Present Perfect Progressive 3",
+              "url": "https://www.ego4u.com/en/cram-up/tests/present-perfect-progressive-3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "unit-3",
+      "shortTitle": "Unit 3",
+      "title": "III° Medio · Unit 3",
+      "sections": [
+        {
+          "heading": "Comparatives activities",
+          "items": [
+            {
+              "type": "game",
+              "title": "Comparatives Superlatives, Free English Grammar Game - Juego de Comparativos Superlativos en inglés",
+              "url": "https://www.grammar.cl/Games/Comparatives_Superlatives.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Comparison - exercises",
+              "url": "https://agendaweb.org/exercises/grammar/comparison/comparatives-quiz.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Comparative adjectives",
+              "url": "https://agendaweb.org/exercises/grammar/comparison/comparative-forms.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Comparison - exercises - comparatives 1",
+              "url": "https://agendaweb.org/exercises/grammar/comparison/comparison-multiple-1.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Comparison - exercises - comparatives",
+              "url": "https://agendaweb.org/exercises/grammar/comparison/comparatives-1.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Comparison - exercises - comparatives",
+              "url": "https://agendaweb.org/exercises/grammar/comparison/comparison-match.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Comparison - exercises - type the comparative form 2",
+              "url": "https://agendaweb.org/exercises/grammar/comparison/comparison-write-2.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Comparison - exercises - type the comparative form 3",
+              "url": "https://agendaweb.org/exercises/grammar/comparison/comparison-write-3.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Comparative sentences - write",
+              "url": "https://agendaweb.org/exercises/grammar/comparison/comparatives-write.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Comparatives - exercises",
+              "url": "https://agendaweb.org/exercises/grammar/comparison/comparatives-write-2.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Adjectives used in comparisons - Sentences - Exercise",
+              "url": "https://www.englisch-hilfen.de/en/exercises/adjectives_adverbs/comparison_sentences_3.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "THE COMPARATIVE",
+              "url": "https://www.montsemorales.com/gramatica/Comparative.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Comparative adjectives – older than, more important than, etc. - Test-English",
+              "url": "https://test-english.com/grammar-points/a1/comparative-adjectives/"
+            },
+            {
+              "type": "exercise",
+              "title": "Comparative adjectives",
+              "url": "https://agendaweb.org/exercises/grammar/comparison/positive-comparative-superlative.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Comparison: superlative forms - exercises",
+              "url": "https://agendaweb.org/exercises/grammar/comparison/superlative-forms.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Comparison - exercises - superlatives",
+              "url": "https://agendaweb.org/exercises/grammar/comparison/superlatives-1.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Comparative and superlative- exercises",
+              "url": "https://agendaweb.org/exercises/grammar/comparison/comparative-superlative.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Comparative and superlative",
+              "url": "https://agendaweb.org/exercises/grammar/comparison/comparative-superlative-test.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Comparison: comparative and superlative forms - exercises",
+              "url": "https://agendaweb.org/exercises/grammar/comparison/comparative-superlative-2.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Comparison: positive, comparative and superlative degrees- exercises",
+              "url": "https://agendaweb.org/exercises/grammar/comparison/comparative-superlative-3.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "As big as, bigger, the biggest",
+              "url": "https://agendaweb.org/exercises/grammar/comparison/comparative-superlative-exercises.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Comparison: comparative and superlative forms - free exercises online",
+              "url": "https://agendaweb.org/exercises/grammar/comparison/comparative-superlative-4.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Comparative adjective",
+              "url": "https://www.focus.olsztyn.pl/en/comparative-adjective.html"
+            },
+            {
+              "type": "exercise",
+              "title": "Comparatives and Superlatives Quiz - 16 Online Quiz Questions - UsingEnglish.com",
+              "url": "https://www.usingenglish.com/quizzes/45.html"
+            },
+            {
+              "type": "exercise",
+              "title": "Comparison as…as - exercises",
+              "url": "https://agendaweb.org/exercises/grammar/comparison/comparatives-as-as.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Comparison as…as - quiz",
+              "url": "https://agendaweb.org/exercises/grammar/comparison/as-as.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Comparison: as…as",
+              "url": "https://agendaweb.org/exercises/grammar/comparison/as-as-write.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Comparison as…as - write",
+              "url": "https://agendaweb.org/exercises/grammar/comparison/comparatives-as-as-write.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Comparatives and superlatives - test 1",
+              "url": "https://agendaweb.org/exercises/grammar/comparison/comparison-test-1.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Comparatives and superlatives - test 2",
+              "url": "https://agendaweb.org/exercises/grammar/comparison/comparison-test-2.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Comparison - exercises",
+              "url": "https://agendaweb.org/exercises/grammar/comparison/comparatives-write-3.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Comparison of adjectives with as … as",
+              "url": "https://www.englisch-hilfen.de/en/exercises/adjectives_adverbs/adjectives_comparison_as_as.htm"
+            },
+            {
+              "type": "game",
+              "title": "Comparative of Equality worksheet | Live Worksheets",
+              "url": "https://www.liveworksheets.com/w/en/english-second-language-esl/108554"
+            },
+            {
+              "type": "exercise",
+              "title": "Comparisons of equality exercise 4",
+              "url": "https://www.practisingenglish.com/english-grammar-exercises/comparatives_4.htm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "unit-4",
+      "shortTitle": "Unit 4",
+      "title": "III° Medio · Unit 4",
+      "sections": []
+    }
+  ]
+}

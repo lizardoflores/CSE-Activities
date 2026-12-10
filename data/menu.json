@@ -1,0 +1,85 @@
+{
+  "site": {
+    "title": "English Activities",
+    "subtitle": "Colegio Sebastián Elcano · San Bernardo",
+    "institution": "Colegio Sebastián Elcano de San Bernardo",
+    "department": "Departamento de Inglés",
+    "logo": "logo.png"
+  },
+  "home": {
+    "tag": "Colegio Sebastián Elcano · San Bernardo",
+    "heading": "English Activities Portal",
+    "welcomeParagraphs": [
+      "Dear Students,",
+      "We are excited to welcome you to our school’s dedicated English practice platform! Here, you’ll find a variety of interactive resources to strengthen your language skills, from grammar and vocabulary exercises to reading, writing, speaking, and listening activities.",
+      "This platform is designed to support your learning journey, making English practice both engaging and fun. Take advantage of the tools available, track your progress, and connect with your classmates as we work together to achieve your goals.",
+      "Let’s make this an exciting and successful year of learning!",
+      "Best regards, English Department"
+    ]
+  },
+  "menu": [
+    {
+      "slug": "7th",
+      "label": "7° Básico",
+      "title": "7th",
+      "levelGroup": "Enseñanza Básica",
+      "cefr": "A1 / A2",
+      "file": "data/7th.json",
+      "highlighted": false
+    },
+    {
+      "slug": "8th",
+      "label": "8° Básico",
+      "title": "8th",
+      "levelGroup": "Enseñanza Básica",
+      "cefr": "A1 / A2",
+      "file": "data/8th.json",
+      "highlighted": false
+    },
+    {
+      "slug": "9th",
+      "label": "I° Medio",
+      "title": "9th",
+      "levelGroup": "Enseñanza Media",
+      "cefr": "A2 / B1",
+      "file": "data/9th.json",
+      "highlighted": false
+    },
+    {
+      "slug": "10th",
+      "label": "II° Medio",
+      "title": "10th",
+      "levelGroup": "Enseñanza Media",
+      "cefr": "A2 / B1",
+      "file": "data/10th.json",
+      "highlighted": false
+    },
+    {
+      "slug": "11th",
+      "label": "III° Medio",
+      "title": "11th",
+      "levelGroup": "Enseñanza Media",
+      "cefr": "B1",
+      "file": "data/11th.json",
+      "highlighted": false
+    },
+    {
+      "slug": "12th",
+      "label": "IV° Medio",
+      "title": "12th",
+      "levelGroup": "Enseñanza Media",
+      "cefr": "B1",
+      "file": "data/12th.json",
+      "highlighted": false
+    },
+    {
+      "slug": "listening-practice",
+      "label": "Listening Practice",
+      "title": "LISTENING PRACTICE",
+      "levelGroup": "Práctica Transversal",
+      "cefr": "A1 – B2",
+      "file": "data/listening-practice.json",
+      "highlighted": true
+    }
+  ]
+}

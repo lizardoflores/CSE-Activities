@@ -1,0 +1,527 @@
+{
+  "slug": "9th",
+  "title": "9th",
+  "label": "I° Medio",
+  "levelGroup": "Enseñanza Media",
+  "cefr": "A2 / B1",
+  "units": [
+    {
+      "slug": "unit-0",
+      "shortTitle": "Unit 0",
+      "title": "I° Medio · Unit 0",
+      "sections": []
+    },
+    {
+      "slug": "unit-1",
+      "shortTitle": "Unit 1",
+      "title": "I° Medio · Unit 1",
+      "sections": [
+        {
+          "heading": "Simple past affirmative IRREGULAR VERBS",
+          "items": [
+            {
+              "type": "exercise",
+              "title": "Simple past - exercises - irregular verbs 1",
+              "url": "https://agendaweb.org/exercises/verbs/simple-past-irregular-1.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Past simple: irregular verbs 1-10",
+              "url": "https://agendaweb.org/exercises/verbs/irregular-past-1.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Past simple: irregular verbs - write 1",
+              "url": "https://agendaweb.org/exercises/verbs/past-simple/irregular-verbs-write-1.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Simple past - exercises - irregular verbs 2",
+              "url": "https://agendaweb.org/exercises/verbs/simple-past-irregular-2.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Past simple:irregular verbs 11-20",
+              "url": "https://agendaweb.org/exercises/verbs/irregular-past-2.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Past simple: irregular verbs - write 2",
+              "url": "https://agendaweb.org/exercises/verbs/past-simple/irregular-verbs-write-2.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Simple past - exercises - irregular verbs 3",
+              "url": "https://agendaweb.org/exercises/verbs/simple-past-irregular-3.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Past simple:irregular verbs 21-30",
+              "url": "https://agendaweb.org/exercises/verbs/irregular-past-3.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Past simple: irregular verbs - write 3",
+              "url": "https://agendaweb.org/exercises/verbs/past-simple/irregular-verbs-write-3.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Simple past - exercises - irregular verbs 4",
+              "url": "https://agendaweb.org/exercises/verbs/simple-past-irregular-4.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Past simple:irregular verbs 31-40",
+              "url": "https://agendaweb.org/exercises/verbs/irregular-past-4.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Past simple: irregular verbs - write 4",
+              "url": "https://agendaweb.org/exercises/verbs/past-simple/irregular-verbs-write-4.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Past simple: irregular verbs - quiz 1",
+              "url": "https://agendaweb.org/exercises/verbs/past-simple/irregular-affirmative-forms-quiz-1.html"
+            },
+            {
+              "type": "exercise",
+              "title": "Past simple: irregular verbs - quiz 2",
+              "url": "https://agendaweb.org/exercises/verbs/past-simple/irregular-affirmative-forms-quiz-2.html"
+            },
+            {
+              "type": "exercise",
+              "title": "Past simple: irregular verbs - quiz 3",
+              "url": "https://agendaweb.org/exercises/verbs/past-simple/irregular-affirmative-forms-quiz-3.html"
+            },
+            {
+              "type": "exercise",
+              "title": "Past simple: irregular verbs - quiz 4",
+              "url": "https://agendaweb.org/exercises/verbs/past-simple/irregular-affirmative-forms-quiz-4.html"
+            },
+            {
+              "type": "exercise",
+              "title": "Past simple exercises: 90 irregular verbs 1",
+              "url": "https://agendaweb.org/exercises/verbs/past-simple-irregular-1.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Past simple: irregular verbs 1-30 - write",
+              "url": "https://agendaweb.org/exercises/verbs/past-simple/irregular-1-30-write.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Past simple: irregular verbs 31-60 - write",
+              "url": "https://agendaweb.org/exercises/verbs/past-simple/irregular-31-60-write.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "2226 Past Simple Irregular Exercises [101 Online Tests] - Grammarism",
+              "url": "https://www.grammarism.com/past-simple-irregular-exercises/"
+            },
+            {
+              "type": "game",
+              "title": "Past Tense",
+              "url": "https://www.gamestolearnenglish.com/past-tense-game/"
+            }
+          ]
+        },
+        {
+          "heading": "Simple past QUESTIONS",
+          "items": [
+            {
+              "type": "exercise",
+              "title": "Past simple: interrogative forms",
+              "url": "https://agendaweb.org/exercises/verbs/past-simple/interrogative-irregular-forms.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Past simple questions: irregular verbs - write",
+              "url": "https://agendaweb.org/exercises/verbs/past-simple/interrogative-irregular-forms-write.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Past simple questions: irregular verbs 2 - write",
+              "url": "https://agendaweb.org/exercises/verbs/past-simple/interrogative-irregular-forms-write-2.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Past simple: yes/no questions",
+              "url": "https://agendaweb.org/exercises/verbs/past-simple/yes-no-questions.html"
+            },
+            {
+              "type": "exercise",
+              "title": "Past simple questions: irregular verbs 2 - write",
+              "url": "https://agendaweb.org/exercises/verbs/past-simple/interrogative-irregular-forms-write-3.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Questions in the Simple Past - English",
+              "url": "https://www.englisch-hilfen.de/en/exercises/questions/simple_past.htm"
+            },
+            {
+              "type": "game",
+              "title": "Past Tense Short Answers English Grammar Game - Juego de Respuestas cortas en inglés",
+              "url": "https://www.grammar.cl/Games/Short_Answers_Past.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Past Simple Exercise 5",
+              "url": "https://www.perfect-english-grammar.com/past-simple-exercise-5.html"
+            },
+            {
+              "type": "exercise",
+              "title": "THE PAST SIMPLE: QUESTIONS",
+              "url": "https://www.montsemorales.com/gramatica/PastSimplQuest.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Past Simple Exercise 6",
+              "url": "https://www.perfect-english-grammar.com/past-simple-exercise-6.html"
+            },
+            {
+              "type": "exercise",
+              "title": "Simple Past Questions - Online Exercise",
+              "url": "https://www.englisch-hilfen.de/en/exercises/questions/simple_past2.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Simple Tense Questions Exercise | English4u",
+              "url": "https://www.english-4u.de/en/tenses-exercises/past-simple-questions3.htm"
+            },
+            {
+              "type": "summary",
+              "title": "Past simple : Quiz 3",
+              "url": "https://www.internationalschooltutors.de/English/activities/grammar/write1/pastsimp3.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "unit-2",
+      "shortTitle": "Unit 2",
+      "title": "I° Medio · Unit 2",
+      "sections": [
+        {
+          "heading": "Past continuous",
+          "items": [
+            {
+              "type": "video",
+              "title": "Past continuous · Video 1",
+              "url": "https://www.youtube.com/watch?v=RlEF3-onNWU"
+            },
+            {
+              "type": "exercise",
+              "title": "Past continuous exercises - past progressive",
+              "url": "https://agendaweb.org/verbs/past_progressive-exercises.html"
+            },
+            {
+              "type": "exercise",
+              "title": "Past continuous - exercise 1",
+              "url": "https://agendaweb.org/exercises/verbs/past-continuous/exercise-1.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Past continuous - exercise 2",
+              "url": "https://agendaweb.org/exercises/verbs/past-continuous/exercise-2.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Past continuous: write 1",
+              "url": "https://agendaweb.org/exercises/verbs/past-continuous/write-1.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Past continuous: write 2",
+              "url": "https://agendaweb.org/exercises/verbs/past-continuous/write-2.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Simple past and past continuous - 1",
+              "url": "https://agendaweb.org/exercises/verbs/past-continuous/simple-continuous-1.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Simple past and past continuous: write",
+              "url": "https://agendaweb.org/exercises/verbs/past-continuous/past-simple-past-continuous-write.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Past continuous and past simple - Test-English",
+              "url": "https://test-english.com/grammar-points/a2/past-continuous-past-simple/"
+            }
+          ]
+        },
+        {
+          "heading": "Jobs around the house",
+          "items": [
+            {
+              "type": "video",
+              "title": "Jobs around the house · Video 1",
+              "url": "https://www.youtube.com/watch?v=ULTiWNZi_1M"
+            },
+            {
+              "type": "exercise",
+              "title": "Housework",
+              "url": "https://learnenglishkids.britishcouncil.org/category/topics/housework"
+            }
+          ]
+        },
+        {
+          "heading": "Past simple vs Past continuous",
+          "items": [
+            {
+              "type": "exercise",
+              "title": "Simple Past or Past Progressive - Online Exercise",
+              "url": "https://www.englisch-hilfen.de/en/exercises/tenses/simple_past_progressive.htm"
+            },
+            {
+              "type": "summary",
+              "title": "Past simple or continuous : Quiz 1",
+              "url": "https://www.internationalschooltutors.de/English/activities/grammar/multi2/pastsc.html"
+            },
+            {
+              "type": "exercise",
+              "title": "Simple Past or Past Progressive - Exercise",
+              "url": "https://www.englisch-hilfen.de/en/exercises/tenses/simple_past_progressive2.htm"
+            },
+            {
+              "type": "summary",
+              "title": "Simple Past and Past Progressive Exercise | EFLnet",
+              "url": "https://eflnet.com/grammar/pastprog"
+            },
+            {
+              "type": "exercise",
+              "title": "Past Simple or Progressive - English exercise | English4u",
+              "url": "https://www.english-4u.de/en/tenses-exercises/past-simple-or-progressive.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Simple Past vs. Past Progressive Exercise | English4u",
+              "url": "https://www.english-4u.de/en/tenses-exercises/past-simple-or-progressive3.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Simple Past and Past Continuous Exercise | ENGLISH PAGE",
+              "url": "https://www.englishpage.com/verbpage/verbs3.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Past continuous and past simple - Test-English",
+              "url": "https://test-english.com/grammar-points/a2/past-continuous-past-simple/"
+            },
+            {
+              "type": "summary",
+              "title": "Past continuous and past simple | LearnEnglish",
+              "url": "https://learnenglish.britishcouncil.org/grammar/a1-a2-grammar/past-continuous-past-simple"
+            },
+            {
+              "type": "game",
+              "title": "PAST SIMPLE VS. PAST CONTINUOUS interactive exercise for Intermediate | Live Worksheets",
+              "url": "https://www.liveworksheets.com/w/en/english-second-language-esl/2223761"
+            },
+            {
+              "type": "exercise",
+              "title": "Exercise 1: Past simple and past continuous | Project | Oxford University Press",
+              "url": "https://elt.oup.com/student/project/level4/unit01/grammar/exercise1?cc=cl&selLanguage=es"
+            },
+            {
+              "type": "summary",
+              "title": "Grammar Exercise | Past Simple or Past Continuous",
+              "url": "https://www.esl-lounge.com/student/grammar/2g50-past-simple-or-past-continuous-worksheet.php"
+            },
+            {
+              "type": "link",
+              "title": "Exercises of past simple and past continuous II | Superprof",
+              "url": "https://www.superprof.es/apuntes/idiomas/ingles/gramatica-inglesa/verb-tense/exercises-past-simple-and-past-continuous-ii.html"
+            }
+          ]
+        },
+        {
+          "heading": "When and While",
+          "items": [
+            {
+              "type": "video",
+              "title": "When and While · Video 1",
+              "url": "https://www.youtube.com/watch?v=Hk9UexHyqaE"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "unit-3",
+      "shortTitle": "Unit 3",
+      "title": "I° Medio · Unit 3",
+      "sections": []
+    },
+    {
+      "slug": "unit-4",
+      "shortTitle": "Unit 4",
+      "title": "I° Medio · Unit 4",
+      "sections": [
+        {
+          "heading": "Comparatives",
+          "items": [
+            {
+              "type": "exercise",
+              "title": "Comparative adjectives",
+              "url": "https://agendaweb.org/exercises/grammar/comparison/comparative-forms.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Comparative adjectives - write",
+              "url": "https://agendaweb.org/exercises/grammar/comparison/comparative-forms-write.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Comparison - exercises - comparatives 1",
+              "url": "https://agendaweb.org/exercises/grammar/comparison/comparison-multiple-1.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Comparative adjectives - exercise 2",
+              "url": "https://agendaweb.org/exercises/grammar/comparison/comparatives-2.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Comparison - exercises - comparatives",
+              "url": "https://agendaweb.org/exercises/grammar/comparison/comparatives-1.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Comparison - exercises - comparatives",
+              "url": "https://agendaweb.org/exercises/grammar/comparison/comparison-match.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Comparison - exercises - write the comparative form 1",
+              "url": "https://agendaweb.org/exercises/grammar/comparison/comparison-multiple-2.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Comparison - exercises - type the comparative form 1",
+              "url": "https://agendaweb.org/exercises/grammar/comparison/comparison-write-1.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Comparison - exercises - type the comparative form 2",
+              "url": "https://agendaweb.org/exercises/grammar/comparison/comparison-write-2.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Comparison - exercises - type the comparative form 3",
+              "url": "https://agendaweb.org/exercises/grammar/comparison/comparison-write-3.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Comparative sentences - write",
+              "url": "https://agendaweb.org/exercises/grammar/comparison/comparatives-write.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Comparatives - exercises",
+              "url": "https://agendaweb.org/exercises/grammar/comparison/comparatives-write-2.htm"
+            },
+            {
+              "type": "game",
+              "title": "Comparatives",
+              "url": "https://www.gamestolearnenglish.com/comparatives/"
+            },
+            {
+              "type": "exercise",
+              "title": "Adjectives used in comparisons - Sentences - Exercise",
+              "url": "https://www.englisch-hilfen.de/en/exercises/adjectives_adverbs/comparison_sentences_3.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "THE COMPARATIVE",
+              "url": "https://www.montsemorales.com/gramatica/Comparative.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Comparative adjectives – older than, more important than, etc. - Test-English",
+              "url": "https://test-english.com/grammar-points/a1/comparative-adjectives/"
+            }
+          ]
+        },
+        {
+          "heading": "Superlatives",
+          "items": [
+            {
+              "type": "exercise",
+              "title": "Comparison - exercises - superlatives",
+              "url": "https://agendaweb.org/exercises/grammar/comparison/superlative-adjectives.htm"
+            },
+            {
+              "type": "summary",
+              "title": "Comparatives : Quiz 3",
+              "url": "https://www.internationalschooltutors.de/English/activities/grammar/write1/compare2.html"
+            },
+            {
+              "type": "exercise",
+              "title": "2020 Superlative Exercises [101 Online Tests] - Grammarism",
+              "url": "https://www.grammarism.com/superlative-exercises/"
+            },
+            {
+              "type": "exercise",
+              "title": "Comparison of Adjectives- superlative exercise | English4u",
+              "url": "https://www.english-4u.de/en/grammar-exercises/comparison-superlative.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Superlative adjectives exercise",
+              "url": "https://www.focus.olsztyn.pl/en/superlative-adjectives-exercise.html"
+            }
+          ]
+        },
+        {
+          "heading": "As...as",
+          "items": [
+            {
+              "type": "exercise",
+              "title": "Comparison as…as - exercises",
+              "url": "https://agendaweb.org/exercises/grammar/comparison/comparatives-as-as.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Comparison as…as - quiz",
+              "url": "https://agendaweb.org/exercises/grammar/comparison/as-as.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Comparison: as…as",
+              "url": "https://agendaweb.org/exercises/grammar/comparison/as-as-write.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Comparison as…as - write",
+              "url": "https://agendaweb.org/exercises/grammar/comparison/comparatives-as-as-write.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Comparatives and superlatives - test 2",
+              "url": "https://agendaweb.org/exercises/grammar/comparison/comparison-test-2.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Comparison of adjectives with as … as",
+              "url": "https://www.englisch-hilfen.de/en/exercises/adjectives_adverbs/adjectives_comparison_as_as.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Adjective Phrases Exercises | Practice and Improve English Grammar Skills",
+              "url": "https://www.focus.olsztyn.pl/en/adjective-phrases-exercises.html"
+            },
+            {
+              "type": "game",
+              "title": "Comparative of Equality 108554 | Luiz Guilherme Pereira",
+              "url": "https://www.liveworksheets.com/w/en/english-second-language-esl/108554"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

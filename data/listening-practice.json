@@ -1,0 +1,210 @@
+{
+  "slug": "listening-practice",
+  "title": "LISTENING PRACTICE",
+  "label": "Listening Practice",
+  "levelGroup": "Práctica Transversal",
+  "cefr": "A1 – B2",
+  "description": "Niveles de inglés MCER (A1 a C2). Referencia por curso: 7° y 8° Básico (A1/A2) · I° y II° Medio (A2/B1) · III° y IV° Medio (B1).",
+  "sections": [
+    {
+      "heading": "A1",
+      "items": [
+        {
+          "type": "exercise",
+          "title": "First day at school | LearnEnglish Teens",
+          "url": "https://learnenglishteens.britishcouncil.org/skills/listening/a1-listening/first-day-school"
+        },
+        {
+          "type": "exercise",
+          "title": "Band auditions | LearnEnglish Teens",
+          "url": "https://learnenglishteens.britishcouncil.org/skills/listening/a1-listening/band-auditions"
+        },
+        {
+          "type": "exercise",
+          "title": "Describing people | LearnEnglish Teens",
+          "url": "https://learnenglishteens.britishcouncil.org/skills/listening/a1-listening/describing-people"
+        },
+        {
+          "type": "exercise",
+          "title": "At the library – giving personal information | LearnEnglish Teens",
+          "url": "https://learnenglishteens.britishcouncil.org/skills/listening/a1-listening/library-giving-personal-information"
+        },
+        {
+          "type": "exercise",
+          "title": "Interview with a swimmer | LearnEnglish Teens",
+          "url": "https://learnenglishteens.britishcouncil.org/skills/listening/a1-listening/interview-swimmer"
+        },
+        {
+          "type": "exercise",
+          "title": "Introducing a friend | LearnEnglish Teens",
+          "url": "https://learnenglishteens.britishcouncil.org/skills/listening/a1-listening/introducing-friend"
+        },
+        {
+          "type": "exercise",
+          "title": "Inviting someone to the cinema | LearnEnglish Teens",
+          "url": "https://learnenglishteens.britishcouncil.org/skills/listening/a1-listening/inviting-someone-cinema"
+        },
+        {
+          "type": "exercise",
+          "title": "Ordering food in a café | LearnEnglish Teens",
+          "url": "https://learnenglishteens.britishcouncil.org/skills/listening/a1-listening/ordering-food-cafe"
+        },
+        {
+          "type": "exercise",
+          "title": "Spelling colours | LearnEnglish Teens",
+          "url": "https://learnenglishteens.britishcouncil.org/skills/listening/a1-listening/spelling-colours"
+        }
+      ]
+    },
+    {
+      "heading": "A2",
+      "items": [
+        {
+          "type": "exercise",
+          "title": "Eating out | LearnEnglish Teens",
+          "url": "https://learnenglishteens.britishcouncil.org/skills/listening/a2-listening/eating-out"
+        },
+        {
+          "type": "exercise",
+          "title": "Free time | LearnEnglish Teens",
+          "url": "https://learnenglishteens.britishcouncil.org/skills/listening/a2-listening/free-time"
+        },
+        {
+          "type": "exercise",
+          "title": "Giving directions | LearnEnglish Teens",
+          "url": "https://learnenglishteens.britishcouncil.org/skills/listening/a2-listening/giving-directions"
+        },
+        {
+          "type": "exercise",
+          "title": "Going to the cinema | LearnEnglish Teens",
+          "url": "https://learnenglishteens.britishcouncil.org/skills/listening/a2-listening/going-cinema"
+        },
+        {
+          "type": "exercise",
+          "title": "Shopping for clothes | LearnEnglish Teens",
+          "url": "https://learnenglishteens.britishcouncil.org/skills/listening/a2-listening/shopping-clothes"
+        },
+        {
+          "type": "exercise",
+          "title": "Stop wasting time | LearnEnglish Teens",
+          "url": "https://learnenglishteens.britishcouncil.org/skills/listening/a2-listening/stop-wasting-time"
+        },
+        {
+          "type": "exercise",
+          "title": "Taking notes | LearnEnglish Teens",
+          "url": "https://learnenglishteens.britishcouncil.org/skills/listening/a2-listening/taking-notes"
+        },
+        {
+          "type": "exercise",
+          "title": "Travelling abroad | LearnEnglish Teens",
+          "url": "https://learnenglishteens.britishcouncil.org/skills/listening/a2-listening/travelling-abroad"
+        }
+      ]
+    },
+    {
+      "heading": "B1",
+      "items": [
+        {
+          "type": "exercise",
+          "title": "Advice for exams | LearnEnglish Teens",
+          "url": "https://learnenglishteens.britishcouncil.org/skills/listening/b1-listening/advice-exams"
+        },
+        {
+          "type": "exercise",
+          "title": "Amazing facts | LearnEnglish Teens",
+          "url": "https://learnenglishteens.britishcouncil.org/skills/listening/b1-listening/amazing-facts"
+        },
+        {
+          "type": "exercise",
+          "title": "Celebrations | LearnEnglish Teens",
+          "url": "https://learnenglishteens.britishcouncil.org/skills/listening/b1-listening/celebrations"
+        },
+        {
+          "type": "exercise",
+          "title": "Difficult situations | LearnEnglish Teens",
+          "url": "https://learnenglishteens.britishcouncil.org/skills/listening/b1-listening/difficult-situations"
+        },
+        {
+          "type": "exercise",
+          "title": "Favourite things | LearnEnglish Teens",
+          "url": "https://learnenglishteens.britishcouncil.org/skills/listening/b1-listening/favourite-things"
+        },
+        {
+          "type": "exercise",
+          "title": "Important people | LearnEnglish Teens",
+          "url": "https://learnenglishteens.britishcouncil.org/skills/listening/b1-listening/important-people"
+        },
+        {
+          "type": "exercise",
+          "title": "Llamas | LearnEnglish Teens",
+          "url": "https://learnenglishteens.britishcouncil.org/skills/listening/b1-listening/llamas"
+        },
+        {
+          "type": "exercise",
+          "title": "My favourite film | LearnEnglish Teens",
+          "url": "https://learnenglishteens.britishcouncil.org/skills/listening/b1-listening/my-favourite-film"
+        },
+        {
+          "type": "exercise",
+          "title": "Organising your time | LearnEnglish Teens",
+          "url": "https://learnenglishteens.britishcouncil.org/skills/listening/b1-listening/organising-your-time"
+        },
+        {
+          "type": "exercise",
+          "title": "Sports centres | LearnEnglish Teens",
+          "url": "https://learnenglishteens.britishcouncil.org/skills/listening/b1-listening/sports-centres"
+        }
+      ]
+    },
+    {
+      "heading": "B2",
+      "items": [
+        {
+          "type": "exercise",
+          "title": "B2 listening | LearnEnglish Teens",
+          "url": "https://learnenglishteens.britishcouncil.org/skills/listening/b2-listening"
+        },
+        {
+          "type": "exercise",
+          "title": "High-achieving teenagers | LearnEnglish Teens",
+          "url": "https://learnenglishteens.britishcouncil.org/skills/listening/b2-listening/high-achieving-teenagers"
+        },
+        {
+          "type": "exercise",
+          "title": "How to study | LearnEnglish Teens",
+          "url": "https://learnenglishteens.britishcouncil.org/skills/listening/b2-listening/how-study"
+        },
+        {
+          "type": "exercise",
+          "title": "My hero | LearnEnglish Teens",
+          "url": "https://learnenglishteens.britishcouncil.org/skills/listening/b2-listening/my-hero"
+        },
+        {
+          "type": "exercise",
+          "title": "New inventions | LearnEnglish Teens",
+          "url": "https://learnenglishteens.britishcouncil.org/skills/listening/b2-listening/new-inventions"
+        },
+        {
+          "type": "exercise",
+          "title": "Sports interviews | LearnEnglish Teens",
+          "url": "https://learnenglishteens.britishcouncil.org/skills/listening/b2-listening/sports-interviews"
+        },
+        {
+          "type": "exercise",
+          "title": "The best job in the world | LearnEnglish Teens",
+          "url": "https://learnenglishteens.britishcouncil.org/skills/listening/b2-listening/best-job-world"
+        },
+        {
+          "type": "exercise",
+          "title": "The Filter Bubble - part one | LearnEnglish Teens",
+          "url": "https://learnenglishteens.britishcouncil.org/skills/listening/b2-listening/filter-bubble-part-one"
+        },
+        {
+          "type": "exercise",
+          "title": "Unusual British festivals | LearnEnglish Teens",
+          "url": "https://learnenglishteens.britishcouncil.org/skills/listening/b2-listening/unusual-british-festivals"
+        }
+      ]
+    }
+  ]
+}
