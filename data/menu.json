@@ -71,6 +71,15 @@
       "cefr": "A1 – B2",
       "file": "data/listening-practice.json",
       "highlighted": true
+    },
+     {
+      "slug": "tenses",
+      "label": "Tenses",
+      "title": "Tenses",
+      "levelGroup": "Grammar tenses",
+      "cefr": "A1 – B2",
+      "file": "data/tenses.json",
+      "highlighted": true
     }
   ]
 }
