@@ -3,53 +3,49 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>English Activities · Colegio Sebastián Elcano</title>
-  <link rel="icon" type="image/png" href="logo.png" />
+  <title>English Activities Portal</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <header class="site-header">
-    <div class="header-top">
-      <a class="brand-link" onclick="navigateTo('home')">
-        <div class="brand-crest">
-          <img id="site-logo-img" src="logo.png" alt="Colegio Sebastián Elcano Crest" />
+  <div class="page-container">
+    <header class="site-header">
+      <div class="header-top">
+        <a class="brand-link" onclick="navigateTo('home')" role="button" tabindex="0">
+          <div class="brand-icon-box">
+            <i class="fa-solid fa-book-open-reader"></i>
+          </div>
+          <div class="brand-titles">
+            <h1 id="site-title">English Activities</h1>
+            <span id="site-subtitle">Interactive English Practice &amp; Resources Portal</span>
+          </div>
+        </a>
+
+        <div class="search-box">
+          <i class="fa-solid fa-magnifying-glass search-icon"></i>
+          <input type="search" id="global-search-input" placeholder="Search topic, grammar or activity..." aria-label="Search activities" />
         </div>
-        <div class="brand-titles">
-          <h1 id="site-title">English Activities</h1>
-          <span id="site-subtitle">Colegio Sebastián Elcano · San Bernardo</span>
-        </div>
-      </a>
-
-      <div class="search-box">
-        <input type="search" id="global-search-input" placeholder="Search content, topic, or activity..." aria-label="Search activities" />
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-          <circle cx="11" cy="11" r="8"></circle>
-          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-        </svg>
       </div>
-    </div>
 
-    <nav class="course-nav" aria-label="Courses and sections menu">
-      <div class="course-nav-inner" id="course-nav-inner"></div>
-    </nav>
-  </header>
+      <nav class="tabs-nav" id="course-nav-inner" aria-label="Courses and sections menu"></nav>
+    </header>
 
-  <main class="main-wrap" id="app-root">
-    <div class="empty-box">
-      <p>Loading educational platform...</p>
-    </div>
-  </main>
-
-  <footer class="site-footer">
-    <div class="footer-inner">
-      <div>
-        <strong>English Department · Colegio Sebastián Elcano</strong> — San Bernardo, Chile
+    <main class="main-wrap" id="app-root">
+      <div class="empty-box">
+        <i class="fa-solid fa-spinner fa-spin"></i>
+        <p>Loading educational platform...</p>
       </div>
-    </div>
-  </footer>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <span><i class="fa-solid fa-graduation-cap"></i> <strong>English Department</strong> · Interactive Learning Resources</span>
+      </div>
+    </footer>
+  </div>
 
   <!-- Local fallback for direct preview without a web server (file://) -->
   <script src="data/offline-bundle.js"></script>
