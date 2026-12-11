@@ -6,193 +6,532 @@
   "cefr": "A2 / B1",
   "units": [
     {
-      "slug": "unit-0",
-      "shortTitle": "Unit 0",
-      "title": "9th grade · Unit 0",
-      "sections": []
-    },
-    {
       "slug": "unit-1",
       "shortTitle": "Unit 1",
-      "title": "9th grade · Unit 1",
+      "title": "9th grade · Unit 1: Going places",
       "sections": [
         {
-          "heading": "Simple past affirmative IRREGULAR VERBS",
+          "heading": "Vocabulary: A day out, Travel & Transport",
           "items": [
             {
+              "type": "image",
+              "title": "Reference Card · Unit 1 Vocabulary: A Day Out & Travel / Transport",
+              "url": "assets/9th/u1_vocab_places_transport.png",
+              "structure": "go to / visit + place | go on + trip / tour / excursion | by + transport (by train) | on foot | get on / get off",
+              "keywords": [
+                "by bus / train / plane",
+                "on foot",
+                "catch / miss a train",
+                "get on / get off",
+                "go sightseeing",
+                "book a ticket"
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Structures & Keywords · A Day Out & Transport",
+              "lines": [
+                "A Day Out: go to / visit + place (museum, castle, art gallery, theme park) | go on + trip / tour / excursion.",
+                "Transport: by + vehicle (by train, by ferry, by coach) | on foot | catch / miss a train | get on / get off.",
+                "Keywords: go sightseeing, book a ticket, take photos, buy souvenirs, underground, square, stadium."
+              ]
+            },
+            {
+              "type": "video",
+              "title": "English Travel, Tourism and Vacation Vocabulary and Phrases (Bob the Canadian)",
+              "url": "https://www.youtube.com/watch?v=A9N7OMk5nXg"
+            },
+            {
+              "type": "video",
+              "title": "English TRAVEL Vocabulary: Useful Words & Phrases (English At The Ready)",
+              "url": "https://www.youtube.com/watch?v=IMZoaNejsok"
+            },
+            {
+              "type": "video",
+              "title": "Talking about holidays | Real Easy English (BBC Learning English)",
+              "url": "https://www.youtube.com/watch?v=N2StxicQois"
+            },
+            {
+              "type": "video",
+              "title": "Phrasal verbs for travel - Mini English Lesson (British Council)",
+              "url": "https://www.youtube.com/watch?v=C8Bu5GngTGM"
+            },
+            {
+              "type": "summary",
+              "title": "Transport – A2 English Vocabulary Guide & Exercises (Test-English)",
+              "url": "https://test-english.com/vocabulary/a2/transport-a2-english-vocabulary/"
+            },
+            {
               "type": "exercise",
-              "title": "Simple past - exercises - irregular verbs 1",
+              "title": "Means of transport - vocabulary exercises 1 (Agendaweb)",
+              "url": "https://agendaweb.org/exercises/vocabulary/transport/means-of-transport-1.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Means of transport - vocabulary exercises 2 (Agendaweb)",
+              "url": "https://agendaweb.org/exercises/vocabulary/transport/means-of-transport-2.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Transport - match words and pictures (Agendaweb)",
+              "url": "https://agendaweb.org/exercises/vocabulary/transport/transport-match.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Transport - audio and picture quiz (Agendaweb)",
+              "url": "https://agendaweb.org/exercises/vocabulary/transport/transport-audio.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Places in town and city - vocabulary 1 (Agendaweb)",
+              "url": "https://agendaweb.org/exercises/vocabulary/city/places-1.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Places in a city - vocabulary 2 (Agendaweb)",
+              "url": "https://agendaweb.org/exercises/vocabulary/city/places-2.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Places in town - match words and definitions (Agendaweb)",
+              "url": "https://agendaweb.org/exercises/vocabulary/city/places-match.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Holidays and travel - A2 vocabulary practice (Test-English)",
+              "url": "https://test-english.com/vocabulary/a2/holidays-a2-english-vocabulary/"
+            },
+            {
+              "type": "exercise",
+              "title": "At the airport and train station vocabulary (LearnEnglish Teens)",
+              "url": "https://learnenglishteens.britishcouncil.org/vocabulary/a1-a2-vocabulary/transport"
+            },
+            {
+              "type": "exercise",
+              "title": "Places in a town vocabulary exercises (LearnEnglish Teens)",
+              "url": "https://learnenglishteens.britishcouncil.org/vocabulary/a1-a2-vocabulary/places-town"
+            },
+            {
+              "type": "exercise",
+              "title": "Holidays vocabulary exercises (LearnEnglish Teens)",
+              "url": "https://learnenglishteens.britishcouncil.org/vocabulary/a1-a2-vocabulary/holidays"
+            },
+            {
+              "type": "exercise",
+              "title": "Travel and transport quiz (Englisch-Hilfen)",
+              "url": "https://www.englisch-hilfen.de/en/exercises/transport/means_of_transport.htm"
+            },
+            {
+              "type": "game",
+              "title": "Travel & Transport Vocabulary Game (Wordwall)",
+              "url": "https://wordwall.net/es/resource/14893524/transport"
+            },
+            {
+              "type": "game",
+              "title": "Places in Town & Sightseeing Match (Wordwall)",
+              "url": "https://wordwall.net/es/resource/3128490/places-in-town"
+            }
+          ]
+        },
+        {
+          "heading": "Grammar: Past simple (Regular & Irregular verbs)",
+          "items": [
+            {
+              "type": "image",
+              "title": "Reference Card · Unit 1 Grammar 1: Past Simple (Regular & Irregular Verbs)",
+              "url": "assets/9th/u1_past_simple.png",
+              "structure": "+ Subject + Verb-ed (Regular) / V2 (Irregular) | - Subject + didn't + Base Verb (V1)",
+              "keywords": [
+                "yesterday",
+                "last night / week / year",
+                "two days ago",
+                "in 2022",
+                "when I was a child",
+                "this morning"
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Structures & Keywords · Past Simple",
+              "lines": [
+                "Affirmative (+): Subject + Verb-ed (walked, studied) / V2 irregular (went, saw, bought).",
+                "Negative (-): Subject + didn't (did not) + Base Verb (He didn't go to school).",
+                "Spelling & -ed sounds: -e -> +d | C+y -> -ied | CVC -> double + ed | /t/ (worked), /d/ (played), /ɪd/ (visited).",
+                "Keywords: yesterday, last night / week / year, two days ago, in 2022, when I was a child, this morning."
+              ]
+            },
+            {
+              "type": "video",
+              "title": "Grammar Snacks: Past simple - regular verbs (British Council)",
+              "url": "https://www.youtube.com/watch?v=r2cf1qcltzY"
+            },
+            {
+              "type": "video",
+              "title": "Past simple irregular verbs - English grammar lessons (British Council)",
+              "url": "https://www.youtube.com/watch?v=aPgtdZ_urZk"
+            },
+            {
+              "type": "video",
+              "title": "How to pronounce past tense endings (-ed) (British Council)",
+              "url": "https://www.youtube.com/watch?v=xiGU2pRVvos"
+            },
+            {
+              "type": "video",
+              "title": "Simple Past – Grammar & Verb Tenses (Ellii)",
+              "url": "https://www.youtube.com/watch?v=MI3S3kdkofo"
+            },
+            {
+              "type": "summary",
+              "title": "Past simple – regular and irregular verbs explanation (Test-English)",
+              "url": "https://test-english.com/explanation/a1/past-simple-regular-irregular/"
+            },
+            {
+              "type": "exercise",
+              "title": "Past simple: regular verbs - exercises (Agendaweb)",
+              "url": "https://agendaweb.org/exercises/verbs/past-simple/regular-verbs.html"
+            },
+            {
+              "type": "exercise",
+              "title": "Past simple affirmative: regular verbs - write (Agendaweb)",
+              "url": "https://agendaweb.org/exercises/verbs/past-simple/affirmative-regular-verbs-write.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Past simple: regular and irregular negative forms (Agendaweb)",
+              "url": "https://agendaweb.org/exercises/verbs/past-simple/negative-regular-irregular"
+            },
+            {
+              "type": "exercise",
+              "title": "Simple past - exercises - irregular verbs 1 (Agendaweb)",
               "url": "https://agendaweb.org/exercises/verbs/simple-past-irregular-1.htm"
             },
             {
               "type": "exercise",
-              "title": "Past simple: irregular verbs 1-10",
+              "title": "Past simple: irregular verbs 1-10 (Agendaweb)",
               "url": "https://agendaweb.org/exercises/verbs/irregular-past-1.htm"
             },
             {
               "type": "exercise",
-              "title": "Past simple: irregular verbs - write 1",
+              "title": "Past simple: irregular verbs - write 1 (Agendaweb)",
               "url": "https://agendaweb.org/exercises/verbs/past-simple/irregular-verbs-write-1.htm"
             },
             {
               "type": "exercise",
-              "title": "Simple past - exercises - irregular verbs 2",
+              "title": "Simple past - exercises - irregular verbs 2 (Agendaweb)",
               "url": "https://agendaweb.org/exercises/verbs/simple-past-irregular-2.htm"
             },
             {
               "type": "exercise",
-              "title": "Past simple:irregular verbs 11-20",
+              "title": "Past simple: irregular verbs 11-20 (Agendaweb)",
               "url": "https://agendaweb.org/exercises/verbs/irregular-past-2.htm"
             },
             {
               "type": "exercise",
-              "title": "Past simple: irregular verbs - write 2",
+              "title": "Past simple: irregular verbs - write 2 (Agendaweb)",
               "url": "https://agendaweb.org/exercises/verbs/past-simple/irregular-verbs-write-2.htm"
             },
             {
               "type": "exercise",
-              "title": "Simple past - exercises - irregular verbs 3",
+              "title": "Simple past - exercises - irregular verbs 3 (Agendaweb)",
               "url": "https://agendaweb.org/exercises/verbs/simple-past-irregular-3.htm"
             },
             {
               "type": "exercise",
-              "title": "Past simple:irregular verbs 21-30",
+              "title": "Past simple: irregular verbs 21-30 (Agendaweb)",
               "url": "https://agendaweb.org/exercises/verbs/irregular-past-3.htm"
             },
             {
               "type": "exercise",
-              "title": "Past simple: irregular verbs - write 3",
+              "title": "Past simple: irregular verbs - write 3 (Agendaweb)",
               "url": "https://agendaweb.org/exercises/verbs/past-simple/irregular-verbs-write-3.htm"
             },
             {
               "type": "exercise",
-              "title": "Simple past - exercises - irregular verbs 4",
+              "title": "Simple past - exercises - irregular verbs 4 (Agendaweb)",
               "url": "https://agendaweb.org/exercises/verbs/simple-past-irregular-4.htm"
             },
             {
               "type": "exercise",
-              "title": "Past simple:irregular verbs 31-40",
+              "title": "Past simple: irregular verbs 31-40 (Agendaweb)",
               "url": "https://agendaweb.org/exercises/verbs/irregular-past-4.htm"
             },
             {
               "type": "exercise",
-              "title": "Past simple: irregular verbs - write 4",
+              "title": "Past simple: irregular verbs - write 4 (Agendaweb)",
               "url": "https://agendaweb.org/exercises/verbs/past-simple/irregular-verbs-write-4.htm"
             },
             {
               "type": "exercise",
-              "title": "Past simple: irregular verbs - quiz 1",
+              "title": "Past simple: irregular verbs - quiz 1 (Agendaweb)",
               "url": "https://agendaweb.org/exercises/verbs/past-simple/irregular-affirmative-forms-quiz-1.html"
             },
             {
               "type": "exercise",
-              "title": "Past simple: irregular verbs - quiz 2",
+              "title": "Past simple: irregular verbs - quiz 2 (Agendaweb)",
               "url": "https://agendaweb.org/exercises/verbs/past-simple/irregular-affirmative-forms-quiz-2.html"
             },
             {
               "type": "exercise",
-              "title": "Past simple: irregular verbs - quiz 3",
+              "title": "Past simple: irregular verbs - quiz 3 (Agendaweb)",
               "url": "https://agendaweb.org/exercises/verbs/past-simple/irregular-affirmative-forms-quiz-3.html"
             },
             {
               "type": "exercise",
-              "title": "Past simple: irregular verbs - quiz 4",
+              "title": "Past simple: irregular verbs - quiz 4 (Agendaweb)",
               "url": "https://agendaweb.org/exercises/verbs/past-simple/irregular-affirmative-forms-quiz-4.html"
             },
             {
               "type": "exercise",
-              "title": "Past simple exercises: 90 irregular verbs 1",
+              "title": "Past simple exercises: 90 irregular verbs 1 (Agendaweb)",
               "url": "https://agendaweb.org/exercises/verbs/past-simple-irregular-1.htm"
             },
             {
               "type": "exercise",
-              "title": "Past simple: irregular verbs 1-30 - write",
+              "title": "Past simple: irregular verbs 1-30 - write (Agendaweb)",
               "url": "https://agendaweb.org/exercises/verbs/past-simple/irregular-1-30-write.htm"
             },
             {
               "type": "exercise",
-              "title": "Past simple: irregular verbs 31-60 - write",
+              "title": "Past simple: irregular verbs 31-60 - write (Agendaweb)",
               "url": "https://agendaweb.org/exercises/verbs/past-simple/irregular-31-60-write.htm"
             },
             {
               "type": "exercise",
-              "title": "2226 Past Simple Irregular Exercises [101 Online Tests] - Grammarism",
+              "title": "Past Simple Irregular Exercises [101 Online Tests] (Grammarism)",
               "url": "https://www.grammarism.com/past-simple-irregular-exercises/"
             },
             {
               "type": "game",
-              "title": "Past Tense",
+              "title": "Past Tense Interactive Game (Games to Learn English)",
               "url": "https://www.gamestolearnenglish.com/past-tense-game/"
             }
           ]
         },
         {
-          "heading": "Simple past QUESTIONS",
+          "heading": "Grammar: Past simple questions (Yes/No, Wh- & Subject/Object)",
           "items": [
             {
+              "type": "image",
+              "title": "Reference Card · Unit 1 Grammar 2: Past Simple Yes/No, Wh- & Subject/Object Questions",
+              "url": "assets/9th/u1_past_questions.png",
+              "structure": "Object/Yes-No: (Wh- word) + did + Subject + V1? | Subject Question (NO 'did'): Who / What + V2 + Object?",
+              "keywords": [
+                "Who + V2 (Subject)",
+                "Who did + S + V1 (Object)",
+                "What happened?",
+                "Where did...?",
+                "When did...?",
+                "How long did...?"
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Structures & Keywords · Past Simple Questions & Subject/Object",
+              "lines": [
+                "Yes/No & Wh- Object Questions: (Wh- word) + did + Subject + Base Verb (Where did they stay? / Did you enjoy the trip?).",
+                "Subject Questions (NO 'did'): Who / What + Past Verb (V2) + Object? (Who organized the tour? -> Maria organized it).",
+                "Contrast: 'Who called you?' (Subject = caller) vs. 'Who did you call?' (Object = person called)."
+              ]
+            },
+            {
+              "type": "video",
+              "title": "How to Differentiate Subject and Object Questions in the Simple Past (Pacho8a)",
+              "url": "https://www.youtube.com/watch?v=k1xifB0rrrA"
+            },
+            {
+              "type": "video",
+              "title": "Past simple questions - English grammar lesson (British Council)",
+              "url": "https://www.youtube.com/watch?v=7QUCNjbDUlA"
+            },
+            {
+              "type": "summary",
+              "title": "Subject and Object Questions – Grammar Guide & Exercises (Test-English)",
+              "url": "https://test-english.com/grammar-points/a2/subject-questions-questions-preposition/"
+            },
+            {
               "type": "exercise",
-              "title": "Past simple: interrogative forms",
+              "title": "Past simple: interrogative forms (Agendaweb)",
               "url": "https://agendaweb.org/exercises/verbs/past-simple/interrogative-irregular-forms.htm"
             },
             {
               "type": "exercise",
-              "title": "Past simple questions: irregular verbs - write",
+              "title": "Past simple questions: irregular verbs - write 1 (Agendaweb)",
               "url": "https://agendaweb.org/exercises/verbs/past-simple/interrogative-irregular-forms-write.htm"
             },
             {
               "type": "exercise",
-              "title": "Past simple questions: irregular verbs 2 - write",
+              "title": "Past simple questions: irregular verbs - write 2 (Agendaweb)",
               "url": "https://agendaweb.org/exercises/verbs/past-simple/interrogative-irregular-forms-write-2.htm"
             },
             {
               "type": "exercise",
-              "title": "Past simple: yes/no questions",
+              "title": "Past simple: yes/no questions (Agendaweb)",
               "url": "https://agendaweb.org/exercises/verbs/past-simple/yes-no-questions.html"
             },
             {
               "type": "exercise",
-              "title": "Past simple questions: irregular verbs 2 - write",
+              "title": "Past simple questions: irregular verbs - write 3 (Agendaweb)",
               "url": "https://agendaweb.org/exercises/verbs/past-simple/interrogative-irregular-forms-write-3.htm"
             },
             {
               "type": "exercise",
-              "title": "Questions in the Simple Past - English",
+              "title": "Questions in the Simple Past - Exercise 1 (Englisch-Hilfen)",
               "url": "https://www.englisch-hilfen.de/en/exercises/questions/simple_past.htm"
             },
             {
-              "type": "game",
-              "title": "Past Tense Short Answers English Grammar Game",
-              "url": "https://www.grammar.cl/Games/Short_Answers_Past.htm"
-            },
-            {
               "type": "exercise",
-              "title": "Past Simple Exercise 5",
-              "url": "https://www.perfect-english-grammar.com/past-simple-exercise-5.html"
-            },
-            {
-              "type": "exercise",
-              "title": "THE PAST SIMPLE: QUESTIONS",
-              "url": "https://www.montsemorales.com/gramatica/PastSimplQuest.htm"
-            },
-            {
-              "type": "exercise",
-              "title": "Past Simple Exercise 6",
-              "url": "https://www.perfect-english-grammar.com/past-simple-exercise-6.html"
-            },
-            {
-              "type": "exercise",
-              "title": "Simple Past Questions - Online Exercise",
+              "title": "Simple Past Questions - Online Exercise 2 (Englisch-Hilfen)",
               "url": "https://www.englisch-hilfen.de/en/exercises/questions/simple_past2.htm"
             },
             {
               "type": "exercise",
-              "title": "Simple Tense Questions Exercise | English4u",
+              "title": "Past Simple Exercise 5 – Questions (Perfect English Grammar)",
+              "url": "https://www.perfect-english-grammar.com/past-simple-exercise-5.html"
+            },
+            {
+              "type": "exercise",
+              "title": "Past Simple Exercise 6 – Wh- Questions (Perfect English Grammar)",
+              "url": "https://www.perfect-english-grammar.com/past-simple-exercise-6.html"
+            },
+            {
+              "type": "exercise",
+              "title": "Subject and Object Questions Exercise 1 (Perfect English Grammar)",
+              "url": "https://www.perfect-english-grammar.com/subject-questions-exercise-1.html"
+            },
+            {
+              "type": "exercise",
+              "title": "The Past Simple: Questions (Montse Morales)",
+              "url": "https://www.montsemorales.com/gramatica/PastSimplQuest.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Simple Past Questions Exercise 3 (English-4u)",
               "url": "https://www.english-4u.de/en/tenses-exercises/past-simple-questions3.htm"
             },
             {
-              "type": "summary",
-              "title": "Past simple : Quiz 3",
+              "type": "exercise",
+              "title": "Past simple: Quiz 3 (International School Tutors)",
               "url": "https://www.internationalschooltutors.de/English/activities/grammar/write1/pastsimp3.html"
+            },
+            {
+              "type": "exercise",
+              "title": "Subject vs. Object Questions – Grammar Practice (ESL-Lounge)",
+              "url": "https://www.esl-lounge.com/student/grammar/3g26-subject-object-questions.php"
+            },
+            {
+              "type": "exercise",
+              "title": "Subject and Object Questions – Online Quiz (Englisch-Hilfen)",
+              "url": "https://www.englisch-hilfen.de/en/exercises/questions/subject_object.htm"
+            },
+            {
+              "type": "game",
+              "title": "Past Tense Short Answers English Grammar Game (Grammar.cl)",
+              "url": "https://www.grammar.cl/Games/Short_Answers_Past.htm"
+            }
+          ]
+        },
+        {
+          "heading": "Reading, Listening & Speaking: Holidays & Talking about your weekend",
+          "items": [
+            {
+              "type": "video",
+              "title": "Let's Talk About Vacations | Easy English Conversation A1/A2",
+              "url": "https://www.youtube.com/watch?v=ANkjJm4iZgU"
+            },
+            {
+              "type": "video",
+              "title": "A1/A2 Beginner English Listening Practice - Travel (Elephant English)",
+              "url": "https://www.youtube.com/watch?v=W-eJIgTrBTo"
+            },
+            {
+              "type": "video",
+              "title": "My last holiday – A1/A2 English Listening Test Video (Test-English)",
+              "url": "https://www.youtube.com/watch?v=wWj5APNaG20"
+            },
+            {
+              "type": "summary",
+              "title": "Talking about your weekend – Functional Phrases & Dialogue (LearnEnglish Teens)",
+              "url": "https://learnenglishteens.britishcouncil.org/skills/speaking/a2-speaking/talking-about-your-weekend"
+            },
+            {
+              "type": "summary",
+              "title": "Asking for travel information – Speaking & Phrasebook (LearnEnglish Teens)",
+              "url": "https://learnenglishteens.britishcouncil.org/skills/speaking/a2-speaking/asking-travel-information"
+            },
+            {
+              "type": "exercise",
+              "title": "Reading: A train timetable & ticket (LearnEnglish Teens)",
+              "url": "https://learnenglishteens.britishcouncil.org/skills/reading/a2-reading/train-timetable"
+            },
+            {
+              "type": "exercise",
+              "title": "Reading: My city – Tourist flyer comprehension (LearnEnglish Teens)",
+              "url": "https://learnenglishteens.britishcouncil.org/skills/reading/a2-reading/my-city"
+            },
+            {
+              "type": "exercise",
+              "title": "Reading: Going out – Adverts for things to do (LearnEnglish Teens)",
+              "url": "https://learnenglishteens.britishcouncil.org/skills/reading/a2-reading/going-out"
+            },
+            {
+              "type": "exercise",
+              "title": "Reading: Adventure travel – A2/B1 Reading comprehension (LearnEnglish Teens)",
+              "url": "https://learnenglishteens.britishcouncil.org/skills/reading/b1-reading/adventure-travel"
+            },
+            {
+              "type": "exercise",
+              "title": "Reading: Holidays in the past and present (Test-English)",
+              "url": "https://test-english.com/reading/a2/holidays-in-the-past-a2-english-reading-test/"
+            },
+            {
+              "type": "exercise",
+              "title": "Listening: Travelling abroad – Airport announcements (LearnEnglish Teens)",
+              "url": "https://learnenglishteens.britishcouncil.org/skills/listening/a2-listening/travelling-abroad"
+            },
+            {
+              "type": "exercise",
+              "title": "Listening: Tour of London – Sightseeing guide (LearnEnglish Teens)",
+              "url": "https://learnenglishteens.britishcouncil.org/skills/listening/a2-listening/tour-london"
+            },
+            {
+              "type": "exercise",
+              "title": "Listening: Getting an ID card & travel pass (LearnEnglish Teens)",
+              "url": "https://learnenglishteens.britishcouncil.org/skills/listening/a2-listening/getting-id-card"
+            },
+            {
+              "type": "exercise",
+              "title": "Listening: My last holiday – A2 Listening comprehension (Test-English)",
+              "url": "https://test-english.com/listening/a2/my-last-holiday-a2-english-listening-test/"
+            },
+            {
+              "type": "exercise",
+              "title": "Listening: Weekend plans and past activities (Test-English)",
+              "url": "https://test-english.com/listening/a2/what-did-you-do-last-weekend-a2-listening-test/"
+            },
+            {
+              "type": "exercise",
+              "title": "Reading comprehension: A trip to London (Agendaweb)",
+              "url": "https://agendaweb.org/reading/easy-reading-1.html"
+            },
+            {
+              "type": "exercise",
+              "title": "Reading comprehension: My summer holidays (Agendaweb)",
+              "url": "https://agendaweb.org/reading/easy-reading-2.html"
+            },
+            {
+              "type": "exercise",
+              "title": "Writing: A postcard from a trip – Guided model (LearnEnglish Teens)",
+              "url": "https://learnenglishteens.britishcouncil.org/skills/writing/a2-writing/postcard-new-york"
+            },
+            {
+              "type": "exercise",
+              "title": "Use of English: A2 Holidays & Past Simple Cloze Test (Test-English)",
+              "url": "https://test-english.com/use-of-english/a2/a2-english-test-1-multiple-choice-questions/"
+            },
+            {
+              "type": "game",
+              "title": "Talking About Your Weekend – Conversation Questions (Wordwall)",
+              "url": "https://wordwall.net/es/resource/16420891/talking-about-the-weekend"
             }
           ]
         }
@@ -201,150 +540,479 @@
     {
       "slug": "unit-2",
       "shortTitle": "Unit 2",
-      "title": "9th grade · Unit 2",
+      "title": "9th grade · Unit 2: Home sweet home",
       "sections": [
         {
-          "heading": "Past continuous",
+          "heading": "Vocabulary: Jobs around the house, Homes & Phrasal verbs",
           "items": [
             {
+              "type": "image",
+              "title": "Reference Card · Unit 2 Vocabulary: Housework, Traditional Homes & Phrasal Verbs",
+              "url": "assets/9th/u2_vocab_home_housework.png",
+              "structure": "do + housework / laundry / dishes | make + the bed | Phrasal verbs: move in / out, tidy up, put away, throw away",
+              "keywords": [
+                "do the dishes / laundry",
+                "make the bed",
+                "take out the rubbish",
+                "tidy up",
+                "put away",
+                "move in / out"
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Structures & Keywords · Housework, Homes & Phrasal Verbs",
+              "lines": [
+                "Chores Collocations: DO the vacuuming / washing-up / ironing / laundry | MAKE the bed | tidy your room | take out the rubbish.",
+                "Homes & Features: cottage, terraced house, detached house, flat, attic, basement, balcony, chimney, fence, driveway.",
+                "Phrasal Verbs: move in / out, tidy up, put away, throw away, get on with (neighbours)."
+              ]
+            },
+            {
               "type": "video",
-              "title": "Past continuous · Video 1",
-              "url": "https://www.youtube.com/watch?v=RlEF3-onNWU"
+              "title": "Jobs around the house · Household Chores Vocabulary (YouTube)",
+              "url": "https://www.youtube.com/watch?v=ULTiWNZi_1M"
+            },
+            {
+              "type": "video",
+              "title": "The household chores vocabulary in English (OnParle)",
+              "url": "https://www.youtube.com/watch?v=1j38n0Z0Opw"
+            },
+            {
+              "type": "video",
+              "title": "House and Furniture Vocabulary in English (7ESL)",
+              "url": "https://www.youtube.com/watch?v=m27CJRZfWbE"
+            },
+            {
+              "type": "summary",
+              "title": "Housework and household chores – A2 Vocabulary Guide (Test-English)",
+              "url": "https://test-english.com/vocabulary/a2/housework-a2-english-vocabulary/"
             },
             {
               "type": "exercise",
-              "title": "Past continuous exercises - past progressive",
+              "title": "Housework – Vocabulary & Games (LearnEnglish Kids)",
+              "url": "https://learnenglishkids.britishcouncil.org/category/topics/housework"
+            },
+            {
+              "type": "exercise",
+              "title": "Household chores - vocabulary exercises 1 (Agendaweb)",
+              "url": "https://agendaweb.org/exercises/vocabulary/house/chores-1.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Household chores - match words and pictures (Agendaweb)",
+              "url": "https://agendaweb.org/exercises/vocabulary/house/chores-match.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Parts of the house - vocabulary exercises 1 (Agendaweb)",
+              "url": "https://agendaweb.org/exercises/vocabulary/house/house-1.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Parts of the house - vocabulary exercises 2 (Agendaweb)",
+              "url": "https://agendaweb.org/exercises/vocabulary/house/house-2.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Rooms in a house - audio and picture quiz (Agendaweb)",
+              "url": "https://agendaweb.org/exercises/vocabulary/house/rooms-audio.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Furniture and home items - vocabulary 1 (Agendaweb)",
+              "url": "https://agendaweb.org/exercises/vocabulary/house/furniture-1.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Furniture and home items - vocabulary 2 (Agendaweb)",
+              "url": "https://agendaweb.org/exercises/vocabulary/house/furniture-2.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Home vocabulary exercises (LearnEnglish Teens)",
+              "url": "https://learnenglishteens.britishcouncil.org/vocabulary/a1-a2-vocabulary/home"
+            },
+            {
+              "type": "exercise",
+              "title": "Rooms in a house vocabulary (LearnEnglish Teens)",
+              "url": "https://learnenglishteens.britishcouncil.org/vocabulary/a1-a2-vocabulary/rooms-house"
+            },
+            {
+              "type": "exercise",
+              "title": "Do or Make – Household Collocations Exercise (Perfect English Grammar)",
+              "url": "https://www.perfect-english-grammar.com/make-or-do-exercise-1.html"
+            },
+            {
+              "type": "exercise",
+              "title": "Common Phrasal Verbs – A2 Grammar & Vocabulary (Test-English)",
+              "url": "https://test-english.com/grammar-points/a2/phrasal-verbs-transitive-intransitive/"
+            },
+            {
+              "type": "exercise",
+              "title": "Phrasal verbs in daily life - exercises (Agendaweb)",
+              "url": "https://agendaweb.org/exercises/verbs/phrasal-verbs/common-phrasal-verbs-1.htm"
+            },
+            {
+              "type": "game",
+              "title": "Jobs Around the House – Match Up Game (Wordwall)",
+              "url": "https://wordwall.net/es/resource/13567890/household-chores"
+            },
+            {
+              "type": "game",
+              "title": "Types of Homes & Rooms Quiz (Wordwall)",
+              "url": "https://wordwall.net/es/resource/5490123/types-of-houses"
+            }
+          ]
+        },
+        {
+          "heading": "Grammar: Past continuous",
+          "items": [
+            {
+              "type": "image",
+              "title": "Reference Card · Unit 2 Grammar 1: Past Continuous (was / were + V-ing)",
+              "url": "assets/9th/u2_past_continuous.png",
+              "structure": "+ I/He/She/It was + V-ing | You/We/They were + V-ing | - wasn't / weren't + V-ing | ? Was / Were + Subject + V-ing?",
+              "keywords": [
+                "at 7 PM yesterday",
+                "at that moment",
+                "all morning / all day",
+                "while",
+                "as",
+                "this time last week"
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Structures & Keywords · Past Continuous",
+              "lines": [
+                "Affirmative (+): I / He / She / It + was + V-ing | You / We / They + were + V-ing.",
+                "Negative (-): Subject + wasn't / weren't + V-ing | Question (?): Was / Were + Subject + V-ing?",
+                "Note: Stative verbs (know, like, want, need, believe, understand) are NOT normally used in -ing.",
+                "Keywords: at 7 PM yesterday, at that moment, all morning / all day, while, as, this time last week."
+              ]
+            },
+            {
+              "type": "video",
+              "title": "Past continuous · Video Lesson 1 (YouTube)",
+              "url": "https://www.youtube.com/watch?v=RlEF3-onNWU"
+            },
+            {
+              "type": "video",
+              "title": "The Past Continuous Tense – Complete Grammar Lesson (YouTube)",
+              "url": "https://www.youtube.com/watch?v=TT6MO1jjOwE"
+            },
+            {
+              "type": "summary",
+              "title": "Past continuous – form and use explanation (Test-English)",
+              "url": "https://test-english.com/explanation/a2/past-continuous-past-simple/"
+            },
+            {
+              "type": "exercise",
+              "title": "Past continuous exercises - past progressive (Agendaweb)",
               "url": "https://agendaweb.org/verbs/past_progressive-exercises.html"
             },
             {
               "type": "exercise",
-              "title": "Past continuous - exercise 1",
+              "title": "Past continuous - exercise 1 (Agendaweb)",
               "url": "https://agendaweb.org/exercises/verbs/past-continuous/exercise-1.htm"
             },
             {
               "type": "exercise",
-              "title": "Past continuous - exercise 2",
+              "title": "Past continuous - exercise 2 (Agendaweb)",
               "url": "https://agendaweb.org/exercises/verbs/past-continuous/exercise-2.htm"
             },
             {
               "type": "exercise",
-              "title": "Past continuous: write 1",
+              "title": "Past continuous: write 1 (Agendaweb)",
               "url": "https://agendaweb.org/exercises/verbs/past-continuous/write-1.htm"
             },
             {
               "type": "exercise",
-              "title": "Past continuous: write 2",
+              "title": "Past continuous: write 2 (Agendaweb)",
               "url": "https://agendaweb.org/exercises/verbs/past-continuous/write-2.htm"
             },
             {
               "type": "exercise",
-              "title": "Simple past and past continuous - 1",
+              "title": "Simple past and past continuous - 1 (Agendaweb)",
               "url": "https://agendaweb.org/exercises/verbs/past-continuous/simple-continuous-1.htm"
             },
             {
               "type": "exercise",
-              "title": "Simple past and past continuous: write",
+              "title": "Simple past and past continuous: write (Agendaweb)",
               "url": "https://agendaweb.org/exercises/verbs/past-continuous/past-simple-past-continuous-write.htm"
             },
             {
               "type": "exercise",
-              "title": "Past continuous and past simple - Test-English",
-              "url": "https://test-english.com/grammar-points/a2/past-continuous-past-simple/"
-            }
-          ]
-        },
-        {
-          "heading": "Jobs around the house",
-          "items": [
-            {
-              "type": "video",
-              "title": "Jobs around the house · Video 1",
-              "url": "https://www.youtube.com/watch?v=ULTiWNZi_1M"
+              "title": "Past continuous negative forms - write (Agendaweb)",
+              "url": "https://agendaweb.org/exercises/verbs/past-continuous/negative-write.htm"
             },
             {
               "type": "exercise",
-              "title": "Housework",
-              "url": "https://learnenglishkids.britishcouncil.org/category/topics/housework"
+              "title": "Past continuous questions - write (Agendaweb)",
+              "url": "https://agendaweb.org/exercises/verbs/past-continuous/questions-write.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Past Continuous Positive and Negative Exercise 1 (Perfect English Grammar)",
+              "url": "https://www.perfect-english-grammar.com/past-continuous-exercise-1.html"
+            },
+            {
+              "type": "exercise",
+              "title": "Past Continuous Questions Exercise 2 (Perfect English Grammar)",
+              "url": "https://www.perfect-english-grammar.com/past-continuous-exercise-2.html"
+            },
+            {
+              "type": "exercise",
+              "title": "Past Continuous Mixed Exercise 3 (Perfect English Grammar)",
+              "url": "https://www.perfect-english-grammar.com/past-continuous-exercise-3.html"
+            },
+            {
+              "type": "exercise",
+              "title": "Past Progressive - Statements Exercise (Englisch-Hilfen)",
+              "url": "https://www.englisch-hilfen.de/en/exercises/tenses/past_progressive_statements.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Past Progressive - Questions Exercise (Englisch-Hilfen)",
+              "url": "https://www.englisch-hilfen.de/en/exercises/tenses/questions_past_progressive.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Past Progressive Exercises [101 Online Tests] (Grammarism)",
+              "url": "https://www.grammarism.com/past-continuous-exercises/"
+            },
+            {
+              "type": "game",
+              "title": "Past Continuous Sentence Builder Game (Wordwall)",
+              "url": "https://wordwall.net/es/resource/3984512/past-continuous"
             }
           ]
         },
         {
-          "heading": "Past simple vs Past continuous",
+          "heading": "Grammar: Past simple vs Past continuous (When & While)",
           "items": [
             {
-              "type": "exercise",
-              "title": "Simple Past or Past Progressive - Online Exercise",
-              "url": "https://www.englisch-hilfen.de/en/exercises/tenses/simple_past_progressive.htm"
+              "type": "image",
+              "title": "Reference Card · Unit 2 Grammar 2: Past Simple vs. Past Continuous (When & While)",
+              "url": "assets/9th/u2_past_simple_vs_continuous.png",
+              "structure": "Past Continuous (long) + WHEN + Past Simple (short) | WHILE + Past Continuous , Past Continuous / Past Simple",
+              "keywords": [
+                "when + Past Simple",
+                "while + Past Continuous",
+                "as + Past Continuous",
+                "suddenly",
+                "at that moment"
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Structures & Keywords · Past Simple vs. Past Continuous",
+              "lines": [
+                "Interrupted Action (WHEN): Past Continuous (long action) + WHEN + Past Simple (short interrupting event).",
+                "Parallel / Background (WHILE): WHILE + Past Continuous , Past Continuous / Past Simple.",
+                "Punctuation Rule: Use a comma (,) when 'When' or 'While' starts the sentence."
+              ]
+            },
+            {
+              "type": "video",
+              "title": "When and While · Past Simple & Past Continuous (LaBiBlioTHeKa)",
+              "url": "https://www.youtube.com/watch?v=Hk9UexHyqaE"
+            },
+            {
+              "type": "video",
+              "title": "Past Simple and Past Continuous – Grammar Snacks (British Council)",
+              "url": "https://www.youtube.com/watch?v=0_lrUe7pfumo"
             },
             {
               "type": "summary",
-              "title": "Past simple or continuous : Quiz 1",
+              "title": "Past continuous and past simple – Grammar Guide (British Council LearnEnglish)",
+              "url": "https://learnenglish.britishcouncil.org/grammar/a1-a2-grammar/past-continuous-past-simple"
+            },
+            {
+              "type": "summary",
+              "title": "Grammar Worksheet · Past Simple or Past Continuous (ESL-Lounge)",
+              "url": "https://www.esl-lounge.com/student/grammar/2g50-past-simple-or-past-continuous-worksheet.php"
+            },
+            {
+              "type": "summary",
+              "title": "Ejercicios y apuntes de Past Simple y Past Continuous (Superprof)",
+              "url": "https://www.superprof.es/apuntes/idiomas/ingles/gramatica-inglesa/verb-tense/exercises-past-simple-and-past-continuous-ii.html"
+            },
+            {
+              "type": "exercise",
+              "title": "Past continuous and past simple – A2 Grammar Exercises (Test-English)",
+              "url": "https://test-english.com/grammar-points/a2/past-continuous-past-simple/"
+            },
+            {
+              "type": "exercise",
+              "title": "Simple Past or Past Progressive - Online Exercise 1 (Englisch-Hilfen)",
+              "url": "https://www.englisch-hilfen.de/en/exercises/tenses/simple_past_progressive.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Simple Past or Past Progressive - Online Exercise 2 (Englisch-Hilfen)",
+              "url": "https://www.englisch-hilfen.de/en/exercises/tenses/simple_past_progressive2.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Past simple or continuous : Quiz 1 (International School Tutors)",
               "url": "https://www.internationalschooltutors.de/English/activities/grammar/multi2/pastsc.html"
             },
             {
               "type": "exercise",
-              "title": "Simple Past or Past Progressive - Exercise",
-              "url": "https://www.englisch-hilfen.de/en/exercises/tenses/simple_past_progressive2.htm"
-            },
-            {
-              "type": "summary",
-              "title": "Simple Past and Past Progressive Exercise | EFLnet",
+              "title": "Simple Past and Past Progressive Exercise (EFLnet)",
               "url": "https://eflnet.com/grammar/pastprog"
             },
             {
               "type": "exercise",
-              "title": "Past Simple or Progressive - English exercise | English4u",
+              "title": "Past Simple or Progressive - English Exercise 1 (English-4u)",
               "url": "https://www.english-4u.de/en/tenses-exercises/past-simple-or-progressive.htm"
             },
             {
               "type": "exercise",
-              "title": "Simple Past vs. Past Progressive Exercise | English4u",
+              "title": "Simple Past vs. Past Progressive Exercise 3 (English-4u)",
               "url": "https://www.english-4u.de/en/tenses-exercises/past-simple-or-progressive3.htm"
             },
             {
               "type": "exercise",
-              "title": "Simple Past and Past Continuous Exercise | ENGLISH PAGE",
+              "title": "Simple Past and Past Continuous Exercise (EnglishPage)",
               "url": "https://www.englishpage.com/verbpage/verbs3.htm"
             },
             {
               "type": "exercise",
-              "title": "Past continuous and past simple - Test-English",
-              "url": "https://test-english.com/grammar-points/a2/past-continuous-past-simple/"
+              "title": "Exercise 1: Past simple and past continuous (Oxford University Press)",
+              "url": "https://elt.oup.com/student/project/level4/unit01/grammar/exercise1?cc=cl&selLanguage=es"
             },
             {
-              "type": "summary",
-              "title": "Past continuous and past simple | LearnEnglish",
-              "url": "https://learnenglish.britishcouncil.org/grammar/a1-a2-grammar/past-continuous-past-simple"
-            },
-            {
-              "type": "game",
-              "title": "PAST SIMPLE VS. PAST CONTINUOUS interactive exercise for Intermediate | Live Worksheets",
+              "type": "exercise",
+              "title": "Past Simple vs. Past Continuous Interactive Worksheet (Liveworksheets)",
               "url": "https://www.liveworksheets.com/w/en/english-second-language-esl/2223761"
             },
             {
               "type": "exercise",
-              "title": "Exercise 1: Past simple and past continuous | Project | Oxford University Press",
-              "url": "https://elt.oup.com/student/project/level4/unit01/grammar/exercise1?cc=cl&selLanguage=es"
+              "title": "Past Simple and Past Continuous Exercise 1 (Perfect English Grammar)",
+              "url": "https://www.perfect-english-grammar.com/past-simple-past-continuous-exercise-1.html"
             },
             {
-              "type": "summary",
-              "title": "Grammar Exercise | Past Simple or Past Continuous",
-              "url": "https://www.esl-lounge.com/student/grammar/2g50-past-simple-or-past-continuous-worksheet.php"
+              "type": "exercise",
+              "title": "Past Simple and Past Continuous Exercise 2 (Perfect English Grammar)",
+              "url": "https://www.perfect-english-grammar.com/past-simple-past-continuous-exercise-2.html"
             },
             {
-              "type": "link",
-              "title": "Exercises of past simple and past continuous II | Superprof",
-              "url": "https://www.superprof.es/apuntes/idiomas/ingles/gramatica-inglesa/verb-tense/exercises-past-simple-and-past-continuous-ii.html"
+              "type": "exercise",
+              "title": "When and While – Past Tenses Practice (Agendaweb)",
+              "url": "https://agendaweb.org/exercises/verbs/past-continuous/when-while.htm"
+            },
+            {
+              "type": "game",
+              "title": "When vs. While – Past Simple & Continuous Quiz (Wordwall)",
+              "url": "https://wordwall.net/es/resource/2754981/when-and-while"
             }
           ]
         },
         {
-          "heading": "When and While",
+          "heading": "Reading, Listening & Speaking: Neighbours & Polite requests",
           "items": [
             {
               "type": "video",
-              "title": "When and While · Video 1",
-              "url": "https://www.youtube.com/watch?v=Hk9UexHyqaE"
+              "title": "Polite Requests in English: Could You…? Would You Mind…? (Simmonds Online)",
+              "url": "https://www.youtube.com/watch?v=7g3cXc7EfhU"
+            },
+            {
+              "type": "video",
+              "title": "Making Polite Requests in English – Can, Could, May, Would (Oxford Online English)",
+              "url": "https://www.youtube.com/watch?v=R2G2q2E7kS8"
+            },
+            {
+              "type": "video",
+              "title": "Adjectives to Describe Feelings & Emotions (7ESL)",
+              "url": "https://www.youtube.com/watch?v=dOkyKyVFnSs"
+            },
+            {
+              "type": "summary",
+              "title": "Making requests – Can, Could, Would you mind (British Council LearnEnglish)",
+              "url": "https://learnenglish.britishcouncil.org/grammar/a1-a2-grammar/modals-permission-requests"
+            },
+            {
+              "type": "summary",
+              "title": "Saying no politely & making requests – Speaking (LearnEnglish Teens)",
+              "url": "https://learnenglishteens.britishcouncil.org/skills/speaking/a2-speaking/saying-no"
+            },
+            {
+              "type": "exercise",
+              "title": "Polite requests: can, could, would you mind (Test-English)",
+              "url": "https://test-english.com/grammar-points/a2/can-could-may-might/"
+            },
+            {
+              "type": "exercise",
+              "title": "Feelings and emotions – A2 Vocabulary (Test-English)",
+              "url": "https://test-english.com/vocabulary/a2/feelings-and-emotions-a2-english-vocabulary/"
+            },
+            {
+              "type": "exercise",
+              "title": "Feelings and emotions - vocabulary exercises (Agendaweb)",
+              "url": "https://agendaweb.org/exercises/vocabulary/feelings/emotions-1.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Adjectives ending in -ed and -ing (Test-English)",
+              "url": "https://test-english.com/grammar-points/a2/ed-ing-adjectives/"
+            },
+            {
+              "type": "exercise",
+              "title": "Reading: My town and neighbourhood (LearnEnglish Teens)",
+              "url": "https://learnenglishteens.britishcouncil.org/skills/reading/a2-reading/my-town"
+            },
+            {
+              "type": "exercise",
+              "title": "Reading: Unusual homes around the world (Test-English)",
+              "url": "https://test-english.com/reading/a2/unusual-homes-a2-english-reading-test/"
+            },
+            {
+              "type": "exercise",
+              "title": "Reading: Living in a tiny house (Test-English)",
+              "url": "https://test-english.com/reading/b1/living-in-a-tiny-house-b1-english-reading-test/"
+            },
+            {
+              "type": "exercise",
+              "title": "Listening: Describing a house and rooms (LearnEnglish Teens)",
+              "url": "https://learnenglishteens.britishcouncil.org/skills/listening/a1-listening/describing-people"
+            },
+            {
+              "type": "exercise",
+              "title": "Listening: Moving to a new house – A2 Listening Test (Test-English)",
+              "url": "https://test-english.com/listening/a2/moving-house-a2-english-listening-test/"
+            },
+            {
+              "type": "exercise",
+              "title": "Listening: Good neighbours and community (Test-English)",
+              "url": "https://test-english.com/listening/a2/neighbours-a2-english-listening-test/"
+            },
+            {
+              "type": "exercise",
+              "title": "Writing: A story using past simple and past continuous (LearnEnglish Teens)",
+              "url": "https://learnenglishteens.britishcouncil.org/skills/writing/b1-writing/story"
+            },
+            {
+              "type": "exercise",
+              "title": "Writing: An email about a new home (LearnEnglish Teens)",
+              "url": "https://learnenglishteens.britishcouncil.org/skills/writing/a2-writing/email-new-home"
+            },
+            {
+              "type": "exercise",
+              "title": "Use of English: A2 Multiple-choice Cloze Practice 2 (Test-English)",
+              "url": "https://test-english.com/use-of-english/a2/a2-english-test-2-multiple-choice-questions/"
+            },
+            {
+              "type": "exercise",
+              "title": "Polite Requests – Interactive Dialogue Practice (ESL-Lounge)",
+              "url": "https://www.esl-lounge.com/student/functional/4f2-making-requests.php"
+            },
+            {
+              "type": "game",
+              "title": "Polite Requests: Can / Could / Would You Mind (Wordwall)",
+              "url": "https://wordwall.net/es/resource/6723410/polite-requests"
             }
           ]
         }
@@ -353,171 +1021,970 @@
     {
       "slug": "unit-3",
       "shortTitle": "Unit 3",
-      "title": "9th grade · Unit 3",
-      "sections": []
+      "title": "9th grade · Unit 3: Staying healthy",
+      "sections": [
+        {
+          "heading": "Vocabulary: Healthy lifestyles, Food & Sport (play, go, do)",
+          "items": [
+            {
+              "type": "image",
+              "title": "Reference Card · Unit 3 Vocabulary: Healthy Lifestyles, Food & Sport (play, go, do)",
+              "url": "assets/9th/u3_vocab_health_sport.png",
+              "structure": "PLAY + ball/team sport | GO + sport ending in -ing | DO + individual/martial sport",
+              "keywords": [
+                "play + team/ball sport",
+                "go + sport ending in -ing",
+                "do + gymnastics / yoga",
+                "keep fit",
+                "balanced diet",
+                "cut down on sugar"
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Structures & Keywords · Healthy Lifestyles, Food & Sport Collocations",
+              "lines": [
+                "Healthy Lifestyles & Food: balanced diet, nutrients, dairy products, whole grains, protein, junk food, cut down on sugar, keep fit, stay hydrated.",
+                "PLAY + ball/team sports: football, tennis, basketball, volleyball, badminton.",
+                "GO + sports ending in -ing: swimming, running, cycling, surfing, skiing, hiking.",
+                "DO + individual / martial arts: yoga, karate, gymnastics, athletics, judo, exercise."
+              ]
+            },
+            {
+              "type": "video",
+              "title": "PLAY GO DO | Use with sports and hobbies in English (Teacher Avelino)",
+              "url": "https://www.youtube.com/watch?v=z3lxkzACvSk"
+            },
+            {
+              "type": "video",
+              "title": "Healthy Lifestyle & Habits Vocabulary in English (7ESL)",
+              "url": "https://www.youtube.com/watch?v=2_2S9m_lC2M"
+            },
+            {
+              "type": "video",
+              "title": "Food and Drinks Vocabulary in English (Smile and Learn)",
+              "url": "https://www.youtube.com/watch?v=rkoKjUayyS8"
+            },
+            {
+              "type": "video",
+              "title": "Sports and Fitness Vocabulary (Games4esl)",
+              "url": "https://www.youtube.com/watch?v=tgUSHk6JaTY"
+            },
+            {
+              "type": "summary",
+              "title": "Health and fitness – A2 English Vocabulary Guide (Test-English)",
+              "url": "https://test-english.com/vocabulary/a2/health-and-fitness-a2-english-vocabulary/"
+            },
+            {
+              "type": "exercise",
+              "title": "Food – A2 English Vocabulary Exercises (Test-English)",
+              "url": "https://test-english.com/vocabulary/a2/food-a2-english-vocabulary/"
+            },
+            {
+              "type": "exercise",
+              "title": "Sport – A2 English Vocabulary Exercises (Test-English)",
+              "url": "https://test-english.com/vocabulary/a2/sport-a2-english-vocabulary/"
+            },
+            {
+              "type": "exercise",
+              "title": "Play, Go, Do with Sports – Exercise 1 (Agendaweb)",
+              "url": "https://agendaweb.org/exercises/vocabulary/hobbies/sports-play-go-do.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Sports and hobbies - vocabulary exercises 1 (Agendaweb)",
+              "url": "https://agendaweb.org/exercises/vocabulary/hobbies/sports-1.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Sports and hobbies - vocabulary exercises 2 (Agendaweb)",
+              "url": "https://agendaweb.org/exercises/vocabulary/hobbies/sports-2.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Food and drinks - vocabulary exercises 1 (Agendaweb)",
+              "url": "https://agendaweb.org/exercises/vocabulary/food/food-1.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Food and drinks - vocabulary exercises 2 (Agendaweb)",
+              "url": "https://agendaweb.org/exercises/vocabulary/food/food-2.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Health and illness - vocabulary exercises (Agendaweb)",
+              "url": "https://agendaweb.org/exercises/vocabulary/health/health-1.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Sport vocabulary exercises (LearnEnglish Teens)",
+              "url": "https://learnenglishteens.britishcouncil.org/vocabulary/a1-a2-vocabulary/sport"
+            },
+            {
+              "type": "exercise",
+              "title": "Food vocabulary exercises (LearnEnglish Teens)",
+              "url": "https://learnenglishteens.britishcouncil.org/vocabulary/a1-a2-vocabulary/food"
+            },
+            {
+              "type": "exercise",
+              "title": "Health vocabulary exercises (LearnEnglish Teens)",
+              "url": "https://learnenglishteens.britishcouncil.org/vocabulary/a1-a2-vocabulary/health"
+            },
+            {
+              "type": "exercise",
+              "title": "Play, Go or Do – Collocations Quiz (Englisch-Hilfen)",
+              "url": "https://www.englisch-hilfen.de/en/exercises/confusing_words/do_go_play.htm"
+            },
+            {
+              "type": "game",
+              "title": "Play, Go, Do + Sports Sort Game (Wordwall)",
+              "url": "https://wordwall.net/es/resource/2415689/play-go-do"
+            },
+            {
+              "type": "game",
+              "title": "Healthy vs. Unhealthy Habits Quiz (Wordwall)",
+              "url": "https://wordwall.net/es/resource/4812905/healthy-lifestyle"
+            }
+          ]
+        },
+        {
+          "heading": "Grammar: Quantifiers (much, many, a lot of, some, any, a few, a little)",
+          "items": [
+            {
+              "type": "image",
+              "title": "Reference Card · Unit 3 Grammar 1: Quantifiers (Countable vs. Uncountable Nouns)",
+              "url": "assets/9th/u3_quantifiers.png",
+              "structure": "Countable: many | a few | some | any | a lot of || Uncountable: much | a little | some | any | a lot of",
+              "keywords": [
+                "How many + plural",
+                "How much + uncountable",
+                "some (+ / offers)",
+                "any (- / ?)",
+                "a few (countable)",
+                "a little (uncountable)"
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Structures & Keywords · Quantifiers",
+              "lines": [
+                "Countable (Plural): many, a few, some (+), any (-/?), a lot of -> How many vegetables do you eat a day?",
+                "Uncountable (Singular): much, a little, some (+), any (-/?), a lot of -> How much water should we drink daily?",
+                "Both Countable & Uncountable: a lot of / lots of, some (affirmatives & polite offers), any (negatives & questions)."
+              ]
+            },
+            {
+              "type": "video",
+              "title": "Quantifiers in English - Much, Many, A lot of - Grammar Lesson (Lingportal)",
+              "url": "https://www.youtube.com/watch?v=fRZcqplA9-U"
+            },
+            {
+              "type": "video",
+              "title": "Countable and Uncountable Nouns & Quantifiers (British Council)",
+              "url": "https://www.youtube.com/watch?v=1SbJ1B1MTQg"
+            },
+            {
+              "type": "summary",
+              "title": "Much, many, a lot of, a little, a few – Grammar Guide (Test-English)",
+              "url": "https://test-english.com/explanation/a2/much-many-little-few-some-any/"
+            },
+            {
+              "type": "exercise",
+              "title": "Much, many, a little, a few, some, any – A2 Exercises (Test-English)",
+              "url": "https://test-english.com/grammar-points/a2/much-many-little-few-some-any/"
+            },
+            {
+              "type": "exercise",
+              "title": "Much / many - exercises 1 (Agendaweb)",
+              "url": "https://agendaweb.org/exercises/grammar/countable-uncountable/much-many-1.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Much / many - exercises 2 (Agendaweb)",
+              "url": "https://agendaweb.org/exercises/grammar/countable-uncountable/much-many-2.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Some / any - exercises 1 (Agendaweb)",
+              "url": "https://agendaweb.org/exercises/grammar/any-some.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Some / any - write (Agendaweb)",
+              "url": "https://agendaweb.org/exercises/grammar/any-some-write.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "A few / a little - exercises 1 (Agendaweb)",
+              "url": "https://agendaweb.org/exercises/grammar/countable-uncountable/few-little-1.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "A few / a little - exercises 2 (Agendaweb)",
+              "url": "https://agendaweb.org/exercises/grammar/countable-uncountable/few-little-2.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "How much / how many - exercises (Agendaweb)",
+              "url": "https://agendaweb.org/exercises/grammar/countable-uncountable/how-much-many.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Quantifiers mixed - quiz (Agendaweb)",
+              "url": "https://agendaweb.org/exercises/grammar/countable-uncountable/quantifiers-1.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "A Little and A Few Exercise 1 (Perfect English Grammar)",
+              "url": "https://www.perfect-english-grammar.com/a-little-a-few-exercise-1.html"
+            },
+            {
+              "type": "exercise",
+              "title": "Some and Any Exercise 1 (Perfect English Grammar)",
+              "url": "https://www.perfect-english-grammar.com/some-and-any-exercise-1.html"
+            },
+            {
+              "type": "exercise",
+              "title": "Much or Many – Online Exercise (Englisch-Hilfen)",
+              "url": "https://www.englisch-hilfen.de/en/exercises/confusing_words/much_many.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "A few, a little – Online Exercise (Englisch-Hilfen)",
+              "url": "https://www.englisch-hilfen.de/en/exercises/confusing_words/few_little.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Quantifiers Exercises [101 Online Tests] (Grammarism)",
+              "url": "https://www.grammarism.com/quantifiers-exercises/"
+            },
+            {
+              "type": "game",
+              "title": "Quantifiers: Much, Many, Some, Any Game (Wordwall)",
+              "url": "https://wordwall.net/es/resource/3412567/quantifiers"
+            },
+            {
+              "type": "game",
+              "title": "Countable & Uncountable Quantifiers Quiz (Grammar.cl)",
+              "url": "https://www.grammar.cl/Games/Much_Many_Lot_Few.htm"
+            }
+          ]
+        },
+        {
+          "heading": "Grammar: Modals of obligation & Advice (must, have to, should)",
+          "items": [
+            {
+              "type": "image",
+              "title": "Reference Card · Unit 3 Grammar 2: Modals of Obligation, Prohibition & Advice",
+              "url": "assets/9th/u3_modals_obligation.png",
+              "structure": "must + V1 | have to / has to + V1 | mustn't (FORBIDDEN) != don't / doesn't have to (OPTIONAL) | should / shouldn't + V1",
+              "keywords": [
+                "must / mustn't + V1",
+                "have to / has to + V1",
+                "don't / doesn't have to + V1",
+                "should / shouldn't + V1",
+                "Do you have to...?"
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Structures & Keywords · Modals of Obligation, Prohibition & Advice",
+              "lines": [
+                "Obligation & Necessity: must + V1 (strong personal obligation) | have to / has to + V1 (external rules, laws & schedules).",
+                "Prohibition vs. No Obligation: mustn't + V1 = prohibited / against the rules != don't / doesn't have to + V1 = not necessary (optional).",
+                "Advice & Recommendations: should / shouldn't + V1 (Never add 'to' after must, mustn't, should, or shouldn't!)."
+              ]
+            },
+            {
+              "type": "video",
+              "title": "Should vs. Have To vs. Must | Talking about Obligation (Speak Confident English)",
+              "url": "https://www.youtube.com/watch?v=UhTdw2sXrW4"
+            },
+            {
+              "type": "video",
+              "title": "Modals of Obligation: HAVE TO vs MUST vs SHOULD (Inglés con Nena Devos)",
+              "url": "https://www.youtube.com/watch?v=wWrFtITO_qk"
+            },
+            {
+              "type": "summary",
+              "title": "Have to, don't have to, must, mustn't – Grammar Guide (Test-English)",
+              "url": "https://test-english.com/explanation/a2/have-to-dont-have-to-must-mustnt/"
+            },
+            {
+              "type": "summary",
+              "title": "Modals: must and have to – Reference & Practice (British Council LearnEnglish)",
+              "url": "https://learnenglish.britishcouncil.org/grammar/a1-a2-grammar/modals-must-have-to"
+            },
+            {
+              "type": "exercise",
+              "title": "Have to, don't have to, must, mustn't – A2 Exercises (Test-English)",
+              "url": "https://test-english.com/grammar-points/a2/have-to-dont-have-to-must-mustnt/"
+            },
+            {
+              "type": "exercise",
+              "title": "Should, shouldn't – Advice A2 Grammar Exercises (Test-English)",
+              "url": "https://test-english.com/grammar-points/a2/should-shouldnt/"
+            },
+            {
+              "type": "exercise",
+              "title": "Must / mustn't - modal verbs exercises 1 (Agendaweb)",
+              "url": "https://agendaweb.org/exercises/verbs/modals/must-1.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Have to / has to - exercises 1 (Agendaweb)",
+              "url": "https://agendaweb.org/exercises/verbs/modals/have-to.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Mustn't vs don't have to - exercises (Agendaweb)",
+              "url": "https://agendaweb.org/exercises/verbs/modals/mustnt-dont-have-to.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Should / shouldn't - exercises 1 (Agendaweb)",
+              "url": "https://agendaweb.org/exercises/verbs/modals/should-1.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Should / shouldn't - exercises 2 (Agendaweb)",
+              "url": "https://agendaweb.org/exercises/verbs/modals/should-2.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Must and Have to Exercise 1 (Perfect English Grammar)",
+              "url": "https://www.perfect-english-grammar.com/modal-verbs-of-obligation-exercise-1.html"
+            },
+            {
+              "type": "exercise",
+              "title": "Mustn't or Don't Have To – Online Exercise (Englisch-Hilfen)",
+              "url": "https://www.englisch-hilfen.de/en/exercises/modals/must_not_need_not.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Have to, must – Online Exercise (Englisch-Hilfen)",
+              "url": "https://www.englisch-hilfen.de/en/exercises/modals/must_have_to.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Should or Shouldn't – Grammar Practice (English-4u)",
+              "url": "https://www.english-4u.de/en/grammar-exercises/should.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Must / Have to / Should Exercises [101 Online Tests] (Grammarism)",
+              "url": "https://www.grammarism.com/must-have-to-exercises/"
+            },
+            {
+              "type": "game",
+              "title": "Must, Mustn't, Have to, Don't Have to Quiz (Wordwall)",
+              "url": "https://wordwall.net/es/resource/3189450/must-mustnt-have-to-dont-have-to"
+            }
+          ]
+        },
+        {
+          "heading": "Reading, Listening & Speaking: Health, Fitness & Giving advice",
+          "items": [
+            {
+              "type": "video",
+              "title": "Asking for and Giving Advice in English – Should / Why don't you (BBC Learning English)",
+              "url": "https://www.youtube.com/watch?v=2zyca6fGo4A"
+            },
+            {
+              "type": "video",
+              "title": "Talking About Health & Visiting the Doctor (Pocket Passport)",
+              "url": "https://www.youtube.com/watch?v=5211a1hG2rY"
+            },
+            {
+              "type": "video",
+              "title": "A2 English Listening Practice – Healthy Habits & Fitness (Listening Time)",
+              "url": "https://www.youtube.com/watch?v=R8bA6N2h_xQ"
+            },
+            {
+              "type": "summary",
+              "title": "Asking for and giving advice – Speaking & Phrasebook (LearnEnglish Teens)",
+              "url": "https://learnenglishteens.britishcouncil.org/skills/speaking/a2-speaking/giving-advice"
+            },
+            {
+              "type": "summary",
+              "title": "At the doctor's – Functional Language & Dialogue (LearnEnglish Teens)",
+              "url": "https://learnenglishteens.britishcouncil.org/skills/speaking/a2-speaking/at-doctors"
+            },
+            {
+              "type": "exercise",
+              "title": "Reading: Tips for being a super-organised student & healthy routine (LearnEnglish Teens)",
+              "url": "https://learnenglishteens.britishcouncil.org/skills/reading/a2-reading/7-tips-tidy-desk"
+            },
+            {
+              "type": "exercise",
+              "title": "Reading: Why walking is good for your health (Test-English)",
+              "url": "https://test-english.com/reading/a2/walking-for-health-a2-english-reading-test/"
+            },
+            {
+              "type": "exercise",
+              "title": "Reading: Healthy eating and teenage nutrition (Test-English)",
+              "url": "https://test-english.com/reading/b1/healthy-eating-b1-english-reading-test/"
+            },
+            {
+              "type": "exercise",
+              "title": "Reading: Sports centre noticeboard & timetable (LearnEnglish Teens)",
+              "url": "https://learnenglishteens.britishcouncil.org/skills/reading/a1-reading/sports-centre"
+            },
+            {
+              "type": "exercise",
+              "title": "Listening: Interview with a swimmer – Sports & training (LearnEnglish Teens)",
+              "url": "https://learnenglishteens.britishcouncil.org/skills/listening/a1-listening/interview-swimmer"
+            },
+            {
+              "type": "exercise",
+              "title": "Listening: Ordering food in a café (LearnEnglish Teens)",
+              "url": "https://learnenglishteens.britishcouncil.org/skills/listening/a1-listening/ordering-food-cafe"
+            },
+            {
+              "type": "exercise",
+              "title": "Listening: Eating out – Healthy menu choices (LearnEnglish Teens)",
+              "url": "https://learnenglishteens.britishcouncil.org/skills/listening/a2-listening/eating-out"
+            },
+            {
+              "type": "exercise",
+              "title": "Listening: Sports centres – Comparing facilities (LearnEnglish Teens)",
+              "url": "https://learnenglishteens.britishcouncil.org/skills/listening/a2-listening/sports-centres"
+            },
+            {
+              "type": "exercise",
+              "title": "Listening: Healthy lifestyle habits – A2 Listening Test (Test-English)",
+              "url": "https://test-english.com/listening/a2/healthy-lifestyle-a2-english-listening-test/"
+            },
+            {
+              "type": "exercise",
+              "title": "Writing: Giving advice in a message – Guided model (LearnEnglish Teens)",
+              "url": "https://learnenglishteens.britishcouncil.org/skills/writing/a2-writing/giving-advice"
+            },
+            {
+              "type": "exercise",
+              "title": "Reading comprehension: Healthy food and exercise (Agendaweb)",
+              "url": "https://agendaweb.org/reading/easy-reading-3.html"
+            },
+            {
+              "type": "exercise",
+              "title": "Use of English: A2 Health & Modals Multiple-Choice Cloze (Test-English)",
+              "url": "https://test-english.com/use-of-english/a2/a2-english-test-3-multiple-choice-questions/"
+            },
+            {
+              "type": "exercise",
+              "title": "Giving Advice – Functional English Exercise (ESL-Lounge)",
+              "url": "https://www.esl-lounge.com/student/functional/4f4-giving-advice.php"
+            },
+            {
+              "type": "game",
+              "title": "Giving Advice with Should / Shouldn't Roleplay Cards (Wordwall)",
+              "url": "https://wordwall.net/es/resource/4129876/giving-advice"
+            }
+          ]
+        }
+      ]
     },
     {
       "slug": "unit-4",
       "shortTitle": "Unit 4",
-      "title": "9th grade · Unit 4",
+      "title": "9th grade · Unit 4: The world around us",
       "sections": [
         {
-          "heading": "Comparatives",
+          "heading": "Vocabulary: Weather & Natural disasters",
           "items": [
             {
+              "type": "image",
+              "title": "Reference Card · Unit 4 Vocabulary: Weather & Natural Disasters",
+              "url": "assets/9th/u4_vocab_weather_disasters.png",
+              "structure": "Noun -> Adjective: sun -> sunny | fog -> foggy | storm -> stormy || Disasters: earthquake | flood | drought | hurricane | wildfire | tsunami",
+              "keywords": [
+                "sunny / cloudy / foggy",
+                "thunder & lightning",
+                "freezing / boiling",
+                "earthquake / tsunami",
+                "flood / drought",
+                "volcanic eruption"
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Structures & Keywords · Weather & Natural Disasters",
+              "lines": [
+                "Weather Word Formation: sun -> sunny, fog -> foggy, storm -> stormy, wind -> windy, cloud -> cloudy, ice -> icy.",
+                "Temperature & Verbs: freezing, chilly, mild, boiling, humid, dry, thunder and lightning | pour with rain, shine, blow, freeze, melt.",
+                "Natural Disasters: earthquake, flood, drought, hurricane, wildfire, tsunami, volcanic eruption, avalanche, landslide, tornado, heatwave."
+              ]
+            },
+            {
+              "type": "video",
+              "title": "Weather Vocabulary in English – Talking About the Weather (7ESL)",
+              "url": "https://www.youtube.com/watch?v=CXKj7bm4Qs0"
+            },
+            {
+              "type": "video",
+              "title": "Natural Disasters Vocabulary in English (7ESL)",
+              "url": "https://www.youtube.com/watch?v=9h9G2X9x7tA"
+            },
+            {
+              "type": "video",
+              "title": "Weather and Climate Change – BBC Learning English Vocabulary",
+              "url": "https://www.youtube.com/watch?v=4aN5jqqyGJ0"
+            },
+            {
+              "type": "summary",
+              "title": "Weather – A2 English Vocabulary Guide & Exercises (Test-English)",
+              "url": "https://test-english.com/vocabulary/a2/weather-a2-english-vocabulary/"
+            },
+            {
+              "type": "summary",
+              "title": "Natural Disasters & Environment – B1 Vocabulary Guide (Test-English)",
+              "url": "https://test-english.com/vocabulary/b1/natural-disasters-b1-english-vocabulary/"
+            },
+            {
               "type": "exercise",
-              "title": "Comparative adjectives",
+              "title": "The weather - vocabulary exercises 1 (Agendaweb)",
+              "url": "https://agendaweb.org/exercises/vocabulary/weather/weather-1.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "The weather - vocabulary exercises 2 (Agendaweb)",
+              "url": "https://agendaweb.org/exercises/vocabulary/weather/weather-2.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "The weather - match words and pictures (Agendaweb)",
+              "url": "https://agendaweb.org/exercises/vocabulary/weather/weather-match.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "The weather - audio and picture quiz (Agendaweb)",
+              "url": "https://agendaweb.org/exercises/vocabulary/weather/weather-audio.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Natural disasters - vocabulary exercises 1 (Agendaweb)",
+              "url": "https://agendaweb.org/exercises/vocabulary/nature/natural-disasters-1.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Natural disasters - match definitions (Agendaweb)",
+              "url": "https://agendaweb.org/exercises/vocabulary/nature/natural-disasters-match.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Environment and nature - vocabulary exercises (Agendaweb)",
+              "url": "https://agendaweb.org/exercises/vocabulary/nature/environment-1.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Weather vocabulary exercises (LearnEnglish Teens)",
+              "url": "https://learnenglishteens.britishcouncil.org/vocabulary/a1-a2-vocabulary/weather"
+            },
+            {
+              "type": "exercise",
+              "title": "Natural world vocabulary exercises (LearnEnglish Teens)",
+              "url": "https://learnenglishteens.britishcouncil.org/vocabulary/b1-b2-vocabulary/natural-world"
+            },
+            {
+              "type": "exercise",
+              "title": "Weather – Online Vocabulary Exercise (Englisch-Hilfen)",
+              "url": "https://www.englisch-hilfen.de/en/exercises/vocabulary19/weather.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Natural Disasters – Vocabulary Quiz (English-4u)",
+              "url": "https://www.english-4u.de/en/vocabulary-exercises/natural-disasters.htm"
+            },
+            {
+              "type": "game",
+              "title": "Weather Conditions & Adjectives Match (Wordwall)",
+              "url": "https://wordwall.net/es/resource/2189456/weather"
+            },
+            {
+              "type": "game",
+              "title": "Natural Disasters – Definitions & Pictures Game (Wordwall)",
+              "url": "https://wordwall.net/es/resource/5312789/natural-disasters"
+            }
+          ]
+        },
+        {
+          "heading": "Grammar: Comparatives & (not) as ... as",
+          "items": [
+            {
+              "type": "image",
+              "title": "Reference Card · Unit 4 Grammar 1: Comparatives & (not) as ... as",
+              "url": "assets/9th/u4_comparatives_as_as.png",
+              "structure": "Short/Long: Adj-er + than | more / less + Long Adj + than || Equality: as + Base Adjective + as (NO -er / NO more!)",
+              "keywords": [
+                "-er than",
+                "more ... than",
+                "less ... than",
+                "as + adj + as",
+                "not as + adj + as",
+                "much / a lot + comparative"
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Structures & Keywords · Comparatives & (not) as ... as",
+              "lines": [
+                "Short & Long Adjectives: Adj-er + than (colder, hotter, drier) | more / less + Long Adj + than (more dangerous than).",
+                "Irregular Forms: good -> better | bad -> worse | far -> further / farther. Modifiers: much / a lot / far + comparative.",
+                "Equality (not) as ... as: as + Base Adjective + as (London is as wet as Manchester / Winter isn't as hot as summer)."
+              ]
+            },
+            {
+              "type": "video",
+              "title": "Comparative Adjectives – English Grammar Lesson (Ellii)",
+              "url": "https://www.youtube.com/watch?v=wXiD0FdON7k"
+            },
+            {
+              "type": "video",
+              "title": "Comparatives with AS ... AS in English (British Council)",
+              "url": "https://www.youtube.com/watch?v=k5n5-n_o0-M"
+            },
+            {
+              "type": "summary",
+              "title": "Comparative adjectives – older than, more important than, etc. (Test-English)",
+              "url": "https://test-english.com/grammar-points/a1/comparative-adjectives/"
+            },
+            {
+              "type": "summary",
+              "title": "Comparative adjectives and as...as – A2 Grammar Guide (Test-English)",
+              "url": "https://test-english.com/explanation/a2/comparative-superlative-adjectives-adverbs/"
+            },
+            {
+              "type": "exercise",
+              "title": "Comparative adjectives (Agendaweb)",
               "url": "https://agendaweb.org/exercises/grammar/comparison/comparative-forms.htm"
             },
             {
               "type": "exercise",
-              "title": "Comparative adjectives - write",
+              "title": "Comparative adjectives - write (Agendaweb)",
               "url": "https://agendaweb.org/exercises/grammar/comparison/comparative-forms-write.htm"
             },
             {
               "type": "exercise",
-              "title": "Comparison - exercises - comparatives 1",
+              "title": "Comparison - exercises - comparatives 1 (Agendaweb)",
               "url": "https://agendaweb.org/exercises/grammar/comparison/comparison-multiple-1.htm"
             },
             {
               "type": "exercise",
-              "title": "Comparative adjectives - exercise 2",
+              "title": "Comparative adjectives - exercise 2 (Agendaweb)",
               "url": "https://agendaweb.org/exercises/grammar/comparison/comparatives-2.htm"
             },
             {
               "type": "exercise",
-              "title": "Comparison - exercises - comparatives",
+              "title": "Comparison - exercises - comparatives 1b (Agendaweb)",
               "url": "https://agendaweb.org/exercises/grammar/comparison/comparatives-1.htm"
             },
             {
               "type": "exercise",
-              "title": "Comparison - exercises - comparatives",
+              "title": "Comparison - exercises - match comparatives (Agendaweb)",
               "url": "https://agendaweb.org/exercises/grammar/comparison/comparison-match.htm"
             },
             {
               "type": "exercise",
-              "title": "Comparison - exercises - write the comparative form 1",
+              "title": "Comparison - exercises - write the comparative form 1 (Agendaweb)",
               "url": "https://agendaweb.org/exercises/grammar/comparison/comparison-multiple-2.htm"
             },
             {
               "type": "exercise",
-              "title": "Comparison - exercises - type the comparative form 1",
+              "title": "Comparison - exercises - type the comparative form 1 (Agendaweb)",
               "url": "https://agendaweb.org/exercises/grammar/comparison/comparison-write-1.htm"
             },
             {
               "type": "exercise",
-              "title": "Comparison - exercises - type the comparative form 2",
+              "title": "Comparison - exercises - type the comparative form 2 (Agendaweb)",
               "url": "https://agendaweb.org/exercises/grammar/comparison/comparison-write-2.htm"
             },
             {
               "type": "exercise",
-              "title": "Comparison - exercises - type the comparative form 3",
+              "title": "Comparison - exercises - type the comparative form 3 (Agendaweb)",
               "url": "https://agendaweb.org/exercises/grammar/comparison/comparison-write-3.htm"
             },
             {
               "type": "exercise",
-              "title": "Comparative sentences - write",
+              "title": "Comparative sentences - write (Agendaweb)",
               "url": "https://agendaweb.org/exercises/grammar/comparison/comparatives-write.htm"
             },
             {
               "type": "exercise",
-              "title": "Comparatives - exercises",
+              "title": "Comparatives - exercises write 2 (Agendaweb)",
               "url": "https://agendaweb.org/exercises/grammar/comparison/comparatives-write-2.htm"
             },
             {
-              "type": "game",
-              "title": "Comparatives",
-              "url": "https://www.gamestolearnenglish.com/comparatives/"
-            },
-            {
               "type": "exercise",
-              "title": "Adjectives used in comparisons - Sentences - Exercise",
+              "title": "Adjectives used in comparisons - Sentences - Exercise (Englisch-Hilfen)",
               "url": "https://www.englisch-hilfen.de/en/exercises/adjectives_adverbs/comparison_sentences_3.htm"
             },
             {
               "type": "exercise",
-              "title": "THE COMPARATIVE",
+              "title": "The Comparative – Interactive Exercise (Montse Morales)",
               "url": "https://www.montsemorales.com/gramatica/Comparative.htm"
             },
             {
               "type": "exercise",
-              "title": "Comparative adjectives – older than, more important than, etc. - Test-English",
-              "url": "https://test-english.com/grammar-points/a1/comparative-adjectives/"
-            }
-          ]
-        },
-        {
-          "heading": "Superlatives",
-          "items": [
-            {
-              "type": "exercise",
-              "title": "Comparison - exercises - superlatives",
-              "url": "https://agendaweb.org/exercises/grammar/comparison/superlative-adjectives.htm"
-            },
-            {
-              "type": "summary",
-              "title": "Comparatives : Quiz 3",
-              "url": "https://www.internationalschooltutors.de/English/activities/grammar/write1/compare2.html"
-            },
-            {
-              "type": "exercise",
-              "title": "2020 Superlative Exercises [101 Online Tests] - Grammarism",
-              "url": "https://www.grammarism.com/superlative-exercises/"
-            },
-            {
-              "type": "exercise",
-              "title": "Comparison of Adjectives- superlative exercise | English4u",
-              "url": "https://www.english-4u.de/en/grammar-exercises/comparison-superlative.htm"
-            },
-            {
-              "type": "exercise",
-              "title": "Superlative adjectives exercise",
-              "url": "https://www.focus.olsztyn.pl/en/superlative-adjectives-exercise.html"
-            }
-          ]
-        },
-        {
-          "heading": "As...as",
-          "items": [
-            {
-              "type": "exercise",
-              "title": "Comparison as…as - exercises",
+              "title": "Comparison as…as - exercises (Agendaweb)",
               "url": "https://agendaweb.org/exercises/grammar/comparison/comparatives-as-as.htm"
             },
             {
               "type": "exercise",
-              "title": "Comparison as…as - quiz",
+              "title": "Comparison as…as - quiz (Agendaweb)",
               "url": "https://agendaweb.org/exercises/grammar/comparison/as-as.htm"
             },
             {
               "type": "exercise",
-              "title": "Comparison: as…as",
+              "title": "Comparison: as…as (Agendaweb)",
               "url": "https://agendaweb.org/exercises/grammar/comparison/as-as-write.htm"
             },
             {
               "type": "exercise",
-              "title": "Comparison as…as - write",
+              "title": "Comparison as…as - write (Agendaweb)",
               "url": "https://agendaweb.org/exercises/grammar/comparison/comparatives-as-as-write.htm"
             },
             {
               "type": "exercise",
-              "title": "Comparatives and superlatives - test 2",
-              "url": "https://agendaweb.org/exercises/grammar/comparison/comparison-test-2.htm"
-            },
-            {
-              "type": "exercise",
-              "title": "Comparison of adjectives with as … as",
+              "title": "Comparison of adjectives with as … as (Englisch-Hilfen)",
               "url": "https://www.englisch-hilfen.de/en/exercises/adjectives_adverbs/adjectives_comparison_as_as.htm"
             },
             {
               "type": "exercise",
-              "title": "Adjective Phrases Exercises | Practice and Improve English Grammar Skills",
+              "title": "Adjective Phrases & Equality Exercises (Focus Olsztyn)",
               "url": "https://www.focus.olsztyn.pl/en/adjective-phrases-exercises.html"
             },
             {
               "type": "game",
-              "title": "Comparative of Equality 108554 | Luiz Guilherme Pereira",
+              "title": "Comparatives Interactive Game (Games to Learn English)",
+              "url": "https://www.gamestolearnenglish.com/comparatives/"
+            },
+            {
+              "type": "game",
+              "title": "Comparative of Equality (as...as) Worksheet (Liveworksheets)",
               "url": "https://www.liveworksheets.com/w/en/english-second-language-esl/108554"
+            }
+          ]
+        },
+        {
+          "heading": "Grammar: Superlatives, too & enough",
+          "items": [
+            {
+              "type": "image",
+              "title": "Reference Card · Unit 4 Grammar 2: Superlatives, Too & Enough",
+              "url": "assets/9th/u4_superlatives_too_enough.png",
+              "structure": "Superlative: the + Adj-est | the most / the least + Long Adj || Too: too + Adj/Adv || Enough: Adj + enough | enough + Noun",
+              "keywords": [
+                "the -est in / of",
+                "the most + adj",
+                "the best / the worst",
+                "too + adjective",
+                "adjective + enough",
+                "enough + noun"
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Structures & Keywords · Superlatives, Too & Enough",
+              "lines": [
+                "Superlative Adjectives: the + Adj-est (the hottest, the driest, the best, the worst) | the most / the least + Long Adj (the most dangerous).",
+                "TOO (Excessive): too + Adjective / Adverb (+ to + verb) -> It's too cold to swim. | too much + uncountable | too many + plural.",
+                "ENOUGH (Sufficient): Adjective + enough (warm enough) | enough + Noun (enough water)."
+              ]
+            },
+            {
+              "type": "video",
+              "title": "Superlative Adjectives – English Grammar Lesson (Ellii)",
+              "url": "https://www.youtube.com/watch?v=KpzrmoW_gwc"
+            },
+            {
+              "type": "video",
+              "title": "How to Use TOO and ENOUGH in English (British Council)",
+              "url": "https://www.youtube.com/watch?v=9G7F_1V6xQ0"
+            },
+            {
+              "type": "summary",
+              "title": "Superlative adjectives – the oldest, the most important (Test-English)",
+              "url": "https://test-english.com/explanation/a1/superlative-adjectives/"
+            },
+            {
+              "type": "summary",
+              "title": "Too, too much, too many, enough – A2 Grammar Guide (Test-English)",
+              "url": "https://test-english.com/explanation/a2/too-too-much-too-many-enough/"
+            },
+            {
+              "type": "exercise",
+              "title": "Comparison - exercises - superlatives (Agendaweb)",
+              "url": "https://agendaweb.org/exercises/grammar/comparison/superlative-adjectives.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Comparatives and superlatives - test 2 (Agendaweb)",
+              "url": "https://agendaweb.org/exercises/grammar/comparison/comparison-test-2.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Superlatives - write the superlative form (Agendaweb)",
+              "url": "https://agendaweb.org/exercises/grammar/comparison/superlatives-write.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Comparatives & Superlatives : Quiz 3 (International School Tutors)",
+              "url": "https://www.internationalschooltutors.de/English/activities/grammar/write1/compare2.html"
+            },
+            {
+              "type": "exercise",
+              "title": "Superlative Exercises [101 Online Tests] (Grammarism)",
+              "url": "https://www.grammarism.com/superlative-exercises/"
+            },
+            {
+              "type": "exercise",
+              "title": "Comparison of Adjectives - Superlative Exercise (English-4u)",
+              "url": "https://www.english-4u.de/en/grammar-exercises/comparison-superlative.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Superlative adjectives exercise (Focus Olsztyn)",
+              "url": "https://www.focus.olsztyn.pl/en/superlative-adjectives-exercise.html"
+            },
+            {
+              "type": "exercise",
+              "title": "Superlative adjectives – A1/A2 Exercises (Test-English)",
+              "url": "https://test-english.com/grammar-points/a1/superlative-adjectives/"
+            },
+            {
+              "type": "exercise",
+              "title": "Too, too much, too many, enough – A2 Exercises (Test-English)",
+              "url": "https://test-english.com/grammar-points/a2/too-too-much-too-many-enough/"
+            },
+            {
+              "type": "exercise",
+              "title": "Too and enough - exercises 1 (Agendaweb)",
+              "url": "https://agendaweb.org/exercises/grammar/too-enough/too-enough-1.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Too and enough - exercises 2 (Agendaweb)",
+              "url": "https://agendaweb.org/exercises/grammar/too-enough/too-enough-2.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Too and enough - write (Agendaweb)",
+              "url": "https://agendaweb.org/exercises/grammar/too-enough/too-enough-write.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Too or Enough – Online Exercise (Englisch-Hilfen)",
+              "url": "https://www.englisch-hilfen.de/en/exercises/structures/too_enough.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Too and Enough Exercise 1 (Perfect English Grammar)",
+              "url": "https://www.perfect-english-grammar.com/too-and-enough-exercise-1.html"
+            },
+            {
+              "type": "game",
+              "title": "Too and Enough Word Order Game (Wordwall)",
+              "url": "https://wordwall.net/es/resource/3891245/too-and-enough"
+            }
+          ]
+        },
+        {
+          "heading": "Reading, Listening & Speaking: Environment & Talking about good and bad news",
+          "items": [
+            {
+              "type": "video",
+              "title": "Reacting to Good and Bad News in English – Speaking Lesson (BBC Learning English)",
+              "url": "https://www.youtube.com/watch?v=8Y5B3_G3-2E"
+            },
+            {
+              "type": "video",
+              "title": "How to Respond to Good and Bad News Naturally (Oxford Online English)",
+              "url": "https://www.youtube.com/watch?v=L6q3V_wZ9i0"
+            },
+            {
+              "type": "video",
+              "title": "A2/B1 English Listening Practice – Weather & Environment (Listening Time)",
+              "url": "https://www.youtube.com/watch?v=k8G9N_w7-1A"
+            },
+            {
+              "type": "summary",
+              "title": "Reacting to good and bad news – Functional Phrases (British Council LearnEnglish)",
+              "url": "https://learnenglish.britishcouncil.org/skills/speaking/a2-speaking/reacting-news"
+            },
+            {
+              "type": "summary",
+              "title": "Talking about the weather – Speaking & Phrasebook (LearnEnglish Teens)",
+              "url": "https://learnenglishteens.britishcouncil.org/skills/speaking/a2-speaking/talking-about-weather"
+            },
+            {
+              "type": "exercise",
+              "title": "Reading: Extreme weather and climate – B1 Reading (LearnEnglish Teens)",
+              "url": "https://learnenglishteens.britishcouncil.org/skills/reading/b1-reading/extreme-weather"
+            },
+            {
+              "type": "exercise",
+              "title": "Reading: Plastic ocean – Environmental problem solving (LearnEnglish Teens)",
+              "url": "https://learnenglishteens.britishcouncil.org/skills/reading/b1-reading/plastic-ocean"
+            },
+            {
+              "type": "exercise",
+              "title": "Reading: Green cities and urban environment (Test-English)",
+              "url": "https://test-english.com/reading/b1/green-cities-b1-english-reading-test/"
+            },
+            {
+              "type": "exercise",
+              "title": "Reading: Water conservation and clean water access (Test-English)",
+              "url": "https://test-english.com/reading/a2/saving-water-a2-english-reading-test/"
+            },
+            {
+              "type": "exercise",
+              "title": "Listening: Weather forecast – UK & Europe (LearnEnglish Teens)",
+              "url": "https://learnenglishteens.britishcouncil.org/skills/listening/a2-listening/weather-forecast"
+            },
+            {
+              "type": "exercise",
+              "title": "Listening: Understanding numbers & weather data (LearnEnglish Teens)",
+              "url": "https://learnenglishteens.britishcouncil.org/skills/listening/a1-listening/understanding-numbers"
+            },
+            {
+              "type": "exercise",
+              "title": "Listening: Extreme weather report – A2 Listening Test (Test-English)",
+              "url": "https://test-english.com/listening/a2/extreme-weather-a2-english-listening-test/"
+            },
+            {
+              "type": "exercise",
+              "title": "Listening: Environmental problems and solutions (Test-English)",
+              "url": "https://test-english.com/listening/b1/environment-b1-english-listening-test/"
+            },
+            {
+              "type": "exercise",
+              "title": "Writing: An email reacting to news – Guided model (LearnEnglish Teens)",
+              "url": "https://learnenglishteens.britishcouncil.org/skills/writing/a2-writing/email-news"
+            },
+            {
+              "type": "exercise",
+              "title": "Reading comprehension: The weather and seasons (Agendaweb)",
+              "url": "https://agendaweb.org/reading/easy-reading-4.html"
+            },
+            {
+              "type": "exercise",
+              "title": "Reading comprehension: Protecting our planet (Agendaweb)",
+              "url": "https://agendaweb.org/reading/easy-reading-5.html"
+            },
+            {
+              "type": "exercise",
+              "title": "Use of English: A2/B1 Comparatives & Superlatives Cloze (Test-English)",
+              "url": "https://test-english.com/use-of-english/a2/a2-english-test-4-multiple-choice-questions/"
+            },
+            {
+              "type": "exercise",
+              "title": "Reacting to Good and Bad News – Functional Practice (ESL-Lounge)",
+              "url": "https://www.esl-lounge.com/student/functional/4f6-reacting-to-news.php"
+            },
+            {
+              "type": "game",
+              "title": "Reacting to Good and Bad News Expressions (Wordwall)",
+              "url": "https://wordwall.net/es/resource/5120987/reacting-to-good-and-bad-news"
             }
           ]
         }
