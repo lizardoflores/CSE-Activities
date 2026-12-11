@@ -1,0 +1,247 @@
+{
+  "slug": "tenses",
+  "title": "Grammar Reference · Verb Tenses",
+  "label": "Verb Tenses",
+  "levelGroup": "Grammar Reference",
+  "cefr": "A1-C1",
+  "units": [
+    {
+      "slug": "present-tenses",
+      "shortTitle": "Present",
+      "title": "Verb Tenses · Present Tenses",
+      "sections": [
+        {
+          "heading": "Present Simple",
+          "items": [
+            {
+              "type": "text",
+              "title": "Uses & Rules",
+              "content": "Used for habits, routines, general truths, permanent situations, and scheduled events. Add -s/-es to the base verb for third-person singular (he, she, it)."
+            },
+            {
+              "type": "text",
+              "title": "Structure & Examples",
+              "content": "Affirmative: Subject + V1 (-s/-es) -> She works every day.\nNegative: Subject + do/does + not + V1 -> They do not (don't) play tennis.\nQuestion: Do/Does + Subject + V1? -> Does he live in London?\nTime expressions: always, usually, often, sometimes, never, every day, on Mondays."
+            }
+          ]
+        },
+        {
+          "heading": "Present Continuous",
+          "items": [
+            {
+              "type": "text",
+              "title": "Uses & Rules",
+              "content": "Used for actions happening at the moment of speaking, temporary situations, changing/developing situations, and fixed future arrangements. Not generally used with stative verbs (know, like, want, believe)."
+            },
+            {
+              "type": "text",
+              "title": "Structure & Examples",
+              "content": "Affirmative: Subject + am/is/are + V-ing -> I am studying right now.\nNegative: Subject + am/is/are + not + V-ing -> He isn't watching TV.\nQuestion: Am/Is/Are + Subject + V-ing? -> Are you working tomorrow?\nTime expressions: now, right now, at the moment, currently, today, this week."
+            }
+          ]
+        },
+        {
+          "heading": "Present Perfect Simple",
+          "items": [
+            {
+              "type": "text",
+              "title": "Uses & Rules",
+              "content": "Used for past actions with a result in the present, life experiences without a specific time, actions that started in the past and continue to the present, and recently completed actions."
+            },
+            {
+              "type": "text",
+              "title": "Structure & Examples",
+              "content": "Affirmative: Subject + have/has + V3 (past participle) -> We have visited Paris.\nNegative: Subject + have/has + not + V3 -> She hasn't finished her homework yet.\nQuestion: Have/Has + Subject + V3? -> Have you ever eaten sushi?\nTime expressions: already, yet, just, ever, never, for, since, so far, recently."
+            }
+          ]
+        },
+        {
+          "heading": "Present Perfect Continuous",
+          "items": [
+            {
+              "type": "text",
+              "title": "Uses & Rules",
+              "content": "Used to emphasize the duration of an action that started in the past and continues into the present, or a recently stopped continuous action with visible present results."
+            },
+            {
+              "type": "text",
+              "title": "Structure & Examples",
+              "content": "Affirmative: Subject + have/has + been + V-ing -> It has been raining for two hours.\nNegative: Subject + have/has + not + been + V-ing -> I haven't been sleeping well.\nQuestion: Have/Has + Subject + been + V-ing? -> How long have you been learning English?\nTime expressions: for, since, all day, all morning, lately, recently, how long."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "past-tenses",
+      "shortTitle": "Past",
+      "title": "Verb Tenses · Past Tenses",
+      "sections": [
+        {
+          "heading": "Past Simple",
+          "items": [
+            {
+              "type": "text",
+              "title": "Uses & Rules",
+              "content": "Used for completed actions at a specific time in the past, sequences of past events, and past habits or states. Regular verbs add -ed; irregular verbs use their specific V2 form."
+            },
+            {
+              "type": "text",
+              "title": "Structure & Examples",
+              "content": "Affirmative: Subject + V2 -> They arrived yesterday.\nNegative: Subject + did + not + V1 -> She didn't go to the party.\nQuestion: Did + Subject + V1? -> Did you see that movie?\nTime expressions: yesterday, last night/week/year, two days ago, in 2010, when."
+            }
+          ]
+        },
+        {
+          "heading": "Past Continuous",
+          "items": [
+            {
+              "type": "text",
+              "title": "Uses & Rules",
+              "content": "Used for actions in progress at a specific moment in the past, background scenes in narratives, an ongoing action interrupted by a Past Simple action, and two parallel past actions."
+            },
+            {
+              "type": "text",
+              "title": "Structure & Examples",
+              "content": "Affirmative: Subject + was/were + V-ing -> I was reading when the phone rang.\nNegative: Subject + was/were + not + V-ing -> They weren't listening.\nQuestion: Was/Were + Subject + V-ing? -> What were you doing at 8 PM?\nTime expressions: while, when, as, at that moment, all day yesterday."
+            }
+          ]
+        },
+        {
+          "heading": "Past Perfect Simple",
+          "items": [
+            {
+              "type": "text",
+              "title": "Uses & Rules",
+              "content": "Used to describe an action that happened before another past action or before a specific time in the past ('the past before the past')."
+            },
+            {
+              "type": "text",
+              "title": "Structure & Examples",
+              "content": "Affirmative: Subject + had + V3 -> When we arrived, the train had already left.\nNegative: Subject + had + not + V3 -> She hadn't studied before the exam.\nQuestion: Had + Subject + V3? -> Had you met him before that day?\nTime expressions: before, after, already, just, never, by the time, until."
+            }
+          ]
+        },
+        {
+          "heading": "Past Perfect Continuous",
+          "items": [
+            {
+              "type": "text",
+              "title": "Uses & Rules",
+              "content": "Used to emphasize the duration of an ongoing action up to a specific point in the past, or to show the cause of a past situation."
+            },
+            {
+              "type": "text",
+              "title": "Structure & Examples",
+              "content": "Affirmative: Subject + had + been + V-ing -> He was tired because he had been running.\nNegative: Subject + had + not + been + V-ing -> They hadn't been waiting long.\nQuestion: Had + Subject + been + V-ing? -> Had she been working there for years before she quit?\nTime expressions: for, since, before, all day, by the time."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "future-tenses",
+      "shortTitle": "Future",
+      "title": "Verb Tenses · Future Forms",
+      "sections": [
+        {
+          "heading": "Future Simple (Will)",
+          "items": [
+            {
+              "type": "text",
+              "title": "Uses & Rules",
+              "content": "Used for spontaneous decisions made at the moment of speaking, predictions based on opinion/belief, promises, offers, requests, and future facts."
+            },
+            {
+              "type": "text",
+              "title": "Structure & Examples",
+              "content": "Affirmative: Subject + will + V1 -> I will help you with those bags.\nNegative: Subject + will + not (won't) + V1 -> It won't rain tomorrow.\nQuestion: Will + Subject + V1? -> Will you call me later?\nTime expressions: tomorrow, next week/year, soon, in the future, I think, probably."
+            }
+          ]
+        },
+        {
+          "heading": "Future (Be Going To)",
+          "items": [
+            {
+              "type": "text",
+              "title": "Uses & Rules",
+              "content": "Used for prior plans and intentions decided before the moment of speaking, and predictions based on clear present evidence."
+            },
+            {
+              "type": "text",
+              "title": "Structure & Examples",
+              "content": "Affirmative: Subject + am/is/are + going to + V1 -> Look at those clouds! It is going to rain.\nNegative: Subject + am/is/are + not + going to + V1 -> We aren't going to buy a new car.\nQuestion: Am/Is/Are + Subject + going to + V1? -> Are you going to travel this summer?\nTime expressions: tonight, tomorrow, next month, this weekend, soon."
+            }
+          ]
+        },
+        {
+          "heading": "Future Continuous",
+          "items": [
+            {
+              "type": "text",
+              "title": "Uses & Rules",
+              "content": "Used for actions that will be in progress at a specific time in the future, and polite inquiries about someone's plans."
+            },
+            {
+              "type": "text",
+              "title": "Structure & Examples",
+              "content": "Affirmative: Subject + will + be + V-ing -> This time tomorrow, I will be flying to Madrid.\nNegative: Subject + will + not + be + V-ing -> He won't be working at midnight.\nQuestion: Will + Subject + be + V-ing? -> Will you be using the computer tonight?\nTime expressions: this time tomorrow, at 5 PM next Friday, in two weeks' time."
+            }
+          ]
+        },
+        {
+          "heading": "Future Perfect",
+          "items": [
+            {
+              "type": "text",
+              "title": "Uses & Rules",
+              "content": "Used for actions that will be completed before a specific deadline or point in the future."
+            },
+            {
+              "type": "text",
+              "title": "Structure & Examples",
+              "content": "Affirmative: Subject + will + have + V3 -> By next year, she will have graduated.\nNegative: Subject + will + not + have + V3 -> They won't have finished the project by Friday.\nQuestion: Will + Subject + have + V3? -> Will you have arrived by 6 PM?\nTime expressions: by tomorrow, by next week, by the time, within two years."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "past-habits-and-conditionals",
+      "shortTitle": "Used to & Conditionals",
+      "title": "Verb Tenses · Past Habits & Conditional Structures",
+      "sections": [
+        {
+          "heading": "Used to (Past Habits & States)",
+          "items": [
+            {
+              "type": "text",
+              "title": "Uses & Rules",
+              "content": "Used for repeated actions, habits, or states that were true in the past but are no longer true in the present."
+            },
+            {
+              "type": "text",
+              "title": "Structure & Examples",
+              "content": "Affirmative: Subject + used to + V1 -> I used to play the piano when I was a child.\nNegative: Subject + didn't + use to + V1 -> She didn't use to like coffee.\nQuestion: Did + Subject + use to + V1? -> Did you use to live here?"
+            }
+          ]
+        },
+        {
+          "heading": "Conditionals Overview (Zero, First, Second, Third)",
+          "items": [
+            {
+              "type": "text",
+              "title": "Zero & First Conditionals",
+              "content": "Zero Conditional (General truths): If + Present Simple, Present Simple -> If you heat ice, it melts.\nFirst Conditional (Real/possible future): If + Present Simple, will + V1 -> If it rains, we will stay home."
+            },
+            {
+              "type": "text",
+              "title": "Second & Third Conditionals",
+              "content": "Second Conditional (Unreal/hypothetical present or future): If + Past Simple, would + V1 -> If I won the lottery, I would travel the world.\nThird Conditional (Unreal past regrets/hypotheticals): If + Past Perfect, would have + V3 -> If she had studied, she would have passed."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
