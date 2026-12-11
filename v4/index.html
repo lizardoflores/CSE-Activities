@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173d36">
+  <meta name="description" content="English learning resources from Colegio Sebastián Elcano, San Bernardo.">
+  <title>English Hub · Colegio Sebastián Elcano</title>
+  <link rel="icon" href="./logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand-lockup" href="#home">
+        <img src="./logo.png" alt="Colegio Sebastián Elcano">
+        <span><strong>English<span>Hub</span></strong><small>COLEGIO SEBASTIÁN ELCANO</small></span>
+        <button class="icon-button mobile-close" id="closeNav" aria-label="Close navigation"><i data-lucide="x"></i></button>
+      </a>
+      <div class="sidebar-scroll">
+        <div class="nav-caption">WORKSPACE</div>
+        <a class="side-link" href="#home" data-nav="home"><i data-lucide="layout-dashboard"></i><span>Overview</span></a>
+        <div class="nav-caption nav-caption-spaced">LEARNING LIBRARY <span id="courseCount">—</span></div>
+        <nav class="side-course-list" id="courseNav" aria-label="Learning library"></nav>
+        <div class="sidebar-note"><div class="note-icon"><i data-lucide="sparkles"></i></div><strong>Keep learning</strong><p>Small steps every day make a big difference.</p></div>
+      </div>
+      <div class="sidebar-bottom"><div class="avatar">ED</div><div><strong>English Department</strong><small>San Bernardo · Chile</small></div><span class="status-dot"></span></div>
+    </aside>
+    <button class="mobile-scrim" id="scrim" aria-label="Close navigation"></button>
+    <div class="main-column">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="icon-button mobile-menu" id="openNav" aria-label="Open navigation"><i data-lucide="menu"></i></button>
+          <div class="breadcrumbs"><span>English Hub</span><i data-lucide="chevron-right"></i><strong id="breadcrumbCurrent">Overview</strong></div>
+        </div>
+        <div class="topbar-actions">
+          <button class="search-trigger" id="openSearch"><i data-lucide="search"></i><span>Search resources...</span><kbd>Ctrl K</kbd></button>
+          <button class="icon-button saved-trigger" id="savedToggle" aria-label="Show saved resources" title="Saved resources"><i data-lucide="bookmark"></i><b id="savedCount" hidden>0</b></button>
+        </div>
+      </header>
+      <main class="page-content" id="main" tabindex="-1"></main>
+      <footer class="site-footer"><span>© <span id="year"></span> Colegio Sebastián Elcano</span><span>ENGLISH DEPARTMENT <i></i> SAN BERNARDO, CHILE</span></footer>
+    </div>
+  </div>
+
+  <div class="dialog-overlay" id="searchOverlay" hidden aria-hidden="true"></div>
+  <section class="search-dialog" id="searchDialog" role="dialog" aria-modal="true" aria-labelledby="searchTitle" hidden>
+    <div class="dialog-head"><div><span class="section-kicker">RESOURCE FINDER</span><h2 id="searchTitle">Search the library</h2></div><button class="icon-button" id="closeSearch" aria-label="Close search"><i data-lucide="x"></i></button></div>
+    <label class="dialog-search"><i data-lucide="search"></i><input id="searchInput" type="search" placeholder="Try “present perfect” or “listening”..." autocomplete="off"><kbd>ESC</kbd></label>
+    <div class="search-results" id="searchResults"><div class="search-hint"><i data-lucide="sparkles"></i> Search across courses, topics and activities.</div></div>
+    <div class="dialog-foot"><span>Search by title, topic or course</span><span>ENTER to open a resource</span></div>
+  </section>
+</body>
+</html>
