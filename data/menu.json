@@ -18,16 +18,7 @@
     ]
   },
   "menu": [
-    {
-      "slug": "7th",
-      "label": "7th grade",
-      "title": "7th grade",
-      "levelGroup": "Elementary School",
-      "cefr": "A1 / A2",
-      "file": "data/7th.json",
-      "highlighted": false
-    },
-    {
+     {
       "slug": "8th",
       "label": "8th grade",
       "title": "8th grade",
