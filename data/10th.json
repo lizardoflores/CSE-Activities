@@ -6,330 +6,458 @@
   "cefr": "A2 / B1",
   "units": [
     {
-      "slug": "unit-0",
-      "shortTitle": "Unit 0",
-      "title": "10th grade · Unit 0",
+      "slug": "unit-5",
+      "shortTitle": "Unit 5",
+      "title": "10th grade · Unit 5: Time for school",
       "sections": [
         {
-          "heading": "Content",
+          "heading": "Future tenses",
+          "referenceImage": "https://test-english.com/wp-content/uploads/future_forms_will_be_going_to_present_continuous_present_simple.png",
           "items": [
-            {
-              "type": "exercise",
-              "title": "Past continuous past simple",
-              "url": "https://test-english.com/grammar-points/a2/past-continuous-past-simple/"
-            }
-          ]
-        },
-        {
-          "heading": "Simple past - Negatives",
-          "items": [
-            {
-              "type": "exercise",
-              "title": "Negative: regular and irregular",
-              "url": "https://agendaweb.org/exercises/verbs/past-simple/negative-regular-irregular"
-            },
-            {
-              "type": "exercise",
-              "title": "Negative forms - irregular verbs",
-              "url": "https://agendaweb.org/exercises/verbs/past-simple/negative-irregular-forms"
-            },
-            {
-              "type": "exercise",
-              "title": "Past simple - negative forms",
-              "url": "https://agendaweb.org/exercises/verbs/past-simple/negative-forms"
-            },
-            {
-              "type": "exercise",
-              "title": "Past simple: negative - write",
-              "url": "https://agendaweb.org/exercises/verbs/past-simple/negative-write-1"
-            },
-            {
-              "type": "exercise",
-              "title": "Affirmative / negative 1 - write",
-              "url": "https://agendaweb.org/exercises/verbs/past-simple/irregular-negative-write"
-            },
-            {
-              "type": "exercise",
-              "title": "Affirmative / negative 2 - write",
-              "url": "https://agendaweb.org/exercises/verbs/past-simple/irregular-negative-write-2"
-            },
-            {
-              "type": "exercise",
-              "title": "Negation of sentences",
-              "url": "https://www.englisch-hilfen.de/en/exercises/tenses/simple_past_negation_sentences.htm"
-            },
-            {
-              "type": "exercise",
-              "title": "Negation of sentences 2",
-              "url": "https://www.englisch-hilfen.de/en/exercises/tenses/simple_past_negation_sentences2.htm"
-            },
             {
               "type": "summary",
-              "title": "Negative - past simple tense",
-              "url": "http://www.adelescorner.org/grammar/past_tense/past_tense_negative.html"
+              "title": "Future forms: will, be going to, present continuous - Explanation",
+              "url": "https://test-english.com/grammar-points/a2/future-forms-will-be-going-to-present-continuous/"
             },
             {
               "type": "exercise",
-              "title": "Negations of English sentences",
-              "url": "https://www.englisch-hilfen.de/en/exercises/tenses/simple_past_negation_sentences3.htm"
+              "title": "Future forms - will, be going to, present continuous - Exercise 1",
+              "url": "https://test-english.com/grammar-points/a2/future-forms-will-be-going-to-present-continuous/2/"
             },
             {
               "type": "exercise",
-              "title": "Past simple - negative form",
-              "url": "https://www.perfect-english-grammar.com/past-simple-exercise-4.html"
+              "title": "Future forms - will, be going to, present continuous - Exercise 2",
+              "url": "https://test-english.com/grammar-points/a2/future-forms-will-be-going-to-present-continuous/3/"
+            },
+            {
+              "type": "exercise",
+              "title": "Future tenses: will vs going to - Exercise 1",
+              "url": "https://agendaweb.org/exercises/verbs/future/will-going-to-1"
+            },
+            {
+              "type": "exercise",
+              "title": "Future tenses: will vs going to - Exercise 2",
+              "url": "https://agendaweb.org/exercises/verbs/future/will-going-to-2"
+            },
+            {
+              "type": "exercise",
+              "title": "Will or going to - exercise 3",
+              "url": "https://agendaweb.org/exercises/verbs/future/will-going-to-3"
+            },
+            {
+              "type": "exercise",
+              "title": "Future plans and predictions: will / going to",
+              "url": "https://agendaweb.org/exercises/verbs/future/will-going-to-multiple"
+            },
+            {
+              "type": "exercise",
+              "title": "Future forms: present continuous for future arrangements",
+              "url": "https://agendaweb.org/exercises/verbs/future/present-continuous-future"
+            },
+            {
+              "type": "exercise",
+              "title": "Future simple vs be going to",
+              "url": "https://www.perfect-english-grammar.com/will-or-be-going-to-exercise-1.html"
+            },
+            {
+              "type": "exercise",
+              "title": "Future forms: will, going to, present continuous",
+              "url": "https://www.perfect-english-grammar.com/future-forms-exercise-1.html"
+            },
+            {
+              "type": "exercise",
+              "title": "Will, be going to or present continuous?",
+              "url": "https://www.perfect-english-grammar.com/future-forms-exercise-2.html"
+            },
+            {
+              "type": "exercise",
+              "title": "Simple Future: will - positive and negative sentences",
+              "url": "https://www.englisch-hilfen.de/en/exercises/tenses/future_will_statements.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Future with 'going to' - positive sentences",
+              "url": "https://www.englisch-hilfen.de/en/exercises/tenses/going_to_future_statements.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Future with 'going to' - questions",
+              "url": "https://www.englisch-hilfen.de/en/exercises/tenses/going_to_future_questions.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Will vs going to - mixed sentences",
+              "url": "https://www.englisch-hilfen.de/en/exercises/tenses/future_will_going_to.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Future tenses comparison: will / going to / present continuous",
+              "url": "https://www.englisch-hilfen.de/en/exercises/tenses/future_mix.htm"
             },
             {
               "type": "game",
-              "title": "Regular and irregular verbs",
-              "url": "https://www.liveworksheets.com/worksheets/en/English_as_a_Second_Language_(ESL)/Grammar/Past_Simple_negative_lx1373935sd"
+              "title": "Future tenses game - predictions and plans",
+              "url": "https://www.gamestolearnenglish.com/future-tenses/"
             },
             {
               "type": "exercise",
-              "title": "Past simple negative 1",
-              "url": "https://www.montsemorales.com/gramatica/PastSimplNeg2-Sw2-5.htm"
+              "title": "Future simple (will) - questions",
+              "url": "https://www.perfect-english-grammar.com/simple-future-exercise-2.html"
             },
             {
               "type": "exercise",
-              "title": "Past simple negative 2",
-              "url": "https://www.montsemorales.com/gramatica/PastSimpleneg2.htm"
+              "title": "Future plans: going to - exercises",
+              "url": "https://test-english.com/grammar-points/a2/future-plans-going-to/"
             },
             {
               "type": "exercise",
-              "title": "Past simple negative 3",
-              "url": "https://www.montsemorales.com/gramatica/PastSimplNeg3.htm"
+              "title": "Predictions: will vs be going to",
+              "url": "https://test-english.com/grammar-points/a2/predictions-will-be-going-to/"
+            },
+            {
+              "type": "exercise",
+              "title": "Future time clauses (when, as soon as, before, after)",
+              "url": "https://test-english.com/grammar-points/b1/future-time-clauses/"
+            },
+            {
+              "type": "exercise",
+              "title": "Future forms: will, going to, present continuous, present simple",
+              "url": "https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/future-forms"
             }
           ]
         },
         {
-          "heading": "Simple Present vs Present Continuous",
+          "heading": "Zero and first conditionals",
+          "referenceImage": "https://test-english.com/wp-content/uploads/zero_conditional_first_conditional.png",
           "items": [
             {
-              "type": "exercise",
-              "title": "ESL Blues Questions Present Tense Verbs: DO I, AM I DOING, AM I?",
-              "url": "https://eslbluesapps.com/m/mc/dodoingm.html"
-            },
-            {
-              "type": "exercise",
-              "title": "ESL Blues Quiz I AM DOING and I DO",
-              "url": "https://eslbluesapps.com/m/mc/pcvspsqkm.html"
-            },
-            {
-              "type": "exercise",
-              "title": "ESL Blues Quiz I PLAY Vs. I AM PLAYING",
-              "url": "https://eslbluesapps.com/m/mc/tamtamm.html"
-            },
-            {
-              "type": "exercise",
-              "title": "English Exercises: Present Simple or Present Continuous?",
-              "url": "https://www.englishexercises.org/makeagame/viewgame.asp?id=1098"
-            },
-            {
-              "type": "link",
-              "title": "Present Simple and Present Continuous",
-              "url": "http://www.xtec.cat/~eromo2/englishgate/elementary/presents1.htm"
-            },
-            {
               "type": "summary",
-              "title": "Present simple or continuous : Quiz 1",
-              "url": "https://www.internationalschooltutors.de/English/activities/grammar/multi1/1.html"
-            },
-            {
-              "type": "summary",
-              "title": "Present simple or continuous : Quiz 2",
-              "url": "https://www.internationalschooltutors.de/English/activities/grammar/multi1/2.html"
+              "title": "Zero and first conditional - Grammar rules and use",
+              "url": "https://test-english.com/grammar-points/a2/zero-conditional-first-conditional/"
             },
             {
               "type": "exercise",
-              "title": "PRESENT SIMPLE OR PRESENT CONTINUOUS?",
-              "url": "https://www.montsemorales.com/gramatica/PresSimpCont2.htm"
+              "title": "Zero and first conditional - Exercise 1",
+              "url": "https://test-english.com/grammar-points/a2/zero-conditional-first-conditional/2/"
+            },
+            {
+              "type": "exercise",
+              "title": "Zero and first conditional - Exercise 2",
+              "url": "https://test-english.com/grammar-points/a2/zero-conditional-first-conditional/3/"
+            },
+            {
+              "type": "exercise",
+              "title": "Zero conditional exercises: scientific facts and general truths",
+              "url": "https://agendaweb.org/exercises/verbs/conditional/zero-conditional-1"
+            },
+            {
+              "type": "exercise",
+              "title": "Zero conditional - write the sentences",
+              "url": "https://agendaweb.org/exercises/verbs/conditional/zero-conditional-write"
+            },
+            {
+              "type": "exercise",
+              "title": "First conditional exercises - match and write",
+              "url": "https://agendaweb.org/exercises/verbs/conditional/first-conditional-1"
+            },
+            {
+              "type": "exercise",
+              "title": "First conditional exercises - positive and negative",
+              "url": "https://agendaweb.org/exercises/verbs/conditional/first-conditional-2"
+            },
+            {
+              "type": "exercise",
+              "title": "First conditional: if vs unless",
+              "url": "https://agendaweb.org/exercises/verbs/conditional/first-conditional-unless"
+            },
+            {
+              "type": "exercise",
+              "title": "First conditional - write the verbs in brackets",
+              "url": "https://agendaweb.org/exercises/verbs/conditional/first-conditional-sentences"
+            },
+            {
+              "type": "exercise",
+              "title": "Conditionals: Zero and First conditional quiz",
+              "url": "https://agendaweb.org/exercises/verbs/conditional/zero-first-conditional"
+            },
+            {
+              "type": "exercise",
+              "title": "Zero Conditional - form and sentences",
+              "url": "https://www.perfect-english-grammar.com/zero-conditional-exercise.html"
+            },
+            {
+              "type": "exercise",
+              "title": "First Conditional - Form and Use Exercise 1",
+              "url": "https://www.perfect-english-grammar.com/first-conditional-exercise.html"
+            },
+            {
+              "type": "exercise",
+              "title": "First Conditional - Form and Use Exercise 2",
+              "url": "https://www.perfect-english-grammar.com/first-conditional-exercise-2.html"
+            },
+            {
+              "type": "exercise",
+              "title": "Conditionals: Zero conditional clauses",
+              "url": "https://www.englisch-hilfen.de/en/exercises/if_clauses/zero_conditional.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Conditional sentences type 1 - Exercise 1",
+              "url": "https://www.englisch-hilfen.de/en/exercises/if_clauses/type_1_statements.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Conditional sentences type 1 - Exercise 2",
+              "url": "https://www.englisch-hilfen.de/en/exercises/if_clauses/type_1_negation.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Conditional sentences type 1 - complete the sentences",
+              "url": "https://www.englisch-hilfen.de/en/exercises/if_clauses/type_1_mix.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Conditional sentences type 1 - multiple choice",
+              "url": "https://www.englisch-hilfen.de/en/exercises/if_clauses/type_1_multiple_choice.htm"
+            },
+            {
+              "type": "game",
+              "title": "Conditionals type 0 and 1 interactive game",
+              "url": "https://www.gamestolearnenglish.com/conditionals/"
+            },
+            {
+              "type": "exercise",
+              "title": "First conditional with modal verbs and imperatives",
+              "url": "https://test-english.com/grammar-points/b1/first-conditional-future-time-clauses/"
+            },
+            {
+              "type": "exercise",
+              "title": "Zero and First Conditional review test",
+              "url": "https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/conditionals-zero-first"
             }
           ]
         }
       ]
     },
     {
-      "slug": "unit-5",
-      "shortTitle": "Unit 5",
-      "title": "10th grade · Unit 5",
-      "sections": []
-    },
-    {
       "slug": "unit-6",
       "shortTitle": "Unit 6",
-      "title": "10th grade · Unit 6",
+      "title": "10th grade · Unit 6: Living your own life",
       "sections": [
         {
-          "heading": "Participles",
-          "items": [
-            {
-              "type": "exercise",
-              "title": "Past participle",
-              "url": "https://agendaweb.org/verbs/past-participle.html"
-            }
-          ]
-        },
-        {
           "heading": "Present perfect",
+          "referenceImage": "https://test-english.com/wp-content/uploads/present_perfect_form.png",
           "items": [
             {
+              "type": "summary",
+              "title": "Present perfect simple – Form and use (Explanation)",
+              "url": "https://test-english.com/grammar-points/a2/present-perfect/"
+            },
+            {
               "type": "exercise",
-              "title": "Present perfect simple- exercises",
-              "url": "https://agendaweb.org/exercises/verbs/present-perfect/exercise-1.htm"
+              "title": "Present perfect simple – Form and use - Exercise 1",
+              "url": "https://test-english.com/grammar-points/a2/present-perfect/2/"
+            },
+            {
+              "type": "exercise",
+              "title": "Present perfect simple – Form and use - Exercise 2",
+              "url": "https://test-english.com/grammar-points/a2/present-perfect/3/"
             },
             {
               "type": "exercise",
               "title": "Present perfect simple - exercises",
+              "url": "https://agendaweb.org/exercises/verbs/present-perfect/exercise-1.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Present perfect simple - affirmative sentences",
               "url": "https://agendaweb.org/exercises/verbs/present-perfect-simple.htm"
             },
             {
               "type": "exercise",
-              "title": "Present perfect - exercises - esl",
-              "url": "https://agendaweb.org/exercises/verbs/present-perfect-2.htm"
-            },
-            {
-              "type": "exercise",
-              "title": "Present perfect exercises 2- esl",
-              "url": "https://agendaweb.org/exercises/verbs/present-perfect-multiple.htm"
-            },
-            {
-              "type": "exercise",
-              "title": "Present perfect exercises - write",
+              "title": "Present perfect - write sentences",
               "url": "https://agendaweb.org/exercises/verbs/present-perfect-sentences.htm"
             },
             {
               "type": "exercise",
-              "title": "Present perfect exercises: negative - questions",
-              "url": "https://agendaweb.org/exercises/verbs/present-perfect-mixed.htm"
-            },
-            {
-              "type": "exercise",
-              "title": "Present perfect exercises: questions",
-              "url": "https://agendaweb.org/exercises/verbs/present-perfect-questions.htm"
-            },
-            {
-              "type": "exercise",
-              "title": "Questions in the Present Perfect",
-              "url": "https://www.englisch-hilfen.de/en/exercises/questions/present_perfect.htm"
-            },
-            {
-              "type": "exercise",
-              "title": "Present perfect – form and use - Test-English",
-              "url": "https://test-english.com/grammar-points/a2/present-perfect/"
-            },
-            {
-              "type": "game",
-              "title": "Perfect Tense",
-              "url": "https://www.gamestolearnenglish.com/perfect-tense-game/"
-            },
-            {
-              "type": "exercise",
-              "title": "THE PRESENT PERFECT (3)",
-              "url": "https://www.montsemorales.com/gramatica/PresPerf3pdc.htm"
-            },
-            {
-              "type": "exercise",
-              "title": "THE PRESENT PERFECT (4)",
-              "url": "https://www.montsemorales.com/gramatica/PresPerf4E4u-8.htm"
-            },
-            {
-              "type": "exercise",
-              "title": "2040 Present Perfect Exercises [101 Online Tests] - Grammarism",
-              "url": "https://www.grammarism.com/present-perfect-exercises/"
-            },
-            {
-              "type": "summary",
-              "title": "Present perfect : Quiz 1",
-              "url": "https://www.internationalschooltutors.de/English/activities/grammar/poly/224.html"
-            },
-            {
-              "type": "exercise",
-              "title": "Present Perfect - Negations, English Grammar Exercise Online",
+              "title": "Present perfect - negative forms",
               "url": "https://www.englisch-hilfen.de/en/exercises/tenses/present_perfect_negation2.htm"
             },
             {
               "type": "exercise",
-              "title": "Present Perfect Exercise 3",
-              "url": "https://www.perfect-english-grammar.com/present-perfect-exercise-3.html"
+              "title": "Present perfect - questions and short answers",
+              "url": "https://www.englisch-hilfen.de/en/exercises/questions/present_perfect.htm"
             },
             {
               "type": "exercise",
-              "title": "Questions and Sentences in Simple Present Perfect - Grammar Exercise Online",
-              "url": "https://www.englisch-hilfen.de/en/exercises/tenses/present_perfect_mix2.htm"
+              "title": "Present perfect exercise 1",
+              "url": "https://www.perfect-english-grammar.com/present-perfect-exercise-1.html"
             },
             {
               "type": "exercise",
-              "title": "Sentences and Questions in Present Perfect",
-              "url": "https://www.englisch-hilfen.de/en/exercises/tenses/present_perfect_mix.htm"
-            },
-            {
-              "type": "exercise",
-              "title": "Present Perfect Exercise 2",
+              "title": "Present perfect exercise 2 (irregular verbs)",
               "url": "https://www.perfect-english-grammar.com/present-perfect-exercise-2.html"
             },
             {
               "type": "exercise",
-              "title": "Present Perfect Exercise 4",
+              "title": "Present perfect exercise 3 (questions)",
+              "url": "https://www.perfect-english-grammar.com/present-perfect-exercise-3.html"
+            },
+            {
+              "type": "exercise",
+              "title": "Present perfect exercise 4 (negatives)",
               "url": "https://www.perfect-english-grammar.com/present-perfect-exercise-4.html"
+            },
+            {
+              "type": "exercise",
+              "title": "Present perfect with just, already, yet - grammar exercise",
+              "url": "https://test-english.com/grammar-points/a2/present-perfect-just-already-yet/"
+            },
+            {
+              "type": "exercise",
+              "title": "Present perfect with just, already, yet - Exercise 1",
+              "url": "https://test-english.com/grammar-points/a2/present-perfect-just-already-yet/2/"
+            },
+            {
+              "type": "exercise",
+              "title": "Present perfect with ever, never, before - grammar exercise",
+              "url": "https://agendaweb.org/exercises/verbs/present-perfect/ever-never-1"
+            },
+            {
+              "type": "exercise",
+              "title": "Present perfect with for and since",
+              "url": "https://test-english.com/grammar-points/a2/present-perfect-for-since/"
+            },
+            {
+              "type": "exercise",
+              "title": "For or since - exercises",
+              "url": "https://agendaweb.org/exercises/verbs/present-perfect/for-since-1"
+            },
+            {
+              "type": "exercise",
+              "title": "Been or gone - present perfect distinction",
+              "url": "https://agendaweb.org/exercises/verbs/present-perfect/been-gone"
+            },
+            {
+              "type": "game",
+              "title": "Present perfect tense interactive game",
+              "url": "https://www.gamestolearnenglish.com/perfect-tense-game/"
+            },
+            {
+              "type": "exercise",
+              "title": "Present perfect - mixed affirmative, negative and questions",
+              "url": "https://www.englisch-hilfen.de/en/exercises/tenses/present_perfect_mix.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Present perfect review and online test",
+              "url": "https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/present-perfect-simple"
             }
           ]
         },
         {
-          "heading": "Simple past vs Present perfect",
+          "heading": "Present perfect vs past simple",
+          "referenceImage": "https://test-english.com/wp-content/uploads/present_perfect_vs_past_simple.png",
           "items": [
             {
-              "type": "exercise",
-              "title": "Time expressions",
-              "url": "https://agendaweb.org/exercises/verbs/present-perfect-past-simple/time-expressions.htm"
-            },
-            {
-              "type": "exercise",
-              "title": "Exercise 1",
-              "url": "https://agendaweb.org/exercises/verbs/present-perfect-past-simple/exercise-1.htm"
-            },
-            {
-              "type": "exercise",
-              "title": "Exercise 2",
-              "url": "https://agendaweb.org/exercises/verbs/present-perfect-past-simple/exercise-2.htm"
-            },
-            {
-              "type": "exercise",
-              "title": "Quiz 1",
-              "url": "https://agendaweb.org/exercises/verbs/present-perfect-past-simple/quiz-1.html"
-            },
-            {
-              "type": "exercise",
-              "title": "Quiz 2",
-              "url": "https://agendaweb.org/exercises/verbs/present-perfect-past-simple/quiz-2.html"
-            },
-            {
-              "type": "exercise",
-              "title": "Write",
-              "url": "https://agendaweb.org/exercises/verbs/present-perfect-past-simple/write.htm"
-            },
-            {
-              "type": "exercise",
-              "title": "Test 1",
-              "url": "https://agendaweb.org/exercises/verbs/present-perfect-past-simple/test-1.htm"
-            },
-            {
-              "type": "exercise",
-              "title": "Test 2",
-              "url": "https://agendaweb.org/exercises/verbs/present-perfect-past-simple/test-2.htm"
-            },
-            {
-              "type": "exercise",
-              "title": "Test 3",
-              "url": "https://agendaweb.org/exercises/verbs/present-perfect-past-simple/test-3.htm"
-            },
-            {
-              "type": "exercise",
-              "title": "Past simple present perfect",
+              "type": "summary",
+              "title": "Past simple vs Present perfect - Grammar explanation",
               "url": "https://test-english.com/grammar-points/b1/past-simple-present-perfect/"
             },
             {
               "type": "exercise",
-              "title": "Past simple present perfect 4",
+              "title": "Past simple vs Present perfect - Exercise 1",
+              "url": "https://test-english.com/grammar-points/b1/past-simple-present-perfect/2/"
+            },
+            {
+              "type": "exercise",
+              "title": "Past simple vs Present perfect - Exercise 2",
+              "url": "https://test-english.com/grammar-points/b1/past-simple-present-perfect/3/"
+            },
+            {
+              "type": "exercise",
+              "title": "Past simple vs Present perfect - Exercise 3",
+              "url": "https://test-english.com/grammar-points/b1/past-simple-present-perfect/4/"
+            },
+            {
+              "type": "exercise",
+              "title": "Past simple or Present perfect - Exercise 1",
+              "url": "https://agendaweb.org/exercises/verbs/present-perfect-past-simple/exercise-1.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Past simple or Present perfect - Exercise 2",
+              "url": "https://agendaweb.org/exercises/verbs/present-perfect-past-simple/exercise-2.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Time expressions: Past simple vs Present perfect",
+              "url": "https://agendaweb.org/exercises/verbs/present-perfect-past-simple/time-expressions.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Past simple and Present perfect - quiz 1",
+              "url": "https://agendaweb.org/exercises/verbs/present-perfect-past-simple/quiz-1.html"
+            },
+            {
+              "type": "exercise",
+              "title": "Past simple and Present perfect - quiz 2",
+              "url": "https://agendaweb.org/exercises/verbs/present-perfect-past-simple/quiz-2.html"
+            },
+            {
+              "type": "exercise",
+              "title": "Past simple vs Present perfect 1",
+              "url": "https://www.perfect-english-grammar.com/past-simple-present-perfect-1.html"
+            },
+            {
+              "type": "exercise",
+              "title": "Past simple vs Present perfect 2",
+              "url": "https://www.perfect-english-grammar.com/past-simple-present-perfect-2.html"
+            },
+            {
+              "type": "exercise",
+              "title": "Past simple vs Present perfect 3",
+              "url": "https://www.perfect-english-grammar.com/past-simple-present-perfect-3.html"
+            },
+            {
+              "type": "exercise",
+              "title": "Past simple vs Present perfect 4",
               "url": "https://www.perfect-english-grammar.com/past-simple-present-perfect-4.html"
+            },
+            {
+              "type": "exercise",
+              "title": "Simple Past vs Present Perfect - Exercise 1",
+              "url": "https://www.englisch-hilfen.de/en/exercises/tenses/simple_past_present_perfect.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Simple Past vs Present Perfect - Exercise 2",
+              "url": "https://www.englisch-hilfen.de/en/exercises/tenses/simple_past_present_perfect2.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Simple Past vs Present Perfect - text completion",
+              "url": "https://www.englisch-hilfen.de/en/exercises/tenses/simple_past_present_perfect_text.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Simple Past or Present Perfect - quiz test",
+              "url": "https://www.englisch-hilfen.de/en/exercises/tenses/simple_past_present_perfect_test.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Past simple vs Present perfect - contrast practice",
+              "url": "https://agendaweb.org/exercises/verbs/present-perfect-past-simple/write.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Past simple and Present perfect - online test",
+              "url": "https://agendaweb.org/exercises/verbs/present-perfect-past-simple/test-1.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Past simple or Present perfect mixed review",
+              "url": "https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/past-simple-present-perfect"
             }
           ]
         }
@@ -338,70 +466,217 @@
     {
       "slug": "unit-7",
       "shortTitle": "Unit 7",
-      "title": "10th grade · Unit 7",
+      "title": "10th grade · Unit 7: Out of this world",
       "sections": [
         {
-          "heading": "Passive voice",
+          "heading": "Second conditional",
+          "referenceImage": "https://test-english.com/wp-content/uploads/second_conditional.png",
           "items": [
             {
+              "type": "summary",
+              "title": "Second conditional - Grammar explanation and use",
+              "url": "https://test-english.com/grammar-points/b1/first-and-second-conditionals/"
+            },
+            {
               "type": "exercise",
-              "title": "Active or passive - exercise 1",
+              "title": "First vs Second conditional - Exercise 1",
+              "url": "https://test-english.com/grammar-points/b1/first-and-second-conditionals/2/"
+            },
+            {
+              "type": "exercise",
+              "title": "Second conditional - Exercise 2",
+              "url": "https://test-english.com/grammar-points/b1/first-and-second-conditionals/3/"
+            },
+            {
+              "type": "exercise",
+              "title": "Second conditional - form and clauses",
+              "url": "https://agendaweb.org/exercises/verbs/conditional/second-conditional-1"
+            },
+            {
+              "type": "exercise",
+              "title": "Second conditional - sentence completion",
+              "url": "https://agendaweb.org/exercises/verbs/conditional/second-conditional-2"
+            },
+            {
+              "type": "exercise",
+              "title": "Second conditional - fill in the verbs",
+              "url": "https://agendaweb.org/exercises/verbs/conditional/second-conditional-sentences"
+            },
+            {
+              "type": "exercise",
+              "title": "Second conditional - write sentences with 'would'",
+              "url": "https://agendaweb.org/exercises/verbs/conditional/second-conditional-write"
+            },
+            {
+              "type": "exercise",
+              "title": "First vs Second conditional - comparison quiz",
+              "url": "https://agendaweb.org/exercises/verbs/conditional/first-second-conditional-1"
+            },
+            {
+              "type": "exercise",
+              "title": "First vs Second conditional - grammar practice",
+              "url": "https://agendaweb.org/exercises/verbs/conditional/first-second-conditional-2"
+            },
+            {
+              "type": "exercise",
+              "title": "Second Conditional - Exercise 1",
+              "url": "https://www.perfect-english-grammar.com/second-conditional-exercise.html"
+            },
+            {
+              "type": "exercise",
+              "title": "Second Conditional - Exercise 2",
+              "url": "https://www.perfect-english-grammar.com/second-conditional-exercise-2.html"
+            },
+            {
+              "type": "exercise",
+              "title": "Conditional sentences type 2 - positive statements",
+              "url": "https://www.englisch-hilfen.de/en/exercises/if_clauses/type_2_statements.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Conditional sentences type 2 - negative sentences",
+              "url": "https://www.englisch-hilfen.de/en/exercises/if_clauses/type_2_negation.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Conditional sentences type 2 - complete sentences",
+              "url": "https://www.englisch-hilfen.de/en/exercises/if_clauses/type_2_mix.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Conditional sentences type 2 - multiple choice",
+              "url": "https://www.englisch-hilfen.de/en/exercises/if_clauses/type_2_multiple_choice.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "If clauses type 1 vs type 2",
+              "url": "https://www.englisch-hilfen.de/en/exercises/if_clauses/type_1_type_2.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Conditional sentences type 2 - sentences and questions",
+              "url": "https://www.englisch-hilfen.de/en/exercises/if_clauses/type_2_mix2.htm"
+            },
+            {
+              "type": "game",
+              "title": "Conditional sentences game - second conditional",
+              "url": "https://www.gamestolearnenglish.com/conditionals/"
+            },
+            {
+              "type": "exercise",
+              "title": "Second conditional: hypothetical situations",
+              "url": "https://agendaweb.org/exercises/verbs/conditional/second-conditional-multiple"
+            },
+            {
+              "type": "exercise",
+              "title": "Conditionals: 1st vs 2nd conditional review",
+              "url": "https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/conditionals-first-second"
+            }
+          ]
+        },
+        {
+          "heading": "Passive voice",
+          "referenceImage": "https://test-english.com/wp-content/uploads/present_and_past_simple_passive.png",
+          "items": [
+            {
+              "type": "summary",
+              "title": "Present and past simple passive - Form and use",
+              "url": "https://test-english.com/grammar-points/b1/present-and-past-simple-passive/"
+            },
+            {
+              "type": "exercise",
+              "title": "Present and past simple passive - Exercise 1",
+              "url": "https://test-english.com/grammar-points/b1/present-and-past-simple-passive/2/"
+            },
+            {
+              "type": "exercise",
+              "title": "Present and past simple passive - Exercise 2",
+              "url": "https://test-english.com/grammar-points/b1/present-and-past-simple-passive/3/"
+            },
+            {
+              "type": "exercise",
+              "title": "Present and past simple passive - Exercise 3",
+              "url": "https://test-english.com/grammar-points/b1/present-and-past-simple-passive/4/"
+            },
+            {
+              "type": "exercise",
+              "title": "Active or passive voice - exercise 1",
               "url": "https://agendaweb.org/exercises/verbs/passive-voice/active-passive-1.htm"
             },
             {
               "type": "exercise",
-              "title": "Active and passive sentences",
+              "title": "Active and passive sentences - exercise 2",
               "url": "https://agendaweb.org/exercises/verbs/passive-voice/active-passive-2.htm"
             },
             {
               "type": "exercise",
-              "title": "Exercises on passive voice - present",
+              "title": "Passive voice: Present simple - write sentences",
               "url": "https://agendaweb.org/exercises/verbs/passive-write-1.htm"
             },
             {
               "type": "exercise",
-              "title": "From active to passive - 1",
+              "title": "Passive voice: Past simple - write sentences",
               "url": "https://agendaweb.org/exercises/verbs/passive-voice/passive-1.htm"
             },
             {
               "type": "exercise",
-              "title": "Passive voice - write",
+              "title": "Passive voice: Present and past - exercises",
               "url": "https://agendaweb.org/exercises/verbs/passive-voice/present-past-write.htm"
             },
             {
               "type": "exercise",
-              "title": "From active to passive",
+              "title": "Passive voice: from active to passive - exercise 1",
               "url": "https://agendaweb.org/exercises/verbs/passive-voice/passive-2.htm"
             },
             {
               "type": "exercise",
-              "title": "Passive voice - exercises",
+              "title": "Passive voice - basic exercise",
               "url": "https://agendaweb.org/exercises/verbs/passive-1.htm"
             },
             {
               "type": "exercise",
-              "title": "Exercises on passive voice - present and past",
-              "url": "https://agendaweb.org/exercises/verbs/passive-write-2.htm"
+              "title": "Passive sentences in present simple",
+              "url": "https://www.englisch-hilfen.de/en/exercises/active_passive/sentences_simple_present.htm"
             },
             {
               "type": "exercise",
-              "title": "Passive voice quiz | ELTbase",
-              "url": "https://www.eltbase.com/quiz/018_01.htm"
-            },
-            {
-              "type": "game",
-              "title": "Passive Voice, Past Passive, ESL Grammar Sentence Activity Fun Game Online",
-              "url": "https://www.eslgamesplus.com/passive-voice-past-passive-esl-grammar-sentence-activity-fun-game-online/"
+              "title": "Passive sentences in simple past",
+              "url": "https://www.englisch-hilfen.de/en/exercises/active_passive/sentences_simple_past.htm"
             },
             {
               "type": "exercise",
-              "title": "Passive Verbs Exercise 2",
+              "title": "Passive voice: present and past mixed sentences",
+              "url": "https://www.englisch-hilfen.de/en/exercises/active_passive/form.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Passive voice - rewrite sentences",
+              "url": "https://www.englisch-hilfen.de/en/exercises/active_passive/sentences.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Passive Verbs Exercise 1 (present simple)",
+              "url": "https://www.perfect-english-grammar.com/passive-exercise-1.html"
+            },
+            {
+              "type": "exercise",
+              "title": "Passive Verbs Exercise 2 (past simple)",
               "url": "https://www.perfect-english-grammar.com/passive-exercise-2.html"
             },
             {
               "type": "exercise",
-              "title": "BY WHOM?",
-              "url": "https://www.montsemorales.com/gramatica/Passivpast1.htm"
+              "title": "Passive voice - questions in present and past",
+              "url": "https://www.englisch-hilfen.de/en/exercises/active_passive/questions.htm"
+            },
+            {
+              "type": "game",
+              "title": "Passive Voice interactive practice game",
+              "url": "https://www.eslgamesplus.com/passive-voice-past-passive-esl-grammar-sentence-activity-fun-game-online/"
+            },
+            {
+              "type": "exercise",
+              "title": "Passive voice: present simple vs past simple contrast",
+              "url": "https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/passive-voice"
             }
           ]
         }
@@ -410,8 +685,221 @@
     {
       "slug": "unit-8",
       "shortTitle": "Unit 8",
-      "title": "10th grade · Unit 8",
-      "sections": []
+      "title": "10th grade · Unit 8: Making money",
+      "sections": [
+        {
+          "heading": "Past perfect",
+          "referenceImage": "https://test-english.com/wp-content/uploads/past_perfect_form_and_use.png",
+          "items": [
+            {
+              "type": "summary",
+              "title": "Past perfect – Form and use (Grammar explanation)",
+              "url": "https://test-english.com/grammar-points/b1/past-perfect/"
+            },
+            {
+              "type": "exercise",
+              "title": "Past perfect - Exercise 1",
+              "url": "https://test-english.com/grammar-points/b1/past-perfect/2/"
+            },
+            {
+              "type": "exercise",
+              "title": "Past perfect - Exercise 2",
+              "url": "https://test-english.com/grammar-points/b1/past-perfect/3/"
+            },
+            {
+              "type": "exercise",
+              "title": "Past perfect simple - affirmative exercises",
+              "url": "https://agendaweb.org/exercises/verbs/past-perfect/exercise-1"
+            },
+            {
+              "type": "exercise",
+              "title": "Past perfect - write sentences",
+              "url": "https://agendaweb.org/exercises/verbs/past-perfect/write-1"
+            },
+            {
+              "type": "exercise",
+              "title": "Past perfect - write sentences 2",
+              "url": "https://agendaweb.org/exercises/verbs/past-perfect/write-2"
+            },
+            {
+              "type": "exercise",
+              "title": "Past simple vs Past perfect - Exercise 1",
+              "url": "https://agendaweb.org/exercises/verbs/past-simple-past-perfect/exercise-1"
+            },
+            {
+              "type": "exercise",
+              "title": "Past simple vs Past perfect - Exercise 2",
+              "url": "https://agendaweb.org/exercises/verbs/past-simple-past-perfect/exercise-2"
+            },
+            {
+              "type": "exercise",
+              "title": "Past simple vs Past perfect - sentence completion",
+              "url": "https://agendaweb.org/exercises/verbs/past-simple-past-perfect/exercise-3"
+            },
+            {
+              "type": "exercise",
+              "title": "Past Perfect Exercise 1 (positive and negative)",
+              "url": "https://www.perfect-english-grammar.com/past-perfect-exercise-1.html"
+            },
+            {
+              "type": "exercise",
+              "title": "Past Perfect Exercise 2 (questions)",
+              "url": "https://www.perfect-english-grammar.com/past-perfect-exercise-2.html"
+            },
+            {
+              "type": "exercise",
+              "title": "Past Simple vs Past Perfect Exercise 1",
+              "url": "https://www.perfect-english-grammar.com/past-simple-past-perfect-exercise-1.html"
+            },
+            {
+              "type": "exercise",
+              "title": "Past Simple vs Past Perfect Exercise 2",
+              "url": "https://www.perfect-english-grammar.com/past-simple-past-perfect-exercise-2.html"
+            },
+            {
+              "type": "exercise",
+              "title": "Past Perfect - positive sentences",
+              "url": "https://www.englisch-hilfen.de/en/exercises/tenses/past_perfect_statements.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Past Perfect - negative sentences",
+              "url": "https://www.englisch-hilfen.de/en/exercises/tenses/past_perfect_negation.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Past Perfect - questions and answers",
+              "url": "https://www.englisch-hilfen.de/en/exercises/questions/past_perfect.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Past Simple vs Past Perfect text exercise",
+              "url": "https://www.englisch-hilfen.de/en/exercises/tenses/past_simple_past_perfect.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Past Simple or Past Perfect - test review",
+              "url": "https://www.englisch-hilfen.de/en/exercises/tenses/past_simple_past_perfect2.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Narrative tenses: past perfect in context",
+              "url": "https://agendaweb.org/exercises/verbs/past-perfect/mixed-exercises"
+            },
+            {
+              "type": "exercise",
+              "title": "Past perfect review test",
+              "url": "https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/past-perfect"
+            }
+          ]
+        },
+        {
+          "heading": "Reported speech",
+          "referenceImage": "https://test-english.com/wp-content/uploads/reported_speech_verb_forms.png",
+          "items": [
+            {
+              "type": "summary",
+              "title": "Reported speech – Indirect speech (Grammar explanation)",
+              "url": "https://test-english.com/grammar-points/b1/reported-speech-indirect-speech/"
+            },
+            {
+              "type": "exercise",
+              "title": "Reported speech – Indirect speech - Exercise 1",
+              "url": "https://test-english.com/grammar-points/b1/reported-speech-indirect-speech/2/"
+            },
+            {
+              "type": "exercise",
+              "title": "Reported speech – Indirect speech - Exercise 2",
+              "url": "https://test-english.com/grammar-points/b1/reported-speech-indirect-speech/3/"
+            },
+            {
+              "type": "exercise",
+              "title": "Reported speech - statements exercise 1",
+              "url": "https://agendaweb.org/exercises/verbs/reported-speech/statements-1"
+            },
+            {
+              "type": "exercise",
+              "title": "Reported speech - statements exercise 2",
+              "url": "https://agendaweb.org/exercises/verbs/reported-speech/statements-2"
+            },
+            {
+              "type": "exercise",
+              "title": "Reported speech - questions exercise 1",
+              "url": "https://agendaweb.org/exercises/verbs/reported-speech/questions-1"
+            },
+            {
+              "type": "exercise",
+              "title": "Reported speech - questions exercise 2",
+              "url": "https://agendaweb.org/exercises/verbs/reported-speech/questions-2"
+            },
+            {
+              "type": "exercise",
+              "title": "Reported speech: commands and requests",
+              "url": "https://agendaweb.org/exercises/verbs/reported-speech/commands-requests"
+            },
+            {
+              "type": "exercise",
+              "title": "Reported speech - change tense exercise",
+              "url": "https://agendaweb.org/exercises/verbs/reported-speech/tense-changes"
+            },
+            {
+              "type": "exercise",
+              "title": "Reported speech - say vs tell",
+              "url": "https://agendaweb.org/exercises/verbs/reported-speech/say-tell"
+            },
+            {
+              "type": "exercise",
+              "title": "Reported speech statements - Exercise 1",
+              "url": "https://www.perfect-english-grammar.com/reported-speech-exercise-1.html"
+            },
+            {
+              "type": "exercise",
+              "title": "Reported speech questions - Exercise 2",
+              "url": "https://www.perfect-english-grammar.com/reported-speech-exercise-2.html"
+            },
+            {
+              "type": "exercise",
+              "title": "Reported speech requests - Exercise 3",
+              "url": "https://www.perfect-english-grammar.com/reported-speech-exercise-3.html"
+            },
+            {
+              "type": "exercise",
+              "title": "Reported speech mixed practice - Exercise 4",
+              "url": "https://www.perfect-english-grammar.com/reported-speech-exercise-4.html"
+            },
+            {
+              "type": "exercise",
+              "title": "Reported speech - Statements in English",
+              "url": "https://www.englisch-hilfen.de/en/exercises/reported_speech/statements.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Reported speech - Questions with interrogative words",
+              "url": "https://www.englisch-hilfen.de/en/exercises/reported_speech/questions.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Reported speech - Questions without interrogative words",
+              "url": "https://www.englisch-hilfen.de/en/exercises/reported_speech/questions2.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Reported speech - Commands and requests",
+              "url": "https://www.englisch-hilfen.de/en/exercises/reported_speech/commands.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Reported speech - pronouns and time expressions",
+              "url": "https://www.englisch-hilfen.de/en/exercises/reported_speech/backshift.htm"
+            },
+            {
+              "type": "exercise",
+              "title": "Reported speech comprehensive review",
+              "url": "https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/reported-speech-1-statements"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
