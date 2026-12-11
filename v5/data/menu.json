@@ -1,0 +1,81 @@
+{
+  "site": {
+    "title": "English Activities",
+    "subtitle": "Interactive English Practice & Resources Portal",
+    "department": "English Department"
+  },
+  "home": {
+    "tag": "English Department · Interactive Portal",
+    "heading": "English Activities Portal",
+    "welcomeParagraphs": [
+      "Dear Students,",
+      "Welcome to our dedicated English practice platform. Here you will find interactive resources to strengthen your language skills, from grammar and vocabulary exercises to reading, writing, speaking, and listening activities.",
+      "Use the navigation menu above or select a grade level below to explore units, study guides, and interactive practice tools."
+    ]
+  },
+  "menu": [
+    {
+      "slug": "8th",
+      "label": "8th grade",
+      "title": "8th grade",
+      "levelGroup": "Elementary School",
+      "cefr": "A1 / A2",
+      "file": "data/8th.json",
+      "highlighted": false
+    },
+    {
+      "slug": "9th",
+      "label": "9th grade",
+      "title": "9th grade",
+      "levelGroup": "High School",
+      "cefr": "A2 / B1",
+      "file": "data/9th.json",
+      "highlighted": false
+    },
+    {
+      "slug": "10th",
+      "label": "10th grade",
+      "title": "10th grade",
+      "levelGroup": "High School",
+      "cefr": "A2 / B1",
+      "file": "data/10th.json",
+      "highlighted": false
+    },
+    {
+      "slug": "11th",
+      "label": "11th grade",
+      "title": "11th grade",
+      "levelGroup": "High School",
+      "cefr": "B1",
+      "file": "data/11th.json",
+      "highlighted": false
+    },
+    {
+      "slug": "12th",
+      "label": "12th grade",
+      "title": "12th grade",
+      "levelGroup": "High School",
+      "cefr": "B1",
+      "file": "data/12th.json",
+      "highlighted": false
+    },
+    {
+      "slug": "listening-practice",
+      "label": "Listening Practice",
+      "title": "Listening Practice",
+      "levelGroup": "Cross-Level Practice",
+      "cefr": "A1 – B2",
+      "file": "data/listening-practice.json",
+      "highlighted": true
+    },
+    {
+      "slug": "tenses",
+      "label": "Tenses",
+      "title": "Tenses",
+      "levelGroup": "Grammar tenses",
+      "cefr": "A1 – B2",
+      "file": "data/tenses.json",
+      "highlighted": true
+    }
+  ]
+}

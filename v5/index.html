@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>English Activities Portal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-container">
+    <header class="site-header">
+      <div class="header-top">
+        <a class="brand-link" onclick="navigateTo('home')" role="button" tabindex="0">
+          <div class="brand-icon-box">
+            <i class="fa-solid fa-book-open-reader"></i>
+          </div>
+          <div class="brand-titles">
+            <h1 id="site-title">English Activities</h1>
+            <span id="site-subtitle">Interactive English Practice &amp; Resources Portal</span>
+          </div>
+        </a>
+
+        <div class="search-box">
+          <i class="fa-solid fa-magnifying-glass search-icon"></i>
+          <input type="search" id="global-search-input" placeholder="Search topic, grammar or activity..." aria-label="Search activities" />
+        </div>
+      </div>
+
+      <nav class="tabs-nav" id="course-nav-inner" aria-label="Courses and sections menu"></nav>
+    </header>
+
+    <main class="main-wrap" id="app-root">
+      <div class="empty-box">
+        <i class="fa-solid fa-spinner fa-spin"></i>
+        <p>Loading educational platform...</p>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <span><i class="fa-solid fa-graduation-cap"></i> <strong>English Department</strong> · Interactive Learning Resources</span>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Local fallback for direct preview without a web server (file://) -->
+  <script src="data/offline-bundle.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
