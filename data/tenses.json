@@ -6,67 +6,79 @@
   "cefr": "A1-C1",
   "units": [
     {
+      "slug": "tenses-overview",
+      "shortTitle": "Overview & Charts",
+      "title": "Verb Tenses · Complete Overview & Charts",
+      "sections": [
+        {
+          "heading": "All Verb Tenses Reference",
+          "items": [
+            {
+              "type": "reference",
+              "title": "All Verb Tenses · Complete Guide",
+              "url": "https://www.perfect-english-grammar.com/verb-tenses.html"
+            },
+            {
+              "type": "pdf",
+              "title": "All Verb Tenses · Forms Cheatsheet (PDF)",
+              "url": "https://www.perfect-english-grammar.com/support-files/all_tenses_form_cheatsheet.pdf"
+            },
+            {
+              "type": "pdf",
+              "title": "All Verb Tenses · Visual Infographics (PDF)",
+              "url": "https://www.perfect-english-grammar.com/support-files/tenses-infographics.pdf"
+            },
+            {
+              "type": "reference",
+              "title": "Passive Voice Across All Tenses",
+              "url": "https://www.grammar.cl/Notes/Passive_Voice.htm"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "slug": "present-tenses",
       "shortTitle": "Present",
       "title": "Verb Tenses · Present Tenses",
       "sections": [
         {
-          "heading": "Present Simple",
+          "heading": "Present Simple & Present Continuous",
           "items": [
             {
-              "type": "text",
-              "title": "Uses & Rules",
-              "content": "Used for habits, routines, general truths, permanent situations, and scheduled events. Add -s/-es to the base verb for third-person singular (he, she, it)."
+              "type": "reference",
+              "title": "Present Simple vs Present Continuous vs Past Simple",
+              "url": "https://www.grammar.cl/Notes/Present_vs_Progressive_vs_Past.htm"
             },
             {
-              "type": "text",
-              "title": "Structure & Examples",
-              "content": "Affirmative: Subject + V1 (-s/-es) -> She works every day.\nNegative: Subject + do/does + not + V1 -> They do not (don't) play tennis.\nQuestion: Do/Does + Subject + V1? -> Does he live in London?\nTime expressions: always, usually, often, sometimes, never, every day, on Mondays."
+              "type": "pdf",
+              "title": "Present Simple & Continuous · Structure Table (PDF)",
+              "url": "https://www.perfect-english-grammar.com/support-files/all_tenses_form_cheatsheet.pdf"
             }
           ]
         },
         {
-          "heading": "Present Continuous",
+          "heading": "Present Perfect Simple & Continuous",
           "items": [
             {
-              "type": "text",
-              "title": "Uses & Rules",
-              "content": "Used for actions happening at the moment of speaking, temporary situations, changing/developing situations, and fixed future arrangements. Not generally used with stative verbs (know, like, want, believe)."
+              "type": "reference",
+              "title": "Present Perfect Simple · Uses & Rules",
+              "url": "https://www.perfect-english-grammar.com/present-perfect-use.html"
             },
             {
-              "type": "text",
-              "title": "Structure & Examples",
-              "content": "Affirmative: Subject + am/is/are + V-ing -> I am studying right now.\nNegative: Subject + am/is/are + not + V-ing -> He isn't watching TV.\nQuestion: Am/Is/Are + Subject + V-ing? -> Are you working tomorrow?\nTime expressions: now, right now, at the moment, currently, today, this week."
-            }
-          ]
-        },
-        {
-          "heading": "Present Perfect Simple",
-          "items": [
-            {
-              "type": "text",
-              "title": "Uses & Rules",
-              "content": "Used for past actions with a result in the present, life experiences without a specific time, actions that started in the past and continue to the present, and recently completed actions."
+              "type": "reference",
+              "title": "For vs Since · Time Expressions",
+              "url": "https://www.grammar.cl/Notes/For_Since.htm"
             },
             {
-              "type": "text",
-              "title": "Structure & Examples",
-              "content": "Affirmative: Subject + have/has + V3 (past participle) -> We have visited Paris.\nNegative: Subject + have/has + not + V3 -> She hasn't finished her homework yet.\nQuestion: Have/Has + Subject + V3? -> Have you ever eaten sushi?\nTime expressions: already, yet, just, ever, never, for, since, so far, recently."
-            }
-          ]
-        },
-        {
-          "heading": "Present Perfect Continuous",
-          "items": [
-            {
-              "type": "text",
-              "title": "Uses & Rules",
-              "content": "Used to emphasize the duration of an action that started in the past and continues into the present, or a recently stopped continuous action with visible present results."
+              "type": "reference",
+              "title": "Still, Yet & Already · Adverbs Reference",
+              "url": "https://www.grammar.cl/Notes/still-yet-already.htm"
             },
             {
-              "type": "text",
-              "title": "Structure & Examples",
-              "content": "Affirmative: Subject + have/has + been + V-ing -> It has been raining for two hours.\nNegative: Subject + have/has + not + been + V-ing -> I haven't been sleeping well.\nQuestion: Have/Has + Subject + been + V-ing? -> How long have you been learning English?\nTime expressions: for, since, all day, all morning, lately, recently, how long."
+              "type": "reference",
+              "title": "Past Participles · Irregular & Regular Reference",
+              "url": "https://www.grammar.cl/Notes/Past-Participles.htm"
             }
           ]
         }
@@ -81,14 +93,14 @@
           "heading": "Past Simple",
           "items": [
             {
-              "type": "text",
-              "title": "Uses & Rules",
-              "content": "Used for completed actions at a specific time in the past, sequences of past events, and past habits or states. Regular verbs add -ed; irregular verbs use their specific V2 form."
+              "type": "reference",
+              "title": "Past Simple · Uses & Rules",
+              "url": "https://www.perfect-english-grammar.com/past-simple-use.html"
             },
             {
-              "type": "text",
-              "title": "Structure & Examples",
-              "content": "Affirmative: Subject + V2 -> They arrived yesterday.\nNegative: Subject + did + not + V1 -> She didn't go to the party.\nQuestion: Did + Subject + V1? -> Did you see that movie?\nTime expressions: yesterday, last night/week/year, two days ago, in 2010, when."
+              "type": "reference",
+              "title": "Present vs Continuous vs Past Simple Comparison",
+              "url": "https://www.grammar.cl/Notes/Present_vs_Progressive_vs_Past.htm"
             }
           ]
         },
@@ -96,44 +108,29 @@
           "heading": "Past Continuous",
           "items": [
             {
-              "type": "text",
-              "title": "Uses & Rules",
-              "content": "Used for actions in progress at a specific moment in the past, background scenes in narratives, an ongoing action interrupted by a Past Simple action, and two parallel past actions."
+              "type": "reference",
+              "title": "Past Continuous · Structure & Forms",
+              "url": "https://www.perfect-english-grammar.com/past-continuous.html"
             },
             {
-              "type": "text",
-              "title": "Structure & Examples",
-              "content": "Affirmative: Subject + was/were + V-ing -> I was reading when the phone rang.\nNegative: Subject + was/were + not + V-ing -> They weren't listening.\nQuestion: Was/Were + Subject + V-ing? -> What were you doing at 8 PM?\nTime expressions: while, when, as, at that moment, all day yesterday."
+              "type": "reference",
+              "title": "Past Continuous · Uses & Rules",
+              "url": "https://www.perfect-english-grammar.com/past-continuous-use.html"
             }
           ]
         },
         {
-          "heading": "Past Perfect Simple",
+          "heading": "Past Perfect Simple & Continuous",
           "items": [
             {
-              "type": "text",
-              "title": "Uses & Rules",
-              "content": "Used to describe an action that happened before another past action or before a specific time in the past ('the past before the past')."
+              "type": "reference",
+              "title": "Past Perfect Simple · Structure & Forms",
+              "url": "https://www.perfect-english-grammar.com/past-perfect.html"
             },
             {
-              "type": "text",
-              "title": "Structure & Examples",
-              "content": "Affirmative: Subject + had + V3 -> When we arrived, the train had already left.\nNegative: Subject + had + not + V3 -> She hadn't studied before the exam.\nQuestion: Had + Subject + V3? -> Had you met him before that day?\nTime expressions: before, after, already, just, never, by the time, until."
-            }
-          ]
-        },
-        {
-          "heading": "Past Perfect Continuous",
-          "items": [
-            {
-              "type": "text",
-              "title": "Uses & Rules",
-              "content": "Used to emphasize the duration of an ongoing action up to a specific point in the past, or to show the cause of a past situation."
-            },
-            {
-              "type": "text",
-              "title": "Structure & Examples",
-              "content": "Affirmative: Subject + had + been + V-ing -> He was tired because he had been running.\nNegative: Subject + had + not + been + V-ing -> They hadn't been waiting long.\nQuestion: Had + Subject + been + V-ing? -> Had she been working there for years before she quit?\nTime expressions: for, since, before, all day, by the time."
+              "type": "reference",
+              "title": "Past Perfect Simple · Uses & Rules",
+              "url": "https://www.perfect-english-grammar.com/past-perfect-use.html"
             }
           ]
         }
@@ -145,62 +142,42 @@
       "title": "Verb Tenses · Future Forms",
       "sections": [
         {
-          "heading": "Future Simple (Will)",
+          "heading": "Future Simple (Will) & Be Going To",
           "items": [
             {
-              "type": "text",
-              "title": "Uses & Rules",
-              "content": "Used for spontaneous decisions made at the moment of speaking, predictions based on opinion/belief, promises, offers, requests, and future facts."
+              "type": "reference",
+              "title": "Future Simple (Will) · Structure & Uses",
+              "url": "https://www.grammar.cl/Notes/Future_Will.htm"
             },
             {
-              "type": "text",
-              "title": "Structure & Examples",
-              "content": "Affirmative: Subject + will + V1 -> I will help you with those bags.\nNegative: Subject + will + not (won't) + V1 -> It won't rain tomorrow.\nQuestion: Will + Subject + V1? -> Will you call me later?\nTime expressions: tomorrow, next week/year, soon, in the future, I think, probably."
+              "type": "reference",
+              "title": "Future (Be Going To) · Structure & Uses",
+              "url": "https://www.grammar.cl/Notes/Going_To.htm"
+            },
+            {
+              "type": "reference",
+              "title": "Will vs Be Going To · Comparison Guide",
+              "url": "https://www.grammar.cl/Notes/Future_Will_vs_Going.htm"
+            },
+            {
+              "type": "reference",
+              "title": "Simple Future & Be Going To · Detailed Uses",
+              "url": "https://www.perfect-english-grammar.com/simple-future-use.html"
             }
           ]
         },
         {
-          "heading": "Future (Be Going To)",
+          "heading": "Future Continuous & Future Perfect",
           "items": [
             {
-              "type": "text",
-              "title": "Uses & Rules",
-              "content": "Used for prior plans and intentions decided before the moment of speaking, and predictions based on clear present evidence."
+              "type": "reference",
+              "title": "Future Continuous · Uses & Examples",
+              "url": "https://www.perfect-english-grammar.com/future-progressive-tense-use.html"
             },
             {
-              "type": "text",
-              "title": "Structure & Examples",
-              "content": "Affirmative: Subject + am/is/are + going to + V1 -> Look at those clouds! It is going to rain.\nNegative: Subject + am/is/are + not + going to + V1 -> We aren't going to buy a new car.\nQuestion: Am/Is/Are + Subject + going to + V1? -> Are you going to travel this summer?\nTime expressions: tonight, tomorrow, next month, this weekend, soon."
-            }
-          ]
-        },
-        {
-          "heading": "Future Continuous",
-          "items": [
-            {
-              "type": "text",
-              "title": "Uses & Rules",
-              "content": "Used for actions that will be in progress at a specific time in the future, and polite inquiries about someone's plans."
-            },
-            {
-              "type": "text",
-              "title": "Structure & Examples",
-              "content": "Affirmative: Subject + will + be + V-ing -> This time tomorrow, I will be flying to Madrid.\nNegative: Subject + will + not + be + V-ing -> He won't be working at midnight.\nQuestion: Will + Subject + be + V-ing? -> Will you be using the computer tonight?\nTime expressions: this time tomorrow, at 5 PM next Friday, in two weeks' time."
-            }
-          ]
-        },
-        {
-          "heading": "Future Perfect",
-          "items": [
-            {
-              "type": "text",
-              "title": "Uses & Rules",
-              "content": "Used for actions that will be completed before a specific deadline or point in the future."
-            },
-            {
-              "type": "text",
-              "title": "Structure & Examples",
-              "content": "Affirmative: Subject + will + have + V3 -> By next year, she will have graduated.\nNegative: Subject + will + not + have + V3 -> They won't have finished the project by Friday.\nQuestion: Will + Subject + have + V3? -> Will you have arrived by 6 PM?\nTime expressions: by tomorrow, by next week, by the time, within two years."
+              "type": "reference",
+              "title": "Future Perfect · Uses & Examples",
+              "url": "https://www.perfect-english-grammar.com/future-perfect-tense-use.html"
             }
           ]
         }
@@ -209,35 +186,30 @@
     {
       "slug": "past-habits-and-conditionals",
       "shortTitle": "Used to & Conditionals",
-      "title": "Verb Tenses · Past Habits & Conditional Structures",
+      "title": "Verb Tenses · Past Habits & Conditionals",
       "sections": [
         {
-          "heading": "Used to (Past Habits & States)",
+          "heading": "Used to, Would & Be Used To",
           "items": [
             {
-              "type": "text",
-              "title": "Uses & Rules",
-              "content": "Used for repeated actions, habits, or states that were true in the past but are no longer true in the present."
-            },
-            {
-              "type": "text",
-              "title": "Structure & Examples",
-              "content": "Affirmative: Subject + used to + V1 -> I used to play the piano when I was a child.\nNegative: Subject + didn't + use to + V1 -> She didn't use to like coffee.\nQuestion: Did + Subject + use to + V1? -> Did you use to live here?"
+              "type": "reference",
+              "title": "Used to / Would / Be Used To · Rules & Examples",
+              "url": "https://www.perfect-english-grammar.com/used-to.html"
             }
           ]
         },
         {
-          "heading": "Conditionals Overview (Zero, First, Second, Third)",
+          "heading": "Conditionals (Zero, First, Second, Third & Mixed)",
           "items": [
             {
-              "type": "text",
-              "title": "Zero & First Conditionals",
-              "content": "Zero Conditional (General truths): If + Present Simple, Present Simple -> If you heat ice, it melts.\nFirst Conditional (Real/possible future): If + Present Simple, will + V1 -> If it rains, we will stay home."
+              "type": "reference",
+              "title": "Conditionals Overview · Zero, First, Second & Third",
+              "url": "https://www.perfect-english-grammar.com/conditionals.html"
             },
             {
-              "type": "text",
-              "title": "Second & Third Conditionals",
-              "content": "Second Conditional (Unreal/hypothetical present or future): If + Past Simple, would + V1 -> If I won the lottery, I would travel the world.\nThird Conditional (Unreal past regrets/hypotheticals): If + Past Perfect, would have + V3 -> If she had studied, she would have passed."
+              "type": "reference",
+              "title": "Mixed Conditionals · Rules & Examples",
+              "url": "https://www.perfect-english-grammar.com/mixed-conditionals.html"
             }
           ]
         }
