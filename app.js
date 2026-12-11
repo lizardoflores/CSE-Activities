@@ -233,78 +233,6 @@ function toggleAccordion(btn) {
   }
 }
 
-function toggleFlipCard(card) {
-  card.classList.toggle('flipped');
-}
-
-function checkQuickDrill() {
-  document.querySelectorAll('.edu-input[data-answer]').forEach(input => {
-    const expected = input.getAttribute('data-answer').trim().toLowerCase();
-    const actual = input.value.trim().toLowerCase();
-    input.classList.remove('is-correct', 'is-incorrect');
-    if (actual === expected) {
-      input.classList.add('is-correct');
-    } else {
-      input.classList.add('is-incorrect');
-    }
-  });
-}
-
-function renderInteractiveReferenceTools() {
-  const cards = [
-    { base: 'Go', past: 'Went', participle: 'Gone' },
-    { base: 'Write', past: 'Wrote', participle: 'Written' },
-    { base: 'Take', past: 'Took', participle: 'Taken' },
-    { base: 'Speak', past: 'Spoke', participle: 'Spoken' }
-  ];
-
-  const flipHtml = cards.map(c => `
-    <div class="flip-card" onclick="toggleFlipCard(this)">
-      <div class="flip-card-inner">
-        <div class="flip-card-front">
-          <span class="flip-card-label"><i class="fa-solid fa-rotate"></i> Base Form</span>
-          <span class="flip-card-term">${c.base}</span>
-        </div>
-        <div class="flip-card-back">
-          <span class="flip-card-label">Past Simple / Past Participle</span>
-          <span class="flip-card-term">${c.past} / ${c.participle}</span>
-        </div>
-      </div>
-    </div>
-  `).join('');
-
-  return `
-    <div class="interactive-widget">
-      <h3><i class="fa-solid fa-clone"></i> Irregular Verbs Flipcards (Click to Flip)</h3>
-      <div class="flipcards-grid">${flipHtml}</div>
-
-      <h3 style="margin-top: 28px;"><i class="fa-solid fa-spell-check"></i> Quick Grammar Check</h3>
-      <table class="edu-table">
-        <thead>
-          <tr>
-            <th>Base Form</th>
-            <th>Past Simple</th>
-            <th>Past Participle</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><strong>See</strong></td>
-            <td><input type="text" class="edu-input" data-answer="saw" placeholder="Past Simple..." /></td>
-            <td><input type="text" class="edu-input" data-answer="seen" placeholder="Past Participle..." /></td>
-          </tr>
-          <tr>
-            <td><strong>Begin</strong></td>
-            <td><input type="text" class="edu-input" data-answer="began" placeholder="Past Simple..." /></td>
-            <td><input type="text" class="edu-input" data-answer="begun" placeholder="Past Participle..." /></td>
-          </tr>
-        </tbody>
-      </table>
-      <button class="action-btn" onclick="checkQuickDrill()"><i class="fa-solid fa-check-double"></i> Check Answers</button>
-    </div>
-  `;
-}
-
 function renderHomeDashboard(root) {
   const homeCfg = MENU_CONFIG.home || {};
   const welcomeParagraphs = homeCfg.welcomeParagraphs || [
@@ -369,8 +297,6 @@ function renderHomeDashboard(root) {
     <section class="courses-grid">
       ${cardsHtml}
     </section>
-
-    ${renderInteractiveReferenceTools()}
   `;
 }
 
