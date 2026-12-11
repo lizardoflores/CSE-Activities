@@ -40,17 +40,17 @@
           "items": [
             {
               "type": "game",
-              "title": "COUNTRIES FLAGS AND NATIONALITIES - Une las correspondencias",
+              "title": "Countries, Flags and Nationalities - Match up",
               "url": "https://wordwall.net/es/resource/17931518/countries-flags-and-nationalities"
             },
             {
               "type": "game",
-              "title": "Countries and nationalities - Une las correspondencias",
+              "title": "Countries and Nationalities - Match up",
               "url": "https://wordwall.net/es/resource/4157762/countries-and-nationalities"
             },
             {
               "type": "game",
-              "title": "Countries - Ahorcado",
+              "title": "Countries - Hangman",
               "url": "https://wordwall.net/es/resource/5007069/prepare-1/countries"
             },
             {
@@ -65,17 +65,17 @@
           "items": [
             {
               "type": "game",
-              "title": "VERB TO BE + , - , ? - Cuestionario",
+              "title": "Verb to be (+, -, ?) - Quiz",
               "url": "https://wordwall.net/es/resource/31524948/ingl%c3%a9s/verb-to-be-"
             },
             {
               "type": "game",
-              "title": "Verb to be + / - - Cuestionario",
+              "title": "Verb to be (+/-) - Quiz",
               "url": "https://wordwall.net/es/resource/13180838/verb-to-be/verb-to-be-"
             },
             {
               "type": "game",
-              "title": "Verb To Be (Stranger Things edition) - Cuestionario",
+              "title": "Verb to be (Stranger Things edition) - Quiz",
               "url": "https://wordwall.net/es/resource/34998860/ingl%c3%a9s/verb-to-be-stranger-things-edition"
             }
           ]
@@ -285,7 +285,7 @@
             {
               "type": "exercise",
               "title": "Frequency adverbs - exercises",
-              "url": "https://agendaweb.org/exercises/grammar/adverbs/frequency-adverbs.htm?__r=1.b7450f53d6c851b748d021414a152144"
+              "url": "https://agendaweb.org/exercises/grammar/adverbs/frequency-adverbs.htm"
             },
             {
               "type": "exercise",
@@ -450,19 +450,9 @@
               "url": "https://test-english.com/grammar-points/a1/present-continuous/"
             },
             {
-              "type": "game",
-              "title": "Present Continuous Tense online exercise | Live Worksheets",
-              "url": "https://www.liveworksheets.com/w/en/english-second-language-esl/60178"
-            },
-            {
-              "type": "exercise",
-              "title": "Present Continuous Exercise",
-              "url": "https://www.curso-ingles.com/practicar/ejercicios/present-continuous"
-            },
-            {
               "type": "summary",
               "title": "Unit 4 - Exercise 1 - Present continuous | Solutions | Oxford University Press",
-              "url": "https://elt.oup.com/student/solutions/elementary/grammar/grammar_04_012e?srsltid=AfmBOorze1xJmxg8IeYakESLLgXwv-WIANiHZV-mIfo9KcJs0o-mPQs8&cc=cl&selLanguage=es"
+              "url": "https://elt.oup.com/student/solutions/elementary/grammar/grammar_04_012e?cc=cl&selLanguage=es"
             }
           ]
         },
@@ -545,11 +535,6 @@
               "url": "https://eslbluesapps.com/m/mc/tamtamm.html"
             },
             {
-              "type": "link",
-              "title": "Present Simple and Present Continuous",
-              "url": "http://www.xtec.cat/~eromo2/englishgate/elementary/presents1.htm"
-            },
-            {
               "type": "summary",
               "title": "Present simple or continuous : Quiz 1",
               "url": "https://www.internationalschooltutors.de/English/activities/grammar/multi1/1.html"
@@ -603,13 +588,7 @@
         },
         {
           "heading": "Summary",
-          "items": [
-            {
-              "type": "summary",
-              "title": "Simple present and present continuous",
-              "url": "https://www.superprof.es/apuntes/idiomas/ingles/verb-tense/present-tense/simple-present-and-present-continuous.html"
-            }
-          ]
+          "items": []
         }
       ]
     },
@@ -697,11 +676,6 @@
               "url": "https://www.youtube.com/watch?v=K1Rs793CjqE"
             },
             {
-              "type": "game",
-              "title": "Superlatives worksheet | Live Worksheets",
-              "url": "https://www.liveworksheets.com/w/en/english-second-language-esl/44786"
-            },
-            {
               "type": "exercise",
               "title": "Superlative adjectives – the oldest, the most important, etc. – Test-English",
               "url": "https://test-english.com/grammar-points/a1/superlative-adjectives/"
@@ -709,7 +683,7 @@
             {
               "type": "exercise",
               "title": "Comparative adjectives",
-              "url": "https://agendaweb.org/exercises/grammar/comparison/positive-comparative-superlative.htm?__r=1.c9549bfa9094f602912fd59efc71ab47"
+              "url": "https://agendaweb.org/exercises/grammar/comparison/positive-comparative-superlative.htm"
             },
             {
               "type": "exercise",

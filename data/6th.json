@@ -47,22 +47,22 @@
           "items": [
             {
               "type": "game",
-              "title": "Infinitive of Purpose - Une las parejas",
+              "title": "Infinitive of Purpose - Match up",
               "url": "https://wordwall.net/es/resource/4033729/infinitive-of-purpose"
             },
             {
               "type": "game",
-              "title": "Infinitive of Purpose - Cuestionario",
+              "title": "Infinitive of Purpose - Quiz",
               "url": "https://wordwall.net/es/resource/5608832/infinitive-of-purpose"
             },
             {
               "type": "game",
-              "title": "GERUND OR INFINITIVE (UNIT 11B) - Cuestionario",
+              "title": "Gerund or Infinitive - Quiz",
               "url": "https://wordwall.net/es/resource/23829704/english-file-elementary/gerund-or-infinitive-unit-11b"
             },
             {
               "type": "game",
-              "title": "GERUND OR INFINITIVE? - Cuestionario",
+              "title": "Gerund or Infinitive? - Quiz",
               "url": "https://wordwall.net/es/resource/3731103/gerund-or-infinitive"
             }
           ]
@@ -148,11 +148,6 @@
               "url": "https://www.youtube.com/watch?v=K1Rs793CjqE"
             },
             {
-              "type": "game",
-              "title": "Superlatives worksheet | Live Worksheets",
-              "url": "https://www.liveworksheets.com/w/en/english-second-language-esl/44786"
-            },
-            {
               "type": "exercise",
               "title": "Superlative adjectives – the oldest, the most important, etc. - Test-English",
               "url": "https://test-english.com/grammar-points/a1/superlative-adjectives/"
@@ -160,7 +155,7 @@
             {
               "type": "exercise",
               "title": "Comparative adjectives",
-              "url": "https://agendaweb.org/exercises/grammar/comparison/positive-comparative-superlative.htm?__r=1.c9549bfa9094f602912fd59efc71ab47"
+              "url": "https://agendaweb.org/exercises/grammar/comparison/positive-comparative-superlative.htm"
             },
             {
               "type": "exercise",
@@ -265,24 +260,9 @@
               "url": "https://www.youtube.com/watch?v=kq65VGkVwC8"
             },
             {
-              "type": "link",
-              "title": "Prepositions of place",
-              "url": "https://www.curso-ingles.com/aprender/cursos/nivel-basico/prepositions/prepositions-of-place"
-            },
-            {
-              "type": "game",
-              "title": "117906",
-              "url": "https://www.liveworksheets.com/w/en/english-second-language-esl/117906"
-            },
-            {
               "type": "game",
               "title": "Prepositions",
               "url": "https://www.gamestolearnenglish.com/prepositions-game/"
-            },
-            {
-              "type": "game",
-              "title": "guess",
-              "url": "http://enjoyenglish.free.fr/english/primaire/concentration/where/where.htm"
             },
             {
               "type": "exercise",
@@ -297,7 +277,7 @@
             {
               "type": "exercise",
               "title": "Place prepositions in / on / under- exercises",
-              "url": "https://agendaweb.org/exercises/grammar/prepositions/place-1.htm?__r=1.b7450f53d6c851b748d021414a152144"
+              "url": "https://agendaweb.org/exercises/grammar/prepositions/place-1.htm"
             },
             {
               "type": "exercise",
@@ -657,18 +637,7 @@
         },
         {
           "heading": "Summary",
-          "items": [
-            {
-              "type": "summary",
-              "title": "Past continuous",
-              "url": "https://www.curso-ingles.com/aprender/cursos/nivel-intermedio/verb-tenses-past/past-continuous"
-            },
-            {
-              "type": "summary",
-              "title": "#google vignette",
-              "url": "https://yourenglishpal.com/grammar/english-grammar-cefr-levels/past-continuous/#google_vignette"
-            }
-          ]
+          "items": []
         }
       ]
     },

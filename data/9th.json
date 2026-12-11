@@ -14,20 +14,6 @@
           "heading": "Vocabulary: A day out, Travel & Transport",
           "items": [
             {
-              "type": "image",
-              "title": "Reference Card · Unit 1 Vocabulary: A Day Out & Travel / Transport",
-              "url": "assets/9th/u1_vocab_places_transport.png",
-              "structure": "go to / visit + place | go on + trip / tour / excursion | by + transport (by train) | on foot | get on / get off",
-              "keywords": [
-                "by bus / train / plane",
-                "on foot",
-                "catch / miss a train",
-                "get on / get off",
-                "go sightseeing",
-                "book a ticket"
-              ]
-            },
-            {
               "type": "note",
               "title": "Structures & Keywords · A Day Out & Transport",
               "lines": [
@@ -137,20 +123,6 @@
           "heading": "Grammar: Past simple (Regular & Irregular verbs)",
           "items": [
             {
-              "type": "image",
-              "title": "Reference Card · Unit 1 Grammar 1: Past Simple (Regular & Irregular Verbs)",
-              "url": "assets/9th/u1_past_simple.png",
-              "structure": "+ Subject + Verb-ed (Regular) / V2 (Irregular) | - Subject + didn't + Base Verb (V1)",
-              "keywords": [
-                "yesterday",
-                "last night / week / year",
-                "two days ago",
-                "in 2022",
-                "when I was a child",
-                "this morning"
-              ]
-            },
-            {
               "type": "note",
               "title": "Structures & Keywords · Past Simple",
               "lines": [
@@ -183,7 +155,7 @@
             {
               "type": "summary",
               "title": "Past simple – regular and irregular verbs explanation (Test-English)",
-              "url": "https://test-english.com/explanation/a1/past-simple-regular-irregular/"
+              "url": "https://test-english.com/grammar-points/a1/past-simple-regular-irregular/"
             },
             {
               "type": "exercise",
@@ -310,20 +282,6 @@
         {
           "heading": "Grammar: Past simple questions (Yes/No, Wh- & Subject/Object)",
           "items": [
-            {
-              "type": "image",
-              "title": "Reference Card · Unit 1 Grammar 2: Past Simple Yes/No, Wh- & Subject/Object Questions",
-              "url": "assets/9th/u1_past_questions.png",
-              "structure": "Object/Yes-No: (Wh- word) + did + Subject + V1? | Subject Question (NO 'did'): Who / What + V2 + Object?",
-              "keywords": [
-                "Who + V2 (Subject)",
-                "Who did + S + V1 (Object)",
-                "What happened?",
-                "Where did...?",
-                "When did...?",
-                "How long did...?"
-              ]
-            },
             {
               "type": "note",
               "title": "Structures & Keywords · Past Simple Questions & Subject/Object",
@@ -480,11 +438,6 @@
             },
             {
               "type": "exercise",
-              "title": "Reading: Holidays in the past and present (Test-English)",
-              "url": "https://test-english.com/reading/a2/holidays-in-the-past-a2-english-reading-test/"
-            },
-            {
-              "type": "exercise",
               "title": "Listening: Travelling abroad – Airport announcements (LearnEnglish Teens)",
               "url": "https://learnenglishteens.britishcouncil.org/skills/listening/a2-listening/travelling-abroad"
             },
@@ -524,11 +477,6 @@
               "url": "https://learnenglishteens.britishcouncil.org/skills/writing/a2-writing/postcard-new-york"
             },
             {
-              "type": "exercise",
-              "title": "Use of English: A2 Holidays & Past Simple Cloze Test (Test-English)",
-              "url": "https://test-english.com/use-of-english/a2/a2-english-test-1-multiple-choice-questions/"
-            },
-            {
               "type": "game",
               "title": "Talking About Your Weekend – Conversation Questions (Wordwall)",
               "url": "https://wordwall.net/es/resource/16420891/talking-about-the-weekend"
@@ -545,20 +493,6 @@
         {
           "heading": "Vocabulary: Jobs around the house, Homes & Phrasal verbs",
           "items": [
-            {
-              "type": "image",
-              "title": "Reference Card · Unit 2 Vocabulary: Housework, Traditional Homes & Phrasal Verbs",
-              "url": "assets/9th/u2_vocab_home_housework.png",
-              "structure": "do + housework / laundry / dishes | make + the bed | Phrasal verbs: move in / out, tidy up, put away, throw away",
-              "keywords": [
-                "do the dishes / laundry",
-                "make the bed",
-                "take out the rubbish",
-                "tidy up",
-                "put away",
-                "move in / out"
-              ]
-            },
             {
               "type": "note",
               "title": "Structures & Keywords · Housework, Homes & Phrasal Verbs",
@@ -652,36 +586,12 @@
               "type": "exercise",
               "title": "Phrasal verbs in daily life - exercises (Agendaweb)",
               "url": "https://agendaweb.org/exercises/verbs/phrasal-verbs/common-phrasal-verbs-1.htm"
-            },
-            {
-              "type": "game",
-              "title": "Jobs Around the House – Match Up Game (Wordwall)",
-              "url": "https://wordwall.net/es/resource/13567890/household-chores"
-            },
-            {
-              "type": "game",
-              "title": "Types of Homes & Rooms Quiz (Wordwall)",
-              "url": "https://wordwall.net/es/resource/5490123/types-of-houses"
             }
           ]
         },
         {
           "heading": "Grammar: Past continuous",
           "items": [
-            {
-              "type": "image",
-              "title": "Reference Card · Unit 2 Grammar 1: Past Continuous (was / were + V-ing)",
-              "url": "assets/9th/u2_past_continuous.png",
-              "structure": "+ I/He/She/It was + V-ing | You/We/They were + V-ing | - wasn't / weren't + V-ing | ? Was / Were + Subject + V-ing?",
-              "keywords": [
-                "at 7 PM yesterday",
-                "at that moment",
-                "all morning / all day",
-                "while",
-                "as",
-                "this time last week"
-              ]
-            },
             {
               "type": "note",
               "title": "Structures & Keywords · Past Continuous",
@@ -705,7 +615,7 @@
             {
               "type": "summary",
               "title": "Past continuous – form and use explanation (Test-English)",
-              "url": "https://test-english.com/explanation/a2/past-continuous-past-simple/"
+              "url": "https://test-english.com/grammar-points/a2/past-continuous-past-simple/"
             },
             {
               "type": "exercise",
@@ -781,30 +691,12 @@
               "type": "exercise",
               "title": "Past Progressive Exercises [101 Online Tests] (Grammarism)",
               "url": "https://www.grammarism.com/past-continuous-exercises/"
-            },
-            {
-              "type": "game",
-              "title": "Past Continuous Sentence Builder Game (Wordwall)",
-              "url": "https://wordwall.net/es/resource/3984512/past-continuous"
             }
           ]
         },
         {
           "heading": "Grammar: Past simple vs Past continuous (When & While)",
           "items": [
-            {
-              "type": "image",
-              "title": "Reference Card · Unit 2 Grammar 2: Past Simple vs. Past Continuous (When & While)",
-              "url": "assets/9th/u2_past_simple_vs_continuous.png",
-              "structure": "Past Continuous (long) + WHEN + Past Simple (short) | WHILE + Past Continuous , Past Continuous / Past Simple",
-              "keywords": [
-                "when + Past Simple",
-                "while + Past Continuous",
-                "as + Past Continuous",
-                "suddenly",
-                "at that moment"
-              ]
-            },
             {
               "type": "note",
               "title": "Structures & Keywords · Past Simple vs. Past Continuous",
@@ -833,11 +725,6 @@
               "type": "summary",
               "title": "Grammar Worksheet · Past Simple or Past Continuous (ESL-Lounge)",
               "url": "https://www.esl-lounge.com/student/grammar/2g50-past-simple-or-past-continuous-worksheet.php"
-            },
-            {
-              "type": "summary",
-              "title": "Ejercicios y apuntes de Past Simple y Past Continuous (Superprof)",
-              "url": "https://www.superprof.es/apuntes/idiomas/ingles/gramatica-inglesa/verb-tense/exercises-past-simple-and-past-continuous-ii.html"
             },
             {
               "type": "exercise",
@@ -886,11 +773,6 @@
             },
             {
               "type": "exercise",
-              "title": "Past Simple vs. Past Continuous Interactive Worksheet (Liveworksheets)",
-              "url": "https://www.liveworksheets.com/w/en/english-second-language-esl/2223761"
-            },
-            {
-              "type": "exercise",
               "title": "Past Simple and Past Continuous Exercise 1 (Perfect English Grammar)",
               "url": "https://www.perfect-english-grammar.com/past-simple-past-continuous-exercise-1.html"
             },
@@ -903,11 +785,6 @@
               "type": "exercise",
               "title": "When and While – Past Tenses Practice (Agendaweb)",
               "url": "https://agendaweb.org/exercises/verbs/past-continuous/when-while.htm"
-            },
-            {
-              "type": "game",
-              "title": "When vs. While – Past Simple & Continuous Quiz (Wordwall)",
-              "url": "https://wordwall.net/es/resource/2754981/when-and-while"
             }
           ]
         },
@@ -966,16 +843,6 @@
             },
             {
               "type": "exercise",
-              "title": "Reading: Unusual homes around the world (Test-English)",
-              "url": "https://test-english.com/reading/a2/unusual-homes-a2-english-reading-test/"
-            },
-            {
-              "type": "exercise",
-              "title": "Reading: Living in a tiny house (Test-English)",
-              "url": "https://test-english.com/reading/b1/living-in-a-tiny-house-b1-english-reading-test/"
-            },
-            {
-              "type": "exercise",
               "title": "Listening: Describing a house and rooms (LearnEnglish Teens)",
               "url": "https://learnenglishteens.britishcouncil.org/skills/listening/a1-listening/describing-people"
             },
@@ -1001,18 +868,8 @@
             },
             {
               "type": "exercise",
-              "title": "Use of English: A2 Multiple-choice Cloze Practice 2 (Test-English)",
-              "url": "https://test-english.com/use-of-english/a2/a2-english-test-2-multiple-choice-questions/"
-            },
-            {
-              "type": "exercise",
               "title": "Polite Requests – Interactive Dialogue Practice (ESL-Lounge)",
               "url": "https://www.esl-lounge.com/student/functional/4f2-making-requests.php"
-            },
-            {
-              "type": "game",
-              "title": "Polite Requests: Can / Could / Would You Mind (Wordwall)",
-              "url": "https://wordwall.net/es/resource/6723410/polite-requests"
             }
           ]
         }
@@ -1026,20 +883,6 @@
         {
           "heading": "Vocabulary: Healthy lifestyles, Food & Sport (play, go, do)",
           "items": [
-            {
-              "type": "image",
-              "title": "Reference Card · Unit 3 Vocabulary: Healthy Lifestyles, Food & Sport (play, go, do)",
-              "url": "assets/9th/u3_vocab_health_sport.png",
-              "structure": "PLAY + ball/team sport | GO + sport ending in -ing | DO + individual/martial sport",
-              "keywords": [
-                "play + team/ball sport",
-                "go + sport ending in -ing",
-                "do + gymnastics / yoga",
-                "keep fit",
-                "balanced diet",
-                "cut down on sugar"
-              ]
-            },
             {
               "type": "note",
               "title": "Structures & Keywords · Healthy Lifestyles, Food & Sport Collocations",
@@ -1134,36 +977,12 @@
               "type": "exercise",
               "title": "Play, Go or Do – Collocations Quiz (Englisch-Hilfen)",
               "url": "https://www.englisch-hilfen.de/en/exercises/confusing_words/do_go_play.htm"
-            },
-            {
-              "type": "game",
-              "title": "Play, Go, Do + Sports Sort Game (Wordwall)",
-              "url": "https://wordwall.net/es/resource/2415689/play-go-do"
-            },
-            {
-              "type": "game",
-              "title": "Healthy vs. Unhealthy Habits Quiz (Wordwall)",
-              "url": "https://wordwall.net/es/resource/4812905/healthy-lifestyle"
             }
           ]
         },
         {
           "heading": "Grammar: Quantifiers (much, many, a lot of, some, any, a few, a little)",
           "items": [
-            {
-              "type": "image",
-              "title": "Reference Card · Unit 3 Grammar 1: Quantifiers (Countable vs. Uncountable Nouns)",
-              "url": "assets/9th/u3_quantifiers.png",
-              "structure": "Countable: many | a few | some | any | a lot of || Uncountable: much | a little | some | any | a lot of",
-              "keywords": [
-                "How many + plural",
-                "How much + uncountable",
-                "some (+ / offers)",
-                "any (- / ?)",
-                "a few (countable)",
-                "a little (uncountable)"
-              ]
-            },
             {
               "type": "note",
               "title": "Structures & Keywords · Quantifiers",
@@ -1186,11 +1005,6 @@
             {
               "type": "summary",
               "title": "Much, many, a lot of, a little, a few – Grammar Guide (Test-English)",
-              "url": "https://test-english.com/explanation/a2/much-many-little-few-some-any/"
-            },
-            {
-              "type": "exercise",
-              "title": "Much, many, a little, a few, some, any – A2 Exercises (Test-English)",
               "url": "https://test-english.com/grammar-points/a2/much-many-little-few-some-any/"
             },
             {
@@ -1260,11 +1074,6 @@
             },
             {
               "type": "game",
-              "title": "Quantifiers: Much, Many, Some, Any Game (Wordwall)",
-              "url": "https://wordwall.net/es/resource/3412567/quantifiers"
-            },
-            {
-              "type": "game",
               "title": "Countable & Uncountable Quantifiers Quiz (Grammar.cl)",
               "url": "https://www.grammar.cl/Games/Much_Many_Lot_Few.htm"
             }
@@ -1273,19 +1082,6 @@
         {
           "heading": "Grammar: Modals of obligation & Advice (must, have to, should)",
           "items": [
-            {
-              "type": "image",
-              "title": "Reference Card · Unit 3 Grammar 2: Modals of Obligation, Prohibition & Advice",
-              "url": "assets/9th/u3_modals_obligation.png",
-              "structure": "must + V1 | have to / has to + V1 | mustn't (FORBIDDEN) != don't / doesn't have to (OPTIONAL) | should / shouldn't + V1",
-              "keywords": [
-                "must / mustn't + V1",
-                "have to / has to + V1",
-                "don't / doesn't have to + V1",
-                "should / shouldn't + V1",
-                "Do you have to...?"
-              ]
-            },
             {
               "type": "note",
               "title": "Structures & Keywords · Modals of Obligation, Prohibition & Advice",
@@ -1308,17 +1104,12 @@
             {
               "type": "summary",
               "title": "Have to, don't have to, must, mustn't – Grammar Guide (Test-English)",
-              "url": "https://test-english.com/explanation/a2/have-to-dont-have-to-must-mustnt/"
+              "url": "https://test-english.com/grammar-points/a2/have-to-dont-have-to-must-mustnt/"
             },
             {
               "type": "summary",
               "title": "Modals: must and have to – Reference & Practice (British Council LearnEnglish)",
               "url": "https://learnenglish.britishcouncil.org/grammar/a1-a2-grammar/modals-must-have-to"
-            },
-            {
-              "type": "exercise",
-              "title": "Have to, don't have to, must, mustn't – A2 Exercises (Test-English)",
-              "url": "https://test-english.com/grammar-points/a2/have-to-dont-have-to-must-mustnt/"
             },
             {
               "type": "exercise",
@@ -1374,11 +1165,6 @@
               "type": "exercise",
               "title": "Must / Have to / Should Exercises [101 Online Tests] (Grammarism)",
               "url": "https://www.grammarism.com/must-have-to-exercises/"
-            },
-            {
-              "type": "game",
-              "title": "Must, Mustn't, Have to, Don't Have to Quiz (Wordwall)",
-              "url": "https://wordwall.net/es/resource/3189450/must-mustnt-have-to-dont-have-to"
             }
           ]
         },
@@ -1414,16 +1200,6 @@
               "type": "exercise",
               "title": "Reading: Tips for being a super-organised student & healthy routine (LearnEnglish Teens)",
               "url": "https://learnenglishteens.britishcouncil.org/skills/reading/a2-reading/7-tips-tidy-desk"
-            },
-            {
-              "type": "exercise",
-              "title": "Reading: Why walking is good for your health (Test-English)",
-              "url": "https://test-english.com/reading/a2/walking-for-health-a2-english-reading-test/"
-            },
-            {
-              "type": "exercise",
-              "title": "Reading: Healthy eating and teenage nutrition (Test-English)",
-              "url": "https://test-english.com/reading/b1/healthy-eating-b1-english-reading-test/"
             },
             {
               "type": "exercise",
@@ -1467,18 +1243,8 @@
             },
             {
               "type": "exercise",
-              "title": "Use of English: A2 Health & Modals Multiple-Choice Cloze (Test-English)",
-              "url": "https://test-english.com/use-of-english/a2/a2-english-test-3-multiple-choice-questions/"
-            },
-            {
-              "type": "exercise",
               "title": "Giving Advice – Functional English Exercise (ESL-Lounge)",
               "url": "https://www.esl-lounge.com/student/functional/4f4-giving-advice.php"
-            },
-            {
-              "type": "game",
-              "title": "Giving Advice with Should / Shouldn't Roleplay Cards (Wordwall)",
-              "url": "https://wordwall.net/es/resource/4129876/giving-advice"
             }
           ]
         }
@@ -1492,20 +1258,6 @@
         {
           "heading": "Vocabulary: Weather & Natural disasters",
           "items": [
-            {
-              "type": "image",
-              "title": "Reference Card · Unit 4 Vocabulary: Weather & Natural Disasters",
-              "url": "assets/9th/u4_vocab_weather_disasters.png",
-              "structure": "Noun -> Adjective: sun -> sunny | fog -> foggy | storm -> stormy || Disasters: earthquake | flood | drought | hurricane | wildfire | tsunami",
-              "keywords": [
-                "sunny / cloudy / foggy",
-                "thunder & lightning",
-                "freezing / boiling",
-                "earthquake / tsunami",
-                "flood / drought",
-                "volcanic eruption"
-              ]
-            },
             {
               "type": "note",
               "title": "Structures & Keywords · Weather & Natural Disasters",
@@ -1594,36 +1346,12 @@
               "type": "exercise",
               "title": "Natural Disasters – Vocabulary Quiz (English-4u)",
               "url": "https://www.english-4u.de/en/vocabulary-exercises/natural-disasters.htm"
-            },
-            {
-              "type": "game",
-              "title": "Weather Conditions & Adjectives Match (Wordwall)",
-              "url": "https://wordwall.net/es/resource/2189456/weather"
-            },
-            {
-              "type": "game",
-              "title": "Natural Disasters – Definitions & Pictures Game (Wordwall)",
-              "url": "https://wordwall.net/es/resource/5312789/natural-disasters"
             }
           ]
         },
         {
           "heading": "Grammar: Comparatives & (not) as ... as",
           "items": [
-            {
-              "type": "image",
-              "title": "Reference Card · Unit 4 Grammar 1: Comparatives & (not) as ... as",
-              "url": "assets/9th/u4_comparatives_as_as.png",
-              "structure": "Short/Long: Adj-er + than | more / less + Long Adj + than || Equality: as + Base Adjective + as (NO -er / NO more!)",
-              "keywords": [
-                "-er than",
-                "more ... than",
-                "less ... than",
-                "as + adj + as",
-                "not as + adj + as",
-                "much / a lot + comparative"
-              ]
-            },
             {
               "type": "note",
               "title": "Structures & Keywords · Comparatives & (not) as ... as",
@@ -1651,7 +1379,7 @@
             {
               "type": "summary",
               "title": "Comparative adjectives and as...as – A2 Grammar Guide (Test-English)",
-              "url": "https://test-english.com/explanation/a2/comparative-superlative-adjectives-adverbs/"
+              "url": "https://test-english.com/grammar-points/a2/comparative-superlative-adjectives-adverbs/"
             },
             {
               "type": "exercise",
@@ -1757,31 +1485,12 @@
               "type": "game",
               "title": "Comparatives Interactive Game (Games to Learn English)",
               "url": "https://www.gamestolearnenglish.com/comparatives/"
-            },
-            {
-              "type": "game",
-              "title": "Comparative of Equality (as...as) Worksheet (Liveworksheets)",
-              "url": "https://www.liveworksheets.com/w/en/english-second-language-esl/108554"
             }
           ]
         },
         {
           "heading": "Grammar: Superlatives, too & enough",
           "items": [
-            {
-              "type": "image",
-              "title": "Reference Card · Unit 4 Grammar 2: Superlatives, Too & Enough",
-              "url": "assets/9th/u4_superlatives_too_enough.png",
-              "structure": "Superlative: the + Adj-est | the most / the least + Long Adj || Too: too + Adj/Adv || Enough: Adj + enough | enough + Noun",
-              "keywords": [
-                "the -est in / of",
-                "the most + adj",
-                "the best / the worst",
-                "too + adjective",
-                "adjective + enough",
-                "enough + noun"
-              ]
-            },
             {
               "type": "note",
               "title": "Structures & Keywords · Superlatives, Too & Enough",
@@ -1804,12 +1513,12 @@
             {
               "type": "summary",
               "title": "Superlative adjectives – the oldest, the most important (Test-English)",
-              "url": "https://test-english.com/explanation/a1/superlative-adjectives/"
+              "url": "https://test-english.com/grammar-points/a1/superlative-adjectives/"
             },
             {
               "type": "summary",
               "title": "Too, too much, too many, enough – A2 Grammar Guide (Test-English)",
-              "url": "https://test-english.com/explanation/a2/too-too-much-too-many-enough/"
+              "url": "https://test-english.com/grammar-points/a2/too-too-much-too-many-enough/"
             },
             {
               "type": "exercise",
@@ -1848,16 +1557,6 @@
             },
             {
               "type": "exercise",
-              "title": "Superlative adjectives – A1/A2 Exercises (Test-English)",
-              "url": "https://test-english.com/grammar-points/a1/superlative-adjectives/"
-            },
-            {
-              "type": "exercise",
-              "title": "Too, too much, too many, enough – A2 Exercises (Test-English)",
-              "url": "https://test-english.com/grammar-points/a2/too-too-much-too-many-enough/"
-            },
-            {
-              "type": "exercise",
               "title": "Too and enough - exercises 1 (Agendaweb)",
               "url": "https://agendaweb.org/exercises/grammar/too-enough/too-enough-1.htm"
             },
@@ -1880,11 +1579,6 @@
               "type": "exercise",
               "title": "Too and Enough Exercise 1 (Perfect English Grammar)",
               "url": "https://www.perfect-english-grammar.com/too-and-enough-exercise-1.html"
-            },
-            {
-              "type": "game",
-              "title": "Too and Enough Word Order Game (Wordwall)",
-              "url": "https://wordwall.net/es/resource/3891245/too-and-enough"
             }
           ]
         },
@@ -1928,16 +1622,6 @@
             },
             {
               "type": "exercise",
-              "title": "Reading: Green cities and urban environment (Test-English)",
-              "url": "https://test-english.com/reading/b1/green-cities-b1-english-reading-test/"
-            },
-            {
-              "type": "exercise",
-              "title": "Reading: Water conservation and clean water access (Test-English)",
-              "url": "https://test-english.com/reading/a2/saving-water-a2-english-reading-test/"
-            },
-            {
-              "type": "exercise",
               "title": "Listening: Weather forecast – UK & Europe (LearnEnglish Teens)",
               "url": "https://learnenglishteens.britishcouncil.org/skills/listening/a2-listening/weather-forecast"
             },
@@ -1973,18 +1657,8 @@
             },
             {
               "type": "exercise",
-              "title": "Use of English: A2/B1 Comparatives & Superlatives Cloze (Test-English)",
-              "url": "https://test-english.com/use-of-english/a2/a2-english-test-4-multiple-choice-questions/"
-            },
-            {
-              "type": "exercise",
               "title": "Reacting to Good and Bad News – Functional Practice (ESL-Lounge)",
               "url": "https://www.esl-lounge.com/student/functional/4f6-reacting-to-news.php"
-            },
-            {
-              "type": "game",
-              "title": "Reacting to Good and Bad News Expressions (Wordwall)",
-              "url": "https://wordwall.net/es/resource/5120987/reacting-to-good-and-bad-news"
             }
           ]
         }
